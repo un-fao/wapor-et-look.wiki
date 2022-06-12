@@ -9,10 +9,10 @@ The evapotranspiration data components (E, T, I) are produced using the same pro
 
 |Data component|Unit|Range|Use|Temporal resolution|
 |--|--|--|--|--|
-|Evaporation|mm/day<br>mm/year|0-2<br>-|Measures soil evaporation in a dekad<br>Accumulated soil evaporation over a year|Dekadal<br>annual|
-|Transpiration|mm/day<br>mm/year|0-10<br>-|Measures canopy transpiration in a dekad<br>Accumulated canopy transpiration over a year|Dekadal<br>annual|
-|Interception|mm/day<br>mm/year|0-2<br>-|Measures canopy interception in a dekad<br>Accumulated canopy interception over a year|Dekadal<br>annual|
-|Actual evapotranspiration and interception (ETIa)|mm/day<br>mm/year|0-12<br>-|Can be used to quantify the agricultural water consumption. In combination with biomass production or yield, it is possible to derive the agricultural water productivity.<br>Accumulated ETIa over a year|Dekadal<br>annual|  
+|Evaporation|mm/day<br>mm/year|0-2<br>-|Measures soil evaporation in a dekad<br>Accumulated soil evaporation over a year|dekadal<br>annual|
+|Transpiration|mm/day<br>mm/year|0-10<br>-|Measures canopy transpiration in a dekad<br>Accumulated canopy transpiration over a year|dekadal<br>annual|
+|Interception|mm/day<br>mm/year|0-2<br>-|Measures canopy interception in a dekad<br>Accumulated canopy interception over a year|dekadal<br>annual|
+|Actual evapotranspiration and interception (ETIa)|mm/day<br>mm/year|0-12<br>-|Can be used to quantify the agricultural water consumption. In combination with biomass production or yield, it is possible to derive the agricultural water productivity.<br>Accumulated ETIa over a year|dekadal<br>annual|  
 
 Average daily E, T, I and ETIa values can be converted into volume for a specific area, e.g. 1 mm = 1 l/m<sup>2</sup> or 1 mm = 10 m<sup>3</sup>/ha. The range of values for evaporation is for land, on open water, one would find values up to 15 mm/day. 
 
