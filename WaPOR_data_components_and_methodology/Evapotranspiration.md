@@ -177,9 +177,26 @@ Some of the external input data sources (land surface temperature, meteorologica
 The collection of optical satellite data can be hampered by the presence of clouds, reducing the information on temporal variability. Although both aspects are accommodated for within the data processing chain, its implications should be understood when considering the results: the quality of the E, T, and I data component is a combination of the accuracy of the algorithms and the quality of the external data. The NDVI quality layer is provided to indicate the quality of the external optical satellite  data. The LST quality layer is provided to indicate the quality of the external thermal satellite data which is used to compute the soil moisture stress.   
 
 ### Functions and flowcharts  
+*Transpiration functions*  
 |(Intermediate) data component| Functions|Module|
 |--|--|--|
 |1 Leaf Area Index | vegetation_cover<br>leaf_area_index|Leaf|
+|2 Surface Roughness |roughness_length<br>obstacle_height<br>development_height|Roughness|
+|3 Stress Factors|stress_moisture<br>stress_radiation<br>stress_temperature<br>stress_vpd|Stress|
+|4 Net Radiation|latent_heat_daily<br>air_pressure_daily<br>air_temperature_kelvin_daily<br>vapour_pressure_from_specific_humidity_daily|Meteo|
+|4 Net Radiation|interception_wm2<br>longwave_radiation_fao<br>net_radiation|Radiation| 
+|5 Transpiration|effective_leaf_area_index|Leaf|
+|5 Transpiration|soil_fraction<br>net_radiation_canopy|Radiation|
+|5 Transpiration|initial_canopy_aerodynamic_resistance<br>initial_daily_transpiration|Neutral|
+|5 Transpiration|atmospheric_canopy_resistance<br>canopy_resistance|Resistance|
+|5 Transpiration|initial_friction_velocity_daily<br>initial_sensible_heat_flux_canopy_daily<br>transpiration<br>transpiration_mm|Unstable|
+|5 Transpiration|wind_speed_blending_height_daily|Meteo|
+
+
+
+
+
+
 
 
 
