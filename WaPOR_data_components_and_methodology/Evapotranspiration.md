@@ -197,8 +197,8 @@ The collection of optical satellite data can be hampered by the presence of clou
 
 |(Intermediate) data component| Functions|Module|
 |--|--|--|
-|Soil Heat Flux|bare_soil_heat_flux<br>damping_depth<br>soil_thermal_conductivity<br>volumetric_heat_capacity<br>soil_fraction<br>net_radiation_soil<br>soil_heat_flux|Radiation|
-|Soil Heat Flux|latitude_rad|Solar Radiation|
+|6 Soil Heat Flux|bare_soil_heat_flux<br>damping_depth<br>soil_thermal_conductivity<br>volumetric_heat_capacity<br>soil_fraction<br>net_radiation_soil<br>soil_heat_flux|Radiation|
+|6 Soil Heat Flux|latitude_rad|Solar Radiation|
 |7 Evaporation|soil_fraction<br>net_radiation_soil|Radiation|
 |7 Evaporation|soil_resistance|Resistance|
 |7 Evaporation|initial_soil_aerodynamic_resistance<br>initial_daily_evaporation|Neutral|
@@ -206,10 +206,26 @@ The collection of optical satellite data can be hampered by the presence of clou
 |7 Evaporation|wind_speed_blending_height_daily|Meteo|
 |7 Evaporation|daily_solar_radiation_toa|Solar_radiation|
 
+#### Leaf Area Index  
+![lai.png](https://bitbucket.org/repo/LbaLA5k/images/1250414397-lai.png)
+
+#### Surface Roughness  
+![roughness.png](https://bitbucket.org/repo/LbaLA5k/images/3670679266-roughness.png)
+
+#### Stress Factors  
+![stress.png](https://bitbucket.org/repo/LbaLA5k/images/2867138162-stress.png)
 
 
+#### Net Radiation  
+![net_radiation.png](https://bitbucket.org/repo/LbaLA5k/images/3505102129-net_radiation.png)
+#### Transpiration
+![transpiration.png](https://bitbucket.org/repo/LbaLA5k/images/140091430-transpiration.png)
 
+#### Soil Heat Flux  
+![soil_heat_flux.png](https://bitbucket.org/repo/LbaLA5k/images/4156833485-soil_heat_flux.png)
 
+#### Evaporation  
+![evaporation.png](https://bitbucket.org/repo/LbaLA5k/images/3704767833-evaporation.png)
 
 
 
