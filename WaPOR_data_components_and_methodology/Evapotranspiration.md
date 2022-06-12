@@ -154,11 +154,13 @@ Both the aerodynamic resistance under non-neutral conditions and the sensible he
 #### ET conversion to mm  
 When the aerodynamic resistances are solved, evaporation and transpiration can be calculated. At this stage of the calculations they are still expressed as the available energy for evaporation and transpiration [W m<sup>-2</sup>], hence the notation: &lambda; ET, &lambda; E, &lambda; T in the P-M equation. These are then converted to mm:  
 
-![AET18.png](https://bitbucket.org/repo/Lbe5nML/images/207710032-AET18.png)
-Where t_{day} is the number of seconds in a day (86,400) and \lambda is the latent heat of evaporation which is a function of temperature, \lambda at 293 K is equal to 2,453,780.
-\bigmA similar equation can be used for \lambda ET, \lambda T. The equation for \lambda is as follows:
+![AET18.png](https://bitbucket.org/repo/Lbe5nML/images/207710032-AET18.png)  
+Where t_{day} is the number of seconds in a day (86,400) and &lambda; is the latent heat of evaporation which is a function of temperature, \lambda at 293 K is equal to 2,453,780.  
+
+A similar equation can be used for &lambda; ET, &lambda; T. The equation for \lambda is as follows:
 
 ![AET19.png](https://bitbucket.org/repo/Lbe5nML/images/2327697553-AET19.png)  
+
 Where c = -2,361 J/kg/C and &lambda;<sub>0</sub> = 2,501,000 J/kg  
 
 ### Processing approach  
@@ -193,7 +195,8 @@ The collection of optical satellite data can be hampered by the presence of clou
 |5 Transpiration|initial_friction_velocity_daily<br>initial_sensible_heat_flux_canopy_daily<br>transpiration<br>transpiration_mm|Unstable|
 |5 Transpiration|wind_speed_blending_height_daily|Meteo|
 
-*Evaporation functions*  
+
+*Evaporation functions*   
 
 |(Intermediate) data component| Functions|Module|
 |--|--|--|
@@ -207,29 +210,22 @@ The collection of optical satellite data can be hampered by the presence of clou
 |7 Evaporation|daily_solar_radiation_toa|Solar_radiation|
 
 #### Leaf Area Index  
-![lai.png](https://bitbucket.org/repo/LbaLA5k/images/1250414397-lai.png)
+![lai.png](https://bitbucket.org/repo/LbaLA5k/images/1250414397-lai.png)  
 
 #### Surface Roughness  
-![roughness.png](https://bitbucket.org/repo/LbaLA5k/images/3670679266-roughness.png)
+![roughness.png](https://bitbucket.org/repo/LbaLA5k/images/3670679266-roughness.png)  
 
 #### Stress Factors  
-![stress.png](https://bitbucket.org/repo/LbaLA5k/images/2867138162-stress.png)
-
+![stress.png](https://bitbucket.org/repo/LbaLA5k/images/2867138162-stress.png)  
 
 #### Net Radiation  
-![net_radiation.png](https://bitbucket.org/repo/LbaLA5k/images/3505102129-net_radiation.png)
+![net_radiation.png](https://bitbucket.org/repo/LbaLA5k/images/3505102129-net_radiation.png)  
+
 #### Transpiration
-![transpiration.png](https://bitbucket.org/repo/LbaLA5k/images/140091430-transpiration.png)
+![transpiration.png](https://bitbucket.org/repo/LbaLA5k/images/140091430-transpiration.png)  
 
 #### Soil Heat Flux  
-![soil_heat_flux.png](https://bitbucket.org/repo/LbaLA5k/images/4156833485-soil_heat_flux.png)
+![soil_heat_flux.png](https://bitbucket.org/repo/LbaLA5k/images/4156833485-soil_heat_flux.png)  
 
 #### Evaporation  
 ![evaporation.png](https://bitbucket.org/repo/LbaLA5k/images/3704767833-evaporation.png)
-
-
-
-
-
-
-<not finished yet>
