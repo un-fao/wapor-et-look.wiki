@@ -161,8 +161,27 @@ Where t_{day} is the number of seconds in a day (86,400) and \lambda is the late
 ![AET19.png](https://bitbucket.org/repo/Lbe5nML/images/2327697553-AET19.png)  
 Where c = -2,361 J/kg/C and &lambda;<sub>0</sub> = 2,501,000 J/kg  
 
-#### Processing approach  
+### Processing approach  
 For implementation of the P-M equation in an operational environment using remote sensing data, the P-M equation is dissected to the level of the input data, consisting of 7 (final or intermediate) data components:  
+
+![ETI_v2_Box8.png](https://bitbucket.org/repo/LbaLA5k/images/3444793977-ETI_v2_Box8.png)   
+
+* Solar radiation, Weather data and Precipitation are daily inputs.  
+* Soil moisture stress, NDVI and Surface albedo are dekadal inputs.  
+* Calculating E and T requires input from all seven data components while I only requires input from NDVI and Precipitation.  
+* Land Cover input is used to derive surface roughness and minimum stomatal resistance.  
+
+### Challenges  
+Some of the external input data sources (land surface temperature, meteorological data) have a lower spatial resolution than the level 2 and level 3 data components. The spatial variability of these data sources is therefore limited, thereby affecting the resulting E and T data component.   
+
+The collection of optical satellite data can be hampered by the presence of clouds, reducing the information on temporal variability. Although both aspects are accommodated for within the data processing chain, its implications should be understood when considering the results: the quality of the E, T, and I data component is a combination of the accuracy of the algorithms and the quality of the external data. The NDVI quality layer is provided to indicate the quality of the external optical satellite  data. The LST quality layer is provided to indicate the quality of the external thermal satellite data which is used to compute the soil moisture stress.   
+
+### Functions and flowcharts  
+|(Intermediate) data component| Functions|Module|
+|--|--|--|
+|1 Leaf Area Index | vegetation_cover<br>leaf_area_index|Leaf|
+
+
 
 
 <not finished yet>
