@@ -1,8 +1,8 @@
-# Sentinel-2  
+## Sentinel-2  
 
 The Sentinel-2 satellites are together with Landsat the primary source for optical data at 100m (L2) and 30m (L3). Sentinel-2 is a European wide-swath, high-resolution, multi-spectral imaging mission. Currently, two satellites are in orbit (Sentinel-2A and Sentinel-2B), flying in the same orbit but with a 180 degrees phase difference. The MSI sensor samples 13 spectral bands, with four bands at 10m, six bands at 20m and three bands at 60m spatial resolution. Sentinel-2A has been in orbit since 23 June 2015, and Sentinel-2B launched on 7 March 2017, together providing a five-daily global coverage.  
 
-## Purpose of data  
+### Purpose of data  
 Sentinel 2 satellites are used for both WaPOR L2 (resampled to 100m) and L3 (resampled to 30m) to produce the following data components:  
 ‐	NDVI/fAPAR composites for Level 2  
 ‐	NDVI/fAPAR composites for Level 3  
@@ -12,7 +12,7 @@ Sentinel 2 satellites are used for both WaPOR L2 (resampled to 100m) and L3 (res
 ‐	Paddy rice mapping at Level 2 (only for Sri Lanka)  
 ‐	Thermal sharpening at Level 2  
 
-## Approach  
+### Approach  
 Both Sentinel-2A and 2B data is used.  
 
 | Band | Resolution | Central Wavelength | Description                      | Application                        |
@@ -37,12 +37,12 @@ Both Sentinel-2A and 2B data is used.
 
 **Level 3 data production:** The Sentinel-2 satellites are together with Landsat the primary source for 30m optical data. The Level 3 uses both Sentinel-2 L1C top of atmosphere reflectances and L2A bottom of atmosphere reflectances data, depending on its availability. For both L1c and L2a data the cloud masking is done manually to ensure a maximum amount of data is made available and clouds are minimized. The Sentinel-2 L1C data is atmospherically and topographic corrected using an in-house package ATCOR which is very similar to the Sen2cor approach used for Sentinel-2 L1C.  
 
-## Challenges  
+### Challenges  
 The operational use of Sentinel-2 at a continental scale comes with a few challenges. One is the large amount of data. A total of 4250 tiles need to be processed to cover Africa, the Near East and Sri Lanka With each tile approximately 800 MB large, and with approximately 2 images are available per dekad, a total of 6.8 TB of input data is generated per dekad. To handle these data volumes, the resampling of 10m to 100m data could be done in the cloud. The European Commission has deployed cloud-based platforms to provide centralised access to the Sentinel-2 data, as well as processing tools, i.e. the DIAS, or Data and Information Access Services. An agile set-up is used, enabling an easy switch between data platforms in case there are stability/data availability issues on a certain platform.   
 
 Another challenge when producing time series is the high cloud cover that occurs over certain areas.  
 
-## Alternative sources  
+### Alternative sources  
 For level 2 the Sentinel-2 satellites are the best currently available at the sub-100m resolution. No alternatives are currently foreseen. Proba-V has been discontinued. Landsat is not considered as a viable high resolution alternative, due to its low revisiting time. The other alternative would be to resample a lower resolution source to a higher resolution, for example MODIS, VIIRS or Sentinel-3. However, this would result in reduced quality of the final product.  
 
 For level 3 alternative sources are Landsat, and potentially ASTER or CBERS.
