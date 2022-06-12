@@ -178,6 +178,7 @@ The collection of optical satellite data can be hampered by the presence of clou
 
 ### Functions and flowcharts  
 *Transpiration functions*  
+
 |(Intermediate) data component| Functions|Module|
 |--|--|--|
 |1 Leaf Area Index | vegetation_cover<br>leaf_area_index|Leaf|
@@ -191,6 +192,20 @@ The collection of optical satellite data can be hampered by the presence of clou
 |5 Transpiration|atmospheric_canopy_resistance<br>canopy_resistance|Resistance|
 |5 Transpiration|initial_friction_velocity_daily<br>initial_sensible_heat_flux_canopy_daily<br>transpiration<br>transpiration_mm|Unstable|
 |5 Transpiration|wind_speed_blending_height_daily|Meteo|
+
+*Evaporation functions*  
+
+|(Intermediate) data component| Functions|Module|
+|--|--|--|
+|Soil Heat Flux|bare_soil_heat_flux<br>damping_depth<br>soil_thermal_conductivity<br>volumetric_heat_capacity<br>soil_fraction<br>net_radiation_soil<br>soil_heat_flux|Radiation|
+|Soil Heat Flux|latitude_rad|Solar Radiation|
+|7 Evaporation|soil_fraction<br>net_radiation_soil|Radiation|
+|7 Evaporation|soil_resistance|Resistance|
+|7 Evaporation|initial_soil_aerodynamic_resistance<br>initial_daily_evaporation|Neutral|
+|7 Evaporation|evaporation<br>evaporation_mm<br>initial_friction_velocity_soil_daily<br>initial_sensible_heat_flux_soil_daily|Unstable|
+|7 Evaporation|wind_speed_blending_height_daily|Meteo|
+|7 Evaporation|daily_solar_radiation_toa|Solar_radiation|
+
 
 
 
