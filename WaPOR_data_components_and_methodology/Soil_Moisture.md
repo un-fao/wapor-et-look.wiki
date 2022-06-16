@@ -56,4 +56,10 @@ g = gravitational constant
 H = heat flux  
 ρ = air density  
 c<sub>p</sub> = specific heat  
-z<sub>t</sub> = temperature scaling surface length &theta; = potential temperature
+z<sub>t</sub> = temperature scaling surface length &theta; = potential temperature  
+
+The heat flux can be written as:  
+eq5  
+When rearranged to solve for r<usb>a,h</sub>:  
+eq6  
+Assuming &Delta;T \\approx
