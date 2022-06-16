@@ -58,4 +58,23 @@ Where:
 
 This formulation better highlights the fact that, within the limits of the described model, NPP is only determined by six basic factors: fAPAR, soil moisture stress, radiation, temperature, land cover specific light use efficiency and CO<sub>2</sub>. Note that NPP<sub>max</sub> (Equation x4) represents the maximum obtainable NPP, for the (virtual) cases where fAPAR would be equal to one. At the same time, the above equations provide a practical method to bypass the differences in temporal (and spatial) resolution between the inputs. The meteorological inputs (R<sub>s</sub>, T<sub>min</sub>, T<sub>max</sub>) are provided on a daily basis, fAPAR and SM are derived from the dekadal data components and the final NPP product has a dekadal frequency. More details on the radiation data component, fAPAR and soil moisture stress can be found in the relevant sections of the WaPOR documentation.  
 
-#### Processing approach
+#### Processing approach  
+NPP is computed using a combination of daily weather data and solar radiation, dekadal fAPAR and soil moisture stress data and land cover information. The procedure according to Eerens et al. (2004) has been adopted, which is also visually illustrated in Figure x7. First, using Equation * and based on the daily meteo data R<sub>s</sub>, T<sub>min</sub>, T<sub>max</sub>, and the yearly fixed value of the CO<sub>2</sub> level, NPP<sub>max</sub> is calculated on a daily basis (NPP<sub>max,1</sub>. At the end of every dekad, a new data layer (NPP<sub>max,10</sub> is computed with the mean of the daily NPP<sub>max,1</sub> scenes. Next, NPP<sub>max,10</sub>, fAPAR, the land use efficiency and SM are simply multiplied to retrieve the final dekadal NPP output (Equation *).  
+
+![NPP_flowchart.png](https://bitbucket.org/repo/LbaLA5k/images/4099041716-NPP_flowchart.png)  
+***Figure x: Detailed process flow of NPP. Daily NPPmax is estimated based on meteorological data.  At the end of each dekad, a mean value composite of these NPPmax images is calculated. The final NPP10 product is retrieved by the simple multiplication of the mean value composite NPPmax  with the fAPAR, soil moisture stress and the land cover dependent light use efficiency.***  
+
+#### Challenges  
+
+Effects of several potentially important factors, such as nutrient deficiencies, pests and plant diseases are omitted in the calculation of the NPP product. However, it might be argued that the adverse effects of diseases and shortages of nutrients are manifested (sooner or later) via the remote sensing-derived fAPAR.  
+
+The collection of optical satellite data can be hampered by the presence of clouds, reducing the information on temporal variability. The quality of the NPP data component is a combination of the accuracy of the algorithms and the quality of the external data. The NDVI quality layer is provided to indicate the quality of the external optical satellite data.  
+
+#### Functions and flowcharts
+| |Functions | Module |
+|--|--|--|
+|NPP | Fpar<br>ParCo2_level_annual<br>Temperature_dependency<br>Co2_o2_specificity_ratio<br>Inhibition_constant_o2<br>Affinity_constant_co2<br>Co2_fertilisation<br>Autotrophic_respiration<br>Net_primary_production_max<br>Net_primary_production	| Biomass |
+
+
+	•	mean_temperature_kelvin_daily
+•	mean_temperature_kelvin_daytime	Meteo
