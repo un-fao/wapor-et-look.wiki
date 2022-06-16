@@ -1,0 +1,33 @@
+## Reference Evapotranspiration (RET) data component
+
+Reference evapotranspiration (RET) is defined as the evapotranspiration from a hypothetical reference crop. It simulates the behaviour of a well-watered grass surface and can be used to estimate potential ET for different crops by applying predefined crop coefficients. This information can be used in the design of irrigation schemes. Together with estimates of the evaporation, transpiration and interception, crop coefficients may be derived as the ratio between ETIa and RET. This information may be combined with land cover maps, to infer crop coefficients during the growing season for different type of crops. RET is not influenced by land cover and can be calculated using standard weather measurements and solar radiation.
+
+### WaPOR data component
+
+The reference evapotranspiration data component (RET) is produced at a spatial resolution of 20 km. The data are produced on a daily basis and pixel values represent the daily Reference ET24 in mm/day. The highest reference evapotranspiration values can be found in the Sahara desert and on the southern part of the Arabian Peninsula where RET values can reach 16 mm/day. Here, temperature and incoming solar radiation are high as it is close to the equator and the relative humidity is low. This creates potential for high evapotranspiration, though little water is actually available to fill this potential. The equatorial rainforests have a lower reference evapotranspiration compared to the desert area as the relative humidity is high, supressing the potential for evapotranspiration. In this area, the RET ranges from 1 to 5 mm/day.
+
+***Table 15: Overview of RET data component***
+
+|**Data component**|**Unit**|**Range**|**Use**|**Temporal resolution**
+|--|--|--|--|--|
+|Reference ET|mm/day| 0.5-16 | Can be used to estimate potential ET for different crops by applying predefined crop coefficients | daily|
+
+### Methodology
+Reference evapotranspiration is calculated in a similar way as evaporation and transpiration, applying the Penman-Monteith equation. The main differences are that for calculating RET some of the variables are predefined (i.e. crop height, bulk surface resistance and albedo) and E and T are not calculated separately (see Eq 31). The theoretical background behind the Penman-Monteith equation is given in the evapotranspiration methodology description.
+
+eq1  
+where:
+eq2  
+The aerodynamic equation for the reference crop is parametrized taking into account the crop height of 0.12m,
+The resistance to vapour flow from the transpiring reference crop is set to 70 sm-1 .<
+### Processing approach
+
+The input data components for the production of reference evapotranspiration (RET) are daily meteorological and solar radiation data. The FAO-56 procedure for the calculation of reference evapotranspiration has been split into two steps; one for obtaining the meteorological data, the other for calculating the reference evapotranspiration. The evapotranspiration of a well-watered field of grass is calculated under the current atmospheric conditions with the albedo for grass set to 0.23.
+
+### Challenges
+Since RET is produced at a resolution of 20 km, it has limited information on spatial variation compared to the other data components at level 2 (100m) and level 3 (30m).
+
+### Functions and flowcharts
+|**(Intermediate) data component**|**Functions**|**Module**|
+|--|--|--|
+|1 Meteorological data|Saturated_vapour_pressure_average<br>Air_pressure_daily<br>Vapour_pressure_from_specific_humidity<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily<br>Moist_air_density_daily<br>Air_density_daily<br>Latent_heat_daily<br>Slope_saturated_vapour_pressure_daily<br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|Meteo|
