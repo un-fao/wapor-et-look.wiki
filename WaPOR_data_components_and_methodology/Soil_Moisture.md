@@ -30,4 +30,10 @@ A drawback of this method is that it requires calibration by manual selection of
 The trapezoid, corners numbered A, B, C, D, are defined by the linear relationship between LST and vegetation cover under the two extreme conditions of the cold edge and the warm edge. The top line segment (A – B) shows this relationship under completely dry conditions (no available soil moisture). Point A represents bare soil. Point B represents full vegetation cover. The bottom line segment (D – C) represents soil moisture at field capacity. Again, on the left side (D) for bare soil and on the right side (C) for full vegetation cover. This linear relationship between LST and vegetation cover (under equal soil moisture conditions) is not only true for the extreme conditions but for each value of the soil moisture content, as shown by the soil wetness isolines in below figure.  
 
 ![trapezoid.png](https://bitbucket.org/repo/LbaLA5k/images/3338255622-trapezoid.png)  
-***Figure x: The trapezoidal vegetation coverage (Fc) / land surface temperature (LST) space (transposed axis). Points A, B, C and D are estimated for each separate pixel using modified Penman/Monteith equations. Source: Yang et al., 2015.***
+***Figure x: The trapezoidal vegetation coverage (Fc) / land surface temperature (LST) space (transposed axis). Points A, B, C and D are estimated for each separate pixel using modified Penman/Monteith equations. Source: Yang et al., 2015.***  
+
+The relative soil moisture content of a specific location (e.g. point E) can be derived from its relative distance to the cold edge (a) and warm edge (b) using:  
+![SMC1.png](https://bitbucket.org/repo/LbaLA5k/images/2484809100-SMC1.png)  
+Where:  
+![SMC2.png](https://bitbucket.org/repo/LbaLA5k/images/2142607268-SMC2.png)  
+![SMC3.png](https://bitbucket.org/repo/LbaLA5k/images/1383773562-SMC3.png)
