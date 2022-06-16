@@ -96,11 +96,11 @@ Soil moisture content varies strongly in time and place.  The WaPOR-ETLook model
 ## Functions and flowcharts  
 
 The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)  and calculates the four cornerpoints of the vegetation cover - land surface temperature (LST) trapezoid. The actual vegetation cover and LST value are then used to estimate the relative soil moisture content and the soil moisture stress. The calculation procedure is divided into the following smaller steps:  
-* Air density (input to the other calculations)  
-* Atmospheric emissivity (input to the other calculations)  
-* Bare soil maximum temperature (one cornerpoint)  
-* Fully canopy maximum temperature (one cornerpoint)  
-* Soil moisture  
+- Air density (input to the other calculations)  
+- Atmospheric emissivity (input to the other calculations)  
+- Bare soil maximum temperature (one cornerpoint)  
+- Fully canopy maximum temperature (one cornerpoint)  
+- Soil moisture  
 
 |(Intermediate) data component | Functions | Module |
 |--|--|--|
@@ -114,3 +114,14 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 |5 Soil moisture | wet_bulb_temperature_kelvin_inst | Meteo|
 |5 Soil moisture | vegetation_cover | Leaf|
 |5 Soil moisture | wet_bulb_temperature_inst<br>minimum_temperature<br>maximum_temperature<br>soil_moisture_from_maximum_temperature | Soil Moisture|
+
+#### Air density  
+![instantaneous_air_density.png](https://bitbucket.org/repo/LbaLA5k/images/1766991273-instantaneous_air_density.png)  
+#### Atmospheric emissivity  
+![instantaneous_atmospheric_emissivity.png](https://bitbucket.org/repo/LbaLA5k/images/4254341230-instantaneous_atmospheric_emissivity.png)  
+#### Bare soil maximum temperature  
+![L1-SoilMoisture-bare-soil_v3.png](https://bitbucket.org/repo/LbaLA5k/images/3596730138-L1-SoilMoisture-bare-soil_v3.png)  
+#### Full canopy maximum temperature  
+![L1-SoilMoisture-canopy_v3.png](https://bitbucket.org/repo/LbaLA5k/images/719478826-L1-SoilMoisture-  canopy_v3.png)  
+#### Soil moisture
+![soil_moisture_index.png](https://bitbucket.org/repo/LbaLA5k/images/3136459908-soil_moisture_index.png)
