@@ -59,11 +59,11 @@ c<sub>p</sub> = specific heat
 z<sub>t</sub> = temperature scaling surface length &theta; = potential temperature  
 
 The heat flux can be written as:  
-eq5  
+![SMC5.png](https://bitbucket.org/repo/LbaLA5k/images/3001698476-SMC5.png)  
 When rearranged to solve for r<usb>a,h</sub>:  
-eq6  
+![SMC6.png](https://bitbucket.org/repo/LbaLA5k/images/242338700-SMC6.png)  
 Assuming &Delta;T &approx; &Delta;&theta; and by inserting equation 15 from Garrat (1992), the r<sub>a,h</sub> for the case of free convection can be calculated (independently of wind or friction velocity):  
-eq7  
+![SMC7.png](https://bitbucket.org/repo/LbaLA5k/images/3385214636-SMC7.png)  
 
 Finally, the aerodynamic resistance is computed for dry, bare soil and a full canopy; we adopt the lowest out of the two values computed for forced and free convection.  
 
@@ -75,4 +75,29 @@ The relative soil moisture content is determined for both the top soil and the r
 
 By using the relative soil moisture content the model is able to separate between evaporation and transpiration. Some studies use the triangle/trapezoid method to calculate the evaporative fraction directly, but then it is not possible to make the distinction between transpiration and evaporation. Hence the need for the ETLook model.
 The relative soil moisture content determines the availability of water for evaporation and transpiration. Whether this is reduced due to a shortage can be calculated with a stress factor. This stress factor for transpiration (S<sub>m</sub>) can be derived using the following relationship as defined in American Society of Civil Engineers (ASCE, 1996):  
-eq
+![SMC8.png](https://bitbucket.org/repo/LbaLA5k/images/2359372378-SMC8.png)  
+
+The tenacity factor K<sub>sf</sub> ranges from 1 for drought-sensitive plants to 3 for drought-insensitive (tenacious) plants. In version 2 a default value of 1.5 was chosen when no crop information is available but for version 3 a value of 1.0 is being tested. This will lead to a reduction in transpiration at similar soil moisture content values.  
+
+This soil moisture stress factor, ranging between 1 and 0, is used as input for the E and T to reduce evapotranspiration.  
+
+### Operational approach  
+
+At level 2 daily LST is used to calculate daily relative soil moisture content. The actual daily relative soil moisture content is combined with the soil moisture composite calculated for the previous day. Each soil moisture estimate has a concomitant weight which is based on the LST observation angle (angles close to nadir carry higher weights). Where daily relative soil moisture content is missing due to a missing LST observation, the previous day’s soil moisture estimate is used and the concomitant weight is reduced by 10%.  Daily relative soil moisture content is used to create dekadal soil moisture composites.   
+
+At level 3, relative soil moisture is first determined on instantaneous basis i.e. on the dates of the Landsat (and if necessary VIIRS) acquisitions from instantaneous LST images with cloud covered parts masked out.  Corresponding gaps in the soil moisture time series are filled using a smoothing method based on the Savitzky-Golay filter (Chen et al. 2004). The method was originally developed by the authors to smooth out noise in NDVI time series and deal with cloud contamination by approaching the data to the higher NDVI enveloppe. To smooth the soil moisture time series, a modified and more ‘neutral’ version of the method is applied: the linear interpolation is still followed by a Savitzky-Golay smoothing but the iterative process by which the values are approached to a higher enveloppe is skipped. It should be noted that the results of the smoothing are used on masked pixels only whereas unmasked pixel values are kept to maximize accuracy. The instantaneous soil moisture is then converted to dekadal output. Remaining large temporal data gaps due to cloud cover are filled with Level 2 relative soil moisture content data.  
+
+### Challenges   
+
+The soil moisture model is very sensitive to the correct estimation of the cornerpoints of the trapezoid, which again is sensitive to the quality of meteorological and LST inputs.  
+
+Soil moisture content varies strongly in time and place.  The WaPOR-ETLook model uses Land Surface Temperature as a proxy for soil moisture.  
+
+## Functions and flowcharts  
+
+The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)  and calculates the four cornerpoints of the vegetation cover - land surface temperature (LST) trapezoid. The actual vegetation cover and LST value are then used to estimate the relative soil moisture content and the soil moisture stress. The calculation procedure is divided into the following smaller steps:  
+* Air density (input to the other calculations)  
+* Atmospheric emissivity (input to the other calculations)  
+* Bare soil maximum temperature (one cornerpoint)  
+* Fully canopy maximum temperature (one cornerpoint)  
+* Soil moisture
