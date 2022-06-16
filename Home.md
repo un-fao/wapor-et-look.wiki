@@ -1,8 +1,6 @@
 # Welcome
 
-Welcome to the wiki!
-
-For the version 3 methodology:  
+Welcome to the wiki of the [WaPOR version 3 methodology](./WaPOR_version_3):  
 
 
 
