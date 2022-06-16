@@ -38,4 +38,5 @@ SM	=	Soil moisture stress reduction factor
 &varepsilon;<sub>_T</sub>	=	Normalized temperature effect [-]  
 &varepsilon;<sub>CO2</sub>	=	Normalized CO2 fertilization effect [-]  
 &varepsilon;<sub>AR</sub>	=	Fraction kept after autotrophic respiration, equals to 0.5 [-]  
-&varepsilon;<sub>RES</sub>	=	Fraction kept after residual effects (including soil moisture stress)[-]
+&varepsilon;<sub>RES</sub>	=	Fraction kept after residual effects (including soil moisture stress)[-]  
+&epsilon;
