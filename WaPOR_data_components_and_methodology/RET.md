@@ -15,15 +15,34 @@ The reference evapotranspiration data component (RET) is produced at a spatial r
 
 ### Methodology
 Reference evapotranspiration is calculated in a similar way as evaporation and transpiration, applying the Penman-Monteith equation. The main differences are that for calculating RET some of the variables are predefined (i.e. crop height, bulk surface resistance and albedo) and E and T are not calculated separately (see Eq 31). The theoretical background behind the Penman-Monteith equation is given in the evapotranspiration methodology description.
-
-eq1  
+![RET1.png](https://bitbucket.org/repo/LbaLA5k/images/3451846447-RET1.png)  
 where:
-eq2  
+&lambda:	latent heat of evaporation [J kg<sup>-1</sup>]
+E	evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]
+T	transpiration [kg m<sup>-2</sup> s<sup>-1</sup>]
+R<sub>n</sub>	 net radiation [W m<sup>-2</sup>] 
+G 	 soil heat flux [W m<sup>-2</sup>]
+&rho:<sub>a</sub> 	 air density [kg m<sup>-3</sup>]
+c<sub>p</sub> 	 specific heat of dry air [J kg<sup>-1</sup> K<sup>-1</sup>] 
+e<sub>a</sub> 	 actual vapour pressure of the air [Pa]
+e<sub>s</sub> 	 saturated vapour pressure [Pa] 
+&Delta; 	 slope of the saturation vapour pressure vs. temperature curve [Pa K<sup>-1</sup>] 
+&gamma; 	 psychrometric constant [Pa K<sup>-1</sup>]
+r<sub>a</sub> 	 aerodynamic resistance [s m<sup>-1</sup>]  
+The soil heat flux G is considered to be net 0 for the whole day.
+
+
+
+![RET2.png](https://bitbucket.org/repo/LbaLA5k/images/2336882715-RET2.png)  
+
 The aerodynamic equation for the reference crop is parametrized taking into account the crop height of 0.12m,
 The resistance to vapour flow from the transpiring reference crop is set to 70 sm-1 .<
 ### Processing approach
 
 The input data components for the production of reference evapotranspiration (RET) are daily meteorological and solar radiation data. The FAO-56 procedure for the calculation of reference evapotranspiration has been split into two steps; one for obtaining the meteorological data, the other for calculating the reference evapotranspiration. The evapotranspiration of a well-watered field of grass is calculated under the current atmospheric conditions with the albedo for grass set to 0.23.
+
+### Processing approach  
+The input data components for the production of reference evapotranspiration (RET) are daily meteorological and solar radiation data. The FAO-56 procedure for the calculation of reference evapotranspiration has been split into two steps; one for obtaining the meteorological data, the other for calculating the reference evapotranspiration. The evapotranspiration of a well-watered field of grass is calculated under the current atmospheric conditions with the albedo for grass set to 0.23.  
 
 ### Challenges
 Since RET is produced at a resolution of 20 km, it has limited information on spatial variation compared to the other data components at level 2 (100m) and level 3 (30m).
@@ -32,3 +51,9 @@ Since RET is produced at a resolution of 20 km, it has limited information on sp
 |**(Intermediate) data component**|**Functions**|**Module**|
 |--|--|--|
 |1 Meteorological data|Saturated_vapour_pressure_average<br>Air_pressure_daily<br>Vapour_pressure_from_specific_humidity<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily<br>Moist_air_density_daily<br>Air_density_daily<br>Latent_heat_daily<br>Slope_saturated_vapour_pressure_daily<br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|Meteo|
+|2 Reference evapotranspiration|longwave_radiation_fao_etref<br>net_radiation_grass|Radiation|
+|2 Reference evapotranspiration|et_reference<br>et_reference_mm|evapotranspiration|
+
+#### Meteorological data  
+
+#### Reference evapotranspiration
