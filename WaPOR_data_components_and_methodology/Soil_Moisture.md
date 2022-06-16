@@ -48,4 +48,12 @@ Part of the warming of the land surface is lost again through the sensible heat 
 
 The method to calculate the aerodynamic resistance to heat transfer is based on equations A1 (full canopy), A6 (bare) and A7 (soil) of Sánchez, Caselles and Kustas (2008).  The aerodynamic resistance is strongly determined by wind speed which in WaPOR is derived from model data such as GEOS-5 and ERA5. Under certain conditions the GEOS-5 and ERA5 windspeed get unrealistically low. In reality, if the surface heat flux gets sufficiently high, it will generate turbulence which provides a negative feedback on that heat flux and surface temperature. With the WaPOR v2 model, this feedback was missing which led to conditions with very low wind (< 1 m/s) yet at the same time a very high heat flux, and unrealistically high (dry) surface temperatures.  
 
-For these situations with free convection, an alternative method to calculate the aerodynamic resistance is used. Garrat (1992) explored the theoretical upper limit of the land surface temperature and proposes to calculate the air-surface temperature difference with an alternative relation when wind speeds are low and the friction velocity is no longer a physically meaningful quantity:
+For these situations with free convection, an alternative method to calculate the aerodynamic resistance is used. Garrat (1992) explored the theoretical upper limit of the land surface temperature and proposes to calculate the air-surface temperature difference with an alternative relation when wind speeds are low and the friction velocity is no longer a physically meaningful quantity:  
+![SMC4.png](https://bitbucket.org/repo/LbaLA5k/images/3831187246-SMC4.png) *(equation 15, Garrat (1992))*  
+with:  
+k = von Karman constant  
+g = gravitational constant  
+H = heat flux  
+ρ = air density  
+c<sub>p</sub> = specific heat  
+z<sub>t</sub> = temperature scaling surface length &theta; = potential temperature
