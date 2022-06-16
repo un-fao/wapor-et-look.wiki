@@ -103,13 +103,14 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 * Soil moisture  
 
 |(Intermediate) data component | Functions | Module |
-|--|--|
-|1 Air density |  | Meteo |
-|2 Atmospheric emissivity |  | Meteo |
-|3 Bare soil maximum temperature |  | Meteo |
-|3 Bare soil maximum temperature |  | Soil Moisture|
-|4 Full canopy maximum temperature |  | Meteo|
-|4 Full canopy maximum temperature |  | Soil Moisture|
-|5 Soil moisture |  | Meteo|
-|5 Soil moisture |  | Leaf|
-|5 Soil moisture |  | Soil Moisture|
+|--|--|--|
+|1 Air density | Air_Temperature_kelvin_inst<br>Vapour_pressure_from_specific_humidity_inst<br>Moist_air_density_inst<br>Dry_air_density_inst<br>Air_density_inst | Meteo |
+|2 Atmospheric emissivity |Vapour_pressure_from_specific_humidity_inst<br>Air_Temperature_kelvin_inst | Meteo |
+|2 Atmospheric emissivity | Atmospheric_emissivity_inst | Soil Moisture |
+|3 Bare soil maximum temperature | Air_Temperature_kelvin_inst | Meteo |
+|3 Bare soil maximum temperature | wind_speed_blending_height_bare<br>net_radiation_bare<br>friction_velocity_bare_inst<br>sensible_heat_flux_bare<br>monin_obukhov_length_bare<br>wind_speed_soil_inst<br>maximum_temperature_bare<br>aerodynamical_resistance_free_convection_bare<br>aerodynamical_resistance_forced_convection_soil<br>aerodynamical_resistance_forced_convection_bare  | Soil Moisture|
+|4 Full canopy maximum temperature | Air_Temperature_kelvin_inst | Meteo|
+|4 Full canopy maximum temperature | wind_speed_blending_height_full_inst<br>net_radiation_full<br>friction_velocity_full_inst<br>sensible_heat_flux_full<br>monin_obukhov_length_full<br>aerodynamical_resistance_free_convection_full<br>aerodynamical_resistance_forced_convection_full<br>maximum_temperature_full | Soil Moisture|
+|5 Soil moisture | wet_bulb_temperature_kelvin_inst | Meteo|
+|5 Soil moisture | vegetation_cover | Leaf|
+|5 Soil moisture | wet_bulb_temperature_inst<br>minimum_temperature<br>maximum_temperature<br>soil_moisture_from_maximum_temperature | Soil Moisture|
