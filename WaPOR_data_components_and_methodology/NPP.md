@@ -16,3 +16,26 @@ The Net Primary Production component (NPP) is produced using the same processing
 |Data component	| Unit | Range | Use | Temporal resolution|
 |--|--|--|--|--|
 |Net primary Production (NPP) |	gC/m<sup>2</sup>/day | 0-5.4 (typical values in region of interest)<br>0-13.5 (theoretical range) | Indicates the conversion of carbon dioxide into biomass driven by photosynthesis; Used to calculate TBP data component|dekadal|
+
+Calculating NPP requires daily input from Weather data (Tmin/Tmax) and Solar radiation, as well as dekadal inputs from fAPAR and Soil moisture stress. Land Cover is an indirect input as Light Use Efficiency (LUE) is land cover specific. NPP is in turn used as input to compute total aboveground biomass production.  
+
+### Methodology  
+
+NPP is derived from satellite imagery, land cover information and meteorological data. The core of the methodology has been detailed in Veroustraete et al. (2002), whilst the practical implementation is described in Eerens et al. (2004). These methodologies were improved within the framework of the Copernicus Global Land Component  ((http://land.copernicus.eu/global/products/dmp), the most important change being the incorporation of biome-specific light use efficiencies (LUEs). WaPOR applies this updated methodology. Specifically for WaPOR, two additional changes were made: (i) a reduction factor for soil moisture stress (SM) that accounts for short-term water deficiency was added, and (ii) the application of light use efficiencies (LUEs) specific to the type of natural vegetation and the type of crops classified within WaPOR. More information on the computation of this soil moisture stress factor and more details on LUEs can be found in the relevant documentation.  
+
+The method to compute Net Primary Production is based on Monteith (1972), which describes ecosystem productivity in response to solar radiation. The full equation as adopted in WaPOR is expressed in below equation. In the following sections, several factors of this equation are further elaborated upon.  
+
+![NPP1.png](https://bitbucket.org/repo/LbaLA5k/images/1553960584-NPP1.png)  
+
+Where:
+NPP		Net Primary Production [gC/m²/day]
+Sc		Scaling factor from DMP to NPP	(=0.045) [-]
+R<sub>s</sub>		Total shortwave incoming radiation [GJT/ha/day]
+&varepsilon;<sub>p</sub>		Climate efficiency (0.48) [JP/JT]
+fAPAR		Fraction of photosynthetically active radiation absorbed by green vegetation [JPA/JP]
+SM		Soil moisture stress reduction factor
+&varepsilon;<sub>lue</sub>		Light use efficiency (DM=Dry Matter) at optimum conditions [kgDM/GJPA]
+&varepsilon;<sub>_T</sub>		Normalized temperature effect [-]
+&varepsilon;<sub>CO2</sub>		Normalized CO2 fertilization effect [-]
+&varepsilon;<sub>AR</sub>		Fraction kept after autotrophic respiration, equals to 0.5 [-]
+&varepsilon;<sub>RES</sub>		Fraction kept after residual effects (including soil moisture stress)[-]
