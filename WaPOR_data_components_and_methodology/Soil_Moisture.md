@@ -62,4 +62,17 @@ The heat flux can be written as:
 eq5  
 When rearranged to solve for r<usb>a,h</sub>:  
 eq6  
-Assuming &Delta;T &approx;
+Assuming &Delta;T &approx; &Delta;&theta; and by inserting equation 15 from Garrat (1992), the r<sub>a,h</sub> for the case of free convection can be calculated (independently of wind or friction velocity):  
+eq7  
+
+Finally, the aerodynamic resistance is computed for dry, bare soil and a full canopy; we adopt the lowest out of the two values computed for forced and free convection.  
+
+For bare soil, the soil heat flux (G) also has to be included, assuming a fixed fraction of the net radiation of 0.35. Soil heat flux does not need to be included for a fully vegetated surface as the soil surface is not directly heated by incoming radiation.  
+
+This method is applied on a pixel-by-pixel basis with no spatial dependencies, making it possible to apply the same methodology for different regions in a consistent manner. However, parameterising the soil moisture algorithm on a continental scale is challenging, particularly at continental level where relative soil moisture content, vegetation cover and weather conditions vary greatly (e.g. the dry Saharan desert and the wet tropical rainforests present extreme opposites). A specific challenge lies in the determination of the reference values for the corner points of the warm edge. Calculation of these hypothetical values depends on a number of assumptions under extreme conditions which can be challenging to estimate. The surface albedo intermediate data component is used to provide the minimum and maximum surface albedo which is input to the Yang algorithm. The surface albedo for point A (high surface albedo) and point B (low surface albedo) has been determined with the use of the albedo time series for each pixel, obtained from the albedo intermediate data component. By using these values instead of constant values, it is ensured that the theoretical maximum LST is being derived using realistic surface albedo values.  
+
+The relative soil moisture content is determined for both the top soil and the root zone. Therefore the same relative soil moisture content is used for the determination of evaporation and transpiration, albeit in different formulations. Soil moisture stress limits transpiration by means of the canopy resistance. For evaporation the relative soil moisture content is used to model the soil resistance. The vegetation cover determines the route of the water flow, i.e. through transpiration or evaporation.  
+
+By using the relative soil moisture content the model is able to separate between evaporation and transpiration. Some studies use the triangle/trapezoid method to calculate the evaporative fraction directly, but then it is not possible to make the distinction between transpiration and evaporation. Hence the need for the ETLook model.
+The relative soil moisture content determines the availability of water for evaporation and transpiration. Whether this is reduced due to a shortage can be calculated with a stress factor. This stress factor for transpiration (S<sub>m</sub>) can be derived using the following relationship as defined in American Society of Civil Engineers (ASCE, 1996):  
+eq
