@@ -62,4 +62,4 @@ The heat flux can be written as:
 eq5  
 When rearranged to solve for r<usb>a,h</sub>:  
 eq6  
-Assuming &Delta;T \\approx
+Assuming &Delta;T &approx;
