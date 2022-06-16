@@ -100,4 +100,16 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 * Atmospheric emissivity (input to the other calculations)  
 * Bare soil maximum temperature (one cornerpoint)  
 * Fully canopy maximum temperature (one cornerpoint)  
-* Soil moisture
+* Soil moisture  
+
+|(Intermediate) data component | Functions | Module |
+|--|--|
+|1 Air density |  | Meteo |
+|2 Atmospheric emissivity |  | Meteo |
+|3 Bare soil maximum temperature |  | Meteo |
+|3 Bare soil maximum temperature |  | Soil Moisture|
+|4 Full canopy maximum temperature |  | Meteo|
+|4 Full canopy maximum temperature |  | Soil Moisture|
+|5 Soil moisture |  | Meteo|
+|5 Soil moisture |  | Leaf|
+|5 Soil moisture |  | Soil Moisture|
