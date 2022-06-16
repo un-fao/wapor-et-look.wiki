@@ -5,9 +5,14 @@ Net Primary Production (NPP) is a fundamental characteristic of an ecosystem, ex
 
 ![NPP_fluxes.jpg](https://bitbucket.org/repo/LbaLA5k/images/2754965515-NPP_fluxes.jpg)  
 
-***Figure 6: The component fluxes and processes in ecosystem productivity. GPP: Gross Primary Production, NPP: Net Primary Production, NEP: Net Ecosystem Production, NBP: Net Biome Production (Valentini, 2003)***  
+***Figure x: The component fluxes and processes in ecosystem productivity. GPP: Gross Primary Production, NPP: Net Primary Production, NEP: Net Ecosystem Production, NBP: Net Biome Production (Valentini, 2003)***  
 
 ### WaPOR data component  
 
-The Net Primary Production component (NPP) is produced using the same processing chain at all resolution levels. The data are delivered on a dekadal basis at all levels, where pixel values represent the average daily net primary production for that specific dekad in gC/m<sup>2</sup>/day. In some cases, such as for agricultural purposes, it is more appropriate to measure Dry Matter Production (DMP, in kgDM/ha/day). NPP can be converted to DMP using a constant scaling factor of 0.45 gC/gDM (Ajtay et al., 1979). Therefore 1 gC/m<sup>2</sup>/day (NPP) = 22.222 kgDM/ha/day (DMP). Typical values for NPP within the region vary between 0 and 5.4 gC/m²/day (NPP), or 0 to 120 kgDM/ha/day (DMP), although higher values can occur (theoretically up to 320 kgDM/ha/day).
-Table 19:  Overview of NPP data component
+The Net Primary Production component (NPP) is produced using the same processing chain at all resolution levels. The data are delivered on a dekadal basis at all levels, where pixel values represent the average daily net primary production for that specific dekad in gC/m<sup>2</sup>/day. In some cases, such as for agricultural purposes, it is more appropriate to measure Dry Matter Production (DMP, in kgDM/ha/day). NPP can be converted to DMP using a constant scaling factor of 0.45 gC/gDM (Ajtay et al., 1979). Therefore 1 gC/m<sup>2</sup>/day (NPP) = 22.222 kgDM/ha/day (DMP). Typical values for NPP within the region vary between 0 and 5.4 gC/m<sup>2</sup>/day (NPP), or 0 to 120 kgDM/ha/day (DMP), although higher values can occur (theoretically up to 320 kgDM/ha/day).  
+
+***Table x:  Overview of NPP data component  
+
+|Data component	| Unit | Range | Use | Temporal resolution|
+|--|--|--|--|--|
+|Net primary Production (NPP) |	gC/m<sup>2</sup>/day | 0-5.4<br>0-13.5 | Indicates the conversion of carbon dioxide into biomass driven by photosynthesis; Used to calculate TBP data component|dekadal|
