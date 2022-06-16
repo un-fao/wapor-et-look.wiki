@@ -31,12 +31,11 @@ Where:
 NPP	=	Net Primary Production [gC/m²/day]  
 Sc	=	Scaling factor from DMP to NPP	(=0.045) [-]  
 R<sub>s</sub>	=	Total shortwave incoming radiation [GJT/ha/day]  
-&varepsilon;<sub>p</sub>	=	Climate efficiency (0.48) [JP/JT]  
+&epsilon;<sub>p</sub>	=	Climate efficiency (0.48) [JP/JT]  
 fAPAR	=	Fraction of photosynthetically active radiation absorbed by green vegetation [JPA/JP]   
 SM	=	Soil moisture stress reduction factor  
-&varepsilon;<sub>lue</sub>	=	Light use efficiency (DM=Dry Matter) at optimum conditions [kgDM/GJPA]  
-&varepsilon;<sub>_T</sub>	=	Normalized temperature effect [-]  
-&varepsilon;<sub>CO2</sub>	=	Normalized CO2 fertilization effect [-]  
-&varepsilon;<sub>AR</sub>	=	Fraction kept after autotrophic respiration, equals to 0.5 [-]  
-&varepsilon;<sub>RES</sub>	=	Fraction kept after residual effects (including soil moisture stress)[-]  
-&epsilon;
+&epsilon;<sub>lue</sub>	=	Light use efficiency (DM=Dry Matter) at optimum conditions [kgDM/GJPA]  
+&epsilon;<sub>_T</sub>	=	Normalized temperature effect [-]  
+&epsilon;<sub>CO2</sub>	=	Normalized CO2 fertilization effect [-]  
+&epsilon;<sub>AR</sub>	=	Fraction kept after autotrophic respiration, equals to 0.5 [-]  
+&epsilon;<sub>RES</sub>	=	Fraction kept after residual effects (including soil moisture stress)[-]
