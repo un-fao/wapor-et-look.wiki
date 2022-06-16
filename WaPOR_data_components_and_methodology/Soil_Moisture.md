@@ -8,7 +8,7 @@ Evaporation reduces as vegetation cover increases. Soils fully covered by vegeta
 Relative soil moisture content and soil moisture stress is produced at both levels at a dekadal temporal resolution. Soil moisture stress is an intermediate data components that is used as input to other data components and are not published through WaPOR. Relative soil moisture content is published as a beta product. 
 Soil moisture content varies strongly in time and place.  Within the WaPOR area of interest extremes occur in northern Africa and the Middle East where relative soil moisture content is very low throughout the year (with the exception of areas close to rivers) and the equatorial region which is characterised by high relative soil moisture content throughout the year. Other areas generally show more seasonal variation in soil moisture content. Pixel values of relative soil moisture content range between 0 and 1, where 0 is equal to the soil moisture content at wilting point and 1 is equal to the soil moisture content at field capacity. Soil moisture stress values also range between 0 and 1, where 0 means no stress and 1 maximum stress. 
 
-* Table 16: Overview of the (intermediate) data components related to Soil Moisture *  
+***Table x: Overview of the (intermediate) data components related to Soil Moisture***  
 
 |Data component	| Unit |Range |	Use | Temporal resolution |  
 |--|--|--|--|--|
@@ -30,4 +30,4 @@ A drawback of this method is that it requires calibration by manual selection of
 The trapezoid, corners numbered A, B, C, D, are defined by the linear relationship between LST and vegetation cover under the two extreme conditions of the cold edge and the warm edge. The top line segment (A – B) shows this relationship under completely dry conditions (no available soil moisture). Point A represents bare soil. Point B represents full vegetation cover. The bottom line segment (D – C) represents soil moisture at field capacity. Again, on the left side (D) for bare soil and on the right side (C) for full vegetation cover. This linear relationship between LST and vegetation cover (under equal soil moisture conditions) is not only true for the extreme conditions but for each value of the soil moisture content, as shown by the soil wetness isolines in below figure.  
 
 ![trapezoid.png](https://bitbucket.org/repo/LbaLA5k/images/3338255622-trapezoid.png)  
-*** Figure *: The trapezoidal vegetation coverage (Fc) / land surface temperature (LST) space (transposed axis). Points A, B, C and D are estimated for each separate pixel using modified Penman/Monteith equations. Source: Yang et al., 2015. ***
+***Figure x: The trapezoidal vegetation coverage (Fc) / land surface temperature (LST) space (transposed axis). Points A, B, C and D are estimated for each separate pixel using modified Penman/Monteith equations. Source: Yang et al., 2015.***
