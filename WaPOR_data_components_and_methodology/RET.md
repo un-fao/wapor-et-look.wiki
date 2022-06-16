@@ -17,19 +17,20 @@ The reference evapotranspiration data component (RET) is produced at a spatial r
 Reference evapotranspiration is calculated in a similar way as evaporation and transpiration, applying the Penman-Monteith equation. The main differences are that for calculating RET some of the variables are predefined (i.e. crop height, bulk surface resistance and albedo) and E and T are not calculated separately (see Eq 31). The theoretical background behind the Penman-Monteith equation is given in the evapotranspiration methodology description.
 ![RET1.png](https://bitbucket.org/repo/LbaLA5k/images/3451846447-RET1.png)  
 where:
-&lambda:	latent heat of evaporation [J kg<sup>-1</sup>]
-E	evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]
-T	transpiration [kg m<sup>-2</sup> s<sup>-1</sup>]
-R<sub>n</sub>	 net radiation [W m<sup>-2</sup>] 
-G 	 soil heat flux [W m<sup>-2</sup>]
-&rho:<sub>a</sub> 	 air density [kg m<sup>-3</sup>]
-c<sub>p</sub> 	 specific heat of dry air [J kg<sup>-1</sup> K<sup>-1</sup>] 
-e<sub>a</sub> 	 actual vapour pressure of the air [Pa]
-e<sub>s</sub> 	 saturated vapour pressure [Pa] 
-&Delta; 	 slope of the saturation vapour pressure vs. temperature curve [Pa K<sup>-1</sup>] 
-&gamma; 	 psychrometric constant [Pa K<sup>-1</sup>]
-r<sub>a</sub> 	 aerodynamic resistance [s m<sup>-1</sup>]  
-The soil heat flux G is considered to be net 0 for the whole day.
+&lambda;	latent heat of evaporation [J kg<sup>-1</sup>]  
+E	evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]  
+T	transpiration [kg m<sup>-2</sup> s<sup>-1</sup>]  
+R<sub>n</sub>	 net radiation [W m<sup>-2</sup>]   
+G 	 soil heat flux [W m<sup>-2</sup>]  
+&rho:<sub>a</sub> 	 air density [kg m<sup>-3</sup>]  
+c<sub>p</sub> 	 specific heat of dry air [J kg<sup>-1</sup> K<sup>-1</sup>]   
+e<sub>a</sub> 	 actual vapour pressure of the air [Pa]  
+e<sub>s</sub> 	 saturated vapour pressure [Pa]   
+&Delta; 	 slope of the saturation vapour pressure vs. temperature curve [Pa K<sup>-1</sup>]   
+&gamma; 	 psychrometric constant [Pa K<sup>-1</sup>]  
+r<sub>a</sub> 	 aerodynamic resistance [s m<sup>-1</sup>]   
+The soil heat flux G is considered to be net 0 for the whole day.  
+
 
 
 
