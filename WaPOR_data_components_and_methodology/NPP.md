@@ -35,7 +35,27 @@ R<sub>s</sub>	=	Total shortwave incoming radiation [GJT/ha/day]
 fAPAR	=	Fraction of photosynthetically active radiation absorbed by green vegetation [JPA/JP]   
 SM	=	Soil moisture stress reduction factor  
 &epsilon;<sub>lue</sub>	=	Light use efficiency (DM=Dry Matter) at optimum conditions [kgDM/GJPA]  
-&epsilon;<sub>_T</sub>	=	Normalized temperature effect [-]  
+&epsilon;<sub>T</sub>	=	Normalized temperature effect [-]  
 &epsilon;<sub>CO2</sub>	=	Normalized CO2 fertilization effect [-]  
 &epsilon;<sub>AR</sub>	=	Fraction kept after autotrophic respiration, equals to 0.5 [-]  
-&epsilon;<sub>RES</sub>	=	Fraction kept after residual effects (including soil moisture stress)[-]
+&epsilon;<sub>RES</sub>	=	Fraction kept after residual effects (including soil moisture stress)[-]  
+
+The climate efficiency  &epsilon;<sub>p</sub> is the fraction of PAR (Photosynthetically Active Radiation, 400-700 nm) within the total shortwave domain (200-4000 nm) and varies slightly around the mean of &epsilon;<sub>p</sub>=0.48, denoting that 48% of all incoming solar radiation is situated in the 400-700nm region (McCree, 1972). Although small variations occur, this value is kept constant.  
+
+Light Use Efficiency (&epsilon;<sub>LUE/<sub>) is a coefficient for the efficiency by which vegetation converts energy into biomass. As mentioned earlier, in WaPOR it is tightly linked to the produced land cover information. More information on this factor is provided in the *relevant section* of the WaPOR documentation.  
+
+The effect of temperature (&epsilon;<sub>T</sub>), atmospheric CO<sub>2</sub> concentration (&epsilon;<sub>CO2</sub>) and autotrophic respiration  (&epsilon;<sub>AR</sub>) is simulated via rather complex biochemical equations (see Veroustraete et al., 2002). However, the influencing factors driving these biochemical processes are temperature (T) and CO2 concentration. The CO<sub>2</sub> concentration is assumed to be constant over the globe, as well as within a year. The overall increasing trend in CO<sub>2</sub> concentrations, resulting in the greening effect of CO<sub>2</sub>, is included by adjusting the CO<sub>2</sub> concentration with a linear function over time. This function was derived from the annual 'spatial' average of globally-averaged marine surface (CO<sub>2</sub>) data from the NOAA-ESRL cooperative air sampling network of the last 15 years.  
+
+The factor &epsilon;<sub>RES</sub> (residual) is added in the equation x to emphasize the fact that some potentially important factors, such as the effect of droughts, nutrient deficiencies, pests and plant diseases, influence NPP. However, it might be argued that the adverse effects of diseases and shortages of nutrients are manifested (sooner or later) via the remote sensing-derived fAPAR. Hence, in practice, &epsilon;<sub>RES</sub> is assumed to have a constant value of 1.  
+
+Given the simple elaboration of the epsilons, equation x can be rewritten as follows:  
+ 
+![NPP2a.png](https://bitbucket.org/repo/LbaLA5k/images/40116532-NPP2a.png)  
+![NPP2b.png](https://bitbucket.org/repo/LbaLA5k/images/2478088145-NPP2b.png)  
+Where:  
+![NPP3.png](https://bitbucket.org/repo/LbaLA5k/images/2120318586-NPP3.png)  
+![NPP4.png](https://bitbucket.org/repo/LbaLA5k/images/1236750290-NPP4.png)  
+
+This formulation better highlights the fact that, within the limits of the described model, NPP is only determined by six basic factors: fAPAR, soil moisture stress, radiation, temperature, land cover specific light use efficiency and CO<sub>2</sub>. Note that NPP<sub>max</sub> (Equation x4) represents the maximum obtainable NPP, for the (virtual) cases where fAPAR would be equal to one. At the same time, the above equations provide a practical method to bypass the differences in temporal (and spatial) resolution between the inputs. The meteorological inputs (R<sub>s</sub>, T<sub>min</sub>, T<sub>max</sub>) are provided on a daily basis, fAPAR and SM are derived from the dekadal data components and the final NPP product has a dekadal frequency. More details on the radiation data component, fAPAR and soil moisture stress can be found in the relevant sections of the WaPOR documentation.  
+
+#### Processing approach
