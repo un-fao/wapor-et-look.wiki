@@ -16,7 +16,7 @@ The reference evapotranspiration data component (RET) is produced at a spatial r
 ### Methodology
 Reference evapotranspiration is calculated in a similar way as evaporation and transpiration, applying the Penman-Monteith equation. The main differences are that for calculating RET some of the variables are predefined (i.e. crop height, bulk surface resistance and albedo) and E and T are not calculated separately (see Eq 31). The theoretical background behind the Penman-Monteith equation is given in the evapotranspiration methodology description.
 ![RET1.png](https://bitbucket.org/repo/LbaLA5k/images/3451846447-RET1.png)  
-where:
+where:  
 &lambda;	latent heat of evaporation [J kg<sup>-1</sup>]  
 E	evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]  
 T	transpiration [kg m<sup>-2</sup> s<sup>-1</sup>]  
@@ -31,10 +31,11 @@ e<sub>s</sub> 	 saturated vapour pressure [Pa]
 r<sub>a</sub> 	 aerodynamic resistance [s m<sup>-1</sup>]   
 The soil heat flux G is considered to be net 0 for the whole day.  
 
-
-
+The aerodynamic equation for the reference crop is parametrized taking into account the crop height of 0.12m,   
 
 ![RET2.png](https://bitbucket.org/repo/LbaLA5k/images/2336882715-RET2.png)  
+where &mu;<sbu>obs</sub> is the wind speed [m<sup>01</sup>] at observation height of 10m.  
+r<sub>s</sub> 	 bulk surface resistance [s m<sup>01</sup>]  
 
 The aerodynamic equation for the reference crop is parametrized taking into account the crop height of 0.12m,
 The resistance to vapour flow from the transpiring reference crop is set to 70 sm-1 .<
