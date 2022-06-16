@@ -122,6 +122,6 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 #### Bare soil maximum temperature  
 ![L1-SoilMoisture-bare-soil_v3.png](https://bitbucket.org/repo/LbaLA5k/images/3596730138-L1-SoilMoisture-bare-soil_v3.png)  
 #### Full canopy maximum temperature  
-![L1-SoilMoisture-canopy_v3.png](https://bitbucket.org/repo/LbaLA5k/images/719478826-L1-SoilMoisture-  canopy_v3.png)  
+![L1-SoilMoisture-canopy_v3.png](https://bitbucket.org/repo/LbaLA5k/images/64113398-L1-SoilMoisture-canopy_v3.png)  
 #### Soil moisture
 ![soil_moisture_index.png](https://bitbucket.org/repo/LbaLA5k/images/3136459908-soil_moisture_index.png)
