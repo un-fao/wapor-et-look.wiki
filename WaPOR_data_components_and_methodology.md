@@ -5,7 +5,7 @@
 [Precipitation (PCP)](./WaPOR_data_components_and_methodology/Precipitation)  
 [Phenology (PHE)](./WaPOR_data_components_and_methodology/Phenology)  
 [Quality layers (QUAL)](./WaPOR_data_components_and_methodology/Quality_Layers)  
-[Relative Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/Relative_Evapotranspiration)  
+[Relative Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET)  
 [Soil moisture (RSM)](./WaPOR_data_components_and_methodology/Soil_Moisture)  
 [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/Total_Biomass_Production))  
 [Water Productivity (WP)](./WaPOR_data_components_and_methodology/Water_Productivity)
