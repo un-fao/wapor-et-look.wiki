@@ -1,6 +1,20 @@
 # Welcome
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Welcome to the wiki!
+
+For the version 3 methodology:  
+
+
+
+
+
+
+
+
+
+
+
+This is the default page we've installed for your convenience. Go ahead and edit it.
 
 ## Wiki features
 
