@@ -15,4 +15,4 @@ The Net Primary Production component (NPP) is produced using the same processing
 
 |Data component	| Unit | Range | Use | Temporal resolution|
 |--|--|--|--|--|
-|Net primary Production (NPP) |	gC/m<sup>2</sup>/day | 0-5.4<br>0-13.5 | Indicates the conversion of carbon dioxide into biomass driven by photosynthesis; Used to calculate TBP data component|dekadal|
+|Net primary Production (NPP) |	gC/m<sup>2</sup>/day | 0-5.4 (typical values in region of interest)<br>0-13.5 (theoretical range) | Indicates the conversion of carbon dioxide into biomass driven by photosynthesis; Used to calculate TBP data component|dekadal|
