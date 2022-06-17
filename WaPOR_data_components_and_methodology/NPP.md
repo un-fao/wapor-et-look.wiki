@@ -71,10 +71,11 @@ Effects of several potentially important factors, such as nutrient deficiencies,
 The collection of optical satellite data can be hampered by the presence of clouds, reducing the information on temporal variability. The quality of the NPP data component is a combination of the accuracy of the algorithms and the quality of the external data. The NDVI quality layer is provided to indicate the quality of the external optical satellite data.  
 
 #### Functions and flowcharts
+
 | |Functions | Module |
 |--|--|--|
 |NPP | Fpar<br>ParCo2_level_annual<br>Temperature_dependency<br>Co2_o2_specificity_ratio<br>Inhibition_constant_o2<br>Affinity_constant_co2<br>Co2_fertilisation<br>Autotrophic_respiration<br>Net_primary_production_max<br>Net_primary_production	| Biomass |
+|NPP| mean_temperature_kelvin_daily<br>mean_temperature_kelvin_daytime|	Meteo|
 
-
-	•	mean_temperature_kelvin_daily
-•	mean_temperature_kelvin_daytime	Meteo
+#### NPP  
+![npp_topdown.png](https://bitbucket.org/repo/LbaLA5k/images/3359008765-npp_topdown.png)
