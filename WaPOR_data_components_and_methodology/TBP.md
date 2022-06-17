@@ -10,8 +10,9 @@ TBP is a good indicator for crop yield forecasting/estimation because it integra
 
 ***Table x: Overview of TBP data component***  
 
-|Data component	|Unit	|Range	|Use	|Temporal resolution|
-|TBP	|kgDM/ha	|0-20,000 for seasonal	|Total dry matter produced. It can be used to derive yields if information on phenology and harvest index are available.|seasonal|
+|Data component	|Unit	|Range	    |Use	|Temporal resolution|
+|--|--|--|--|--|
+|TBP	        |kgDM/ha|0-20,000 for seasonal	|Total dry matter produced. It can be used to derive yields if information on phenology and harvest index are available.|seasonal|
   
 
 ### Methodology  
