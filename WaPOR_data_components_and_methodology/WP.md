@@ -14,12 +14,16 @@ Gross biomass water productivity is calculated and made available through WaPOR 
 |GBWP 	|kg/m³	|0 to 6<br>(values observed in WaPOR study area, theoretical range could go up to 25) 	|Measures quantity of dry biomass output in relation to consumptive water use	|seasonal (further aggregated to user-defined)|
 |NBWP 	|kg/m³	|0 to 6	|Measures quantity of dry biomass output in relation to transpiration (or beneficial water consumption)	|annual|
 
-Methodology
-The calculation of gross biomass water productivity is as follows:
-GBWP=\frac{TBP}{E+T+I}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (1)
-where TBP is Total Biomass Production in kgDM/ha. E is evaporation, T is transpiration and I is interception, all in mm. 
-Calculating GBWP requires input from above ground biomass production, evaporation, transpiration and interception and phenology if calculated on seasonal time step.
-The calculation of net biomass water productivity is as follows:
-NBWP=\frac{TBP}{T}\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (2)  
-where TBP is Total Biomass Production in kgDM/ha and T is transpiration in mm. 
+### Methodology  
+
+The calculation of gross biomass water productivity is as follows:  
+![WP1.png](https://bitbucket.org/repo/LbaLA5k/images/3879207766-WP1.png)  
+where TBP is Total Biomass Production in kgDM/ha. E is evaporation, T is transpiration and I is interception, all in mm.   
+
+Calculating GBWP requires input from above ground biomass production, evaporation, transpiration and interception and phenology if calculated on seasonal time step.  
+
+The calculation of net biomass water productivity is as follows:  
+![WP2.png](https://bitbucket.org/repo/LbaLA5k/images/1333616109-WP2.png)  
+where TBP is Total Biomass Production in kgDM/ha and T is transpiration in mm.  
+
 Calculating GCWP requires input from phenology, above ground biomass production, harvest index as well as  actual evaporation, interception and transpiration.
