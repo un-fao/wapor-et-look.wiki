@@ -55,4 +55,11 @@ When the LUE cannot be determined for unknown crops, perennial crops and fallow,
 Once the L3 crop maps are available, the NPP can be updated using correction factors containing maximum LUE values specific for each type of natural vegetation (e.g. woodland, shrubland and grassland) and crop type (C3 and C4). The LUE correction factor is the ratio between the actual LUE and the LUE applied for the NPP calculation in WaPOR. The user can multiply the (preliminary) NPP or TBP data with the LUE correction factor.  
  
 The procedure to be followed is:  
-![LUE2.png](https://bitbucket.org/repo/LbaLA5k/images/2664972023-LUE2.png)
+![LUE2.png](https://bitbucket.org/repo/LbaLA5k/images/2664972023-LUE2.png)  
+
+where:  
+NPP<sub>crop</sub> = crop specific Net Primary Production (gC/m<sup>2</sup>)  
+NPP<sub>WaPOR</sub> = Net Primary Production in WaPOR (gC/<m<sup>2</sup>)  
+LUE<sub>max</sub>, WaPOR L2  = maximum Light Use Efficiency based on WaPOR L2 land cover (kgDM/GJPA)  
+LUE<sub>max</sub>, crop = maximum Light Use Efficiency of the crop (kgDM/GJPA)  
+LUE<sub>cf</sub> = Light Use Efficiency correction factor (-)
