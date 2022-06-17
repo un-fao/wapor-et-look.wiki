@@ -70,17 +70,95 @@ The general workflow for level 3 land cover classification is shown in Figure x1
 
 ***Figure 14: Schematic overview of the land cover classification processing chain at level 3. Different types of reference data as well as dekadal NDVI and multispectral remote sensing inputs are used to train a machine learning classifier.***  
  
-#### Reference data  
-A key component for the production of accurate land cover classifications is a sufficient amount of high quality reference data encompassing all the required classes for at least one moment in time during a growing season and distributed relatively evenly. Since the level 3 land cover classifications are delivered on a dekadal basis , a large amount of reference data is required. The gathering of suitable reference data is one of the main challenges for the production of the Land Cover Classification data component. 
-The accuracy of land cover mapping products strongly relies on the quality, quantity and accuracy of the reference data available. It should be noted that an absence or over or under representation of a class and differences in sampling density between different classes within a reference dataset can greatly influence the classification outcome. For example, a relatively large amount of training points on forest cover is likely to result in an over-classification of forest cover.
-Fieldwork was conducted in each of the level 3 areas to collect reference data. In some areas additional existing historical reference data from external sources was used to add to the reference dataset. 
-Classification metrics 
-In addition to reference data depicting exact locations of the different classes, a classifier needs input variables which can aid in the differentiation between the different land cover types. These metrics are typically descriptors of the spectral behaviour of the different classes through time, exploiting the differences in phenology. The metrics describe the temporal behaviour of the individual spectral bands, a selection of vegetation indices and phenological descriptors. For these variables, descriptive statistics are extracted for the reference year as well as for the vegetation season and off-season within that reference year using phenological parameters (start- and end of season. The metrics used at level 3 are listed below.
-Classifier
-A wide variety of classification algorithms have been used to map land cover from remotely sensed data. In the early stages of remote sensing, unsupervised classification and cluster labelling was the common method for large area land cover mapping (see Wulder et al., 2004). However, machine learning (ML) algorithms have since proven to be more accurate and efficient alternatives to conventional parametric algorithms  when faced with large data volumes and complex feature spaces.  Many of the current global land cover maps have been produced with ML, e.g. Globeland30, GlobCover, CCI. The classifier applied in this project, Random Forest, is therefore a machine learning algorithm. To increase the accuracy of the classifier for identifying urban areas and water, existing peer-reviewed specialised external datasets are included in the training dataset. These datasets are not solely based on spectral satellites, but combine for example, digital elevation models, JRC global surface water and GHS built up area.. 
-Post processing
-After the ML classifier has produced an initial preliminary land cover map (on a seasonal basis), several post-processing steps are carried out to check and correct the land cover map. First, temporal corrections are applied to the seasonal land cover for the entire time period. These rule-based corrections are based on the fact that certain land cover types are unlikely to change more than once over the entire historical time period, e.g. perennial crops and natural woodland can be seen as semi-permanent land cover which will not change into a seasonal crop and then later back into the original perennial crop or natural woodland. Pixels that exhibited such short-term temporary changes were relabelled to ensure a consistent pattern over time for semi-permanent land cover types. However if a change occurs and persists to the end of the historical time period, it is assumed that the vineyard, orchard or woodland was removed and replaced by a new land cover type. Similar rules were applied for urban areas. Secondly, pixels in the land cover classification maps for season 2 that coincide with an “out of season” classification in the phenology data are relabelled as “fallow”. For all seasons, pixels classified as one of the main crops that have a low (<70%) concomitant Land Cover Classification Quality value are relabelled as “Other crop”. For some areas the threshold is adjusted and in some areas this step is skipped due to  the general low quality. Finally, the post-processed seasonal land cover maps are converted to dekadal land cover maps using the phenology.
-Irrigation mapping
-As the CGLS-LC100m product does not make the distinction between rainfed and irrigated croplands, a separate workflow was designed based on the available information in WaPOR on the growing seasons, evapotranspiration, and precipitation. This methodology is also applied to the level 3 land cover maps. Important to note is that the basis of the irrigation mapping is a labelling methodology, meaning that the delineation of the LC cropland areas and the land use irrigated/rainfed are two separate and independent steps.
-Seasonal irrigation labelling using Water Deficit Index
-The basis of the irrigation mapping is the Water Deficit Index (WDI), which compares within a growing season the available water inputs from precipitation (P), and the water outputs from the transpiration, evaporation and interception (ETIa). Based on the phenology-information, the total seasonal ETIa and P are calculated. The WDI is then defined as the ratio of the seasonal P (Ps) and the seasonal ETIa (ETIas). For Ps, the accumulation starts one month before the start of the growing season to account for water already available in the soil at the beginning of the growing season.
+##### Reference data  
+A key component for the production of accurate land cover classifications is a sufficient amount of high quality reference data encompassing all the required classes for at least one moment in time during a growing season and distributed relatively evenly. Since the level 3 land cover classifications are delivered on a dekadal basis , a large amount of reference data is required. The gathering of suitable reference data is one of the main challenges for the production of the Land Cover Classification data component.  
+
+The accuracy of land cover mapping products strongly relies on the quality, quantity and accuracy of the reference data available. It should be noted that an absence or over or under representation of a class and differences in sampling density between different classes within a reference dataset can greatly influence the classification outcome. For example, a relatively large amount of training points on forest cover is likely to result in an over-classification of forest cover.  
+
+Fieldwork was conducted in each of the level 3 areas to collect reference data. In some areas additional existing historical reference data from external sources was used to add to the reference dataset.  
+
+##### Classification metrics  
+In addition to reference data depicting exact locations of the different classes, a classifier needs input variables which can aid in the differentiation between the different land cover types. These metrics are typically descriptors of the spectral behaviour of the different classes through time, exploiting the differences in phenology. The metrics describe the temporal behaviour of the individual spectral bands, a selection of vegetation indices and phenological descriptors. For these variables, descriptive statistics are extracted for the reference year as well as for the vegetation season and off-season within that reference year using phenological parameters (start- and end of season. The metrics used at level 3 are listed below.  
+
+##### Classifier  
+A wide variety of classification algorithms have been used to map land cover from remotely sensed data. In the early stages of remote sensing, unsupervised classification and cluster labelling was the common method for large area land cover mapping (see Wulder et al., 2004). However, machine learning (ML) algorithms have since proven to be more accurate and efficient alternatives to conventional parametric algorithms  when faced with large data volumes and complex feature spaces.  Many of the current global land cover maps have been produced with ML, e.g. Globeland30, GlobCover, CCI. The classifier applied in this project, Random Forest, is therefore a machine learning algorithm. To increase the accuracy of the classifier for identifying urban areas and water, existing peer-reviewed specialised external datasets are included in the training dataset. These datasets are not solely based on spectral satellites, but combine for example, digital elevation models, JRC global surface water and GHS built up area.   
+
+##### Post processing
+After the ML classifier has produced an initial preliminary land cover map (on a seasonal basis), several post-processing steps are carried out to check and correct the land cover map. First, temporal corrections are applied to the seasonal land cover for the entire time period. These rule-based corrections are based on the fact that certain land cover types are unlikely to change more than once over the entire historical time period, e.g. perennial crops and natural woodland can be seen as semi-permanent land cover which will not change into a seasonal crop and then later back into the original perennial crop or natural woodland. Pixels that exhibited such short-term temporary changes were relabelled to ensure a consistent pattern over time for semi-permanent land cover types. However if a change occurs and persists to the end of the historical time period, it is assumed that the vineyard, orchard or woodland was removed and replaced by a new land cover type. Similar rules were applied for urban areas. Secondly, pixels in the land cover classification maps for season 2 that coincide with an “out of season” classification in the phenology data are relabelled as “fallow”. For all seasons, pixels classified as one of the main crops that have a low (<70%) concomitant Land Cover Classification Quality value are relabelled as “Other crop”. For some areas the threshold is adjusted and in some areas this step is skipped due to  the general low quality. Finally, the post-processed seasonal land cover maps are converted to dekadal land cover maps using the phenology.  
+
+#### Irrigation mapping  
+As the CGLS-LC100m product does not make the distinction between rainfed and irrigated croplands, a separate workflow was designed based on the available information in WaPOR on the growing seasons, evapotranspiration, and precipitation. This methodology is also applied to the level 3 land cover maps. Important to note is that the basis of the irrigation mapping is a labelling methodology, meaning that the delineation of the LC cropland areas and the land use irrigated/rainfed are two separate and independent steps.  
+
+##### Seasonal irrigation labelling using Water Deficit Index  
+The basis of the irrigation mapping is the Water Deficit Index (WDI), which compares within a growing season the available water inputs from precipitation (P), and the water outputs from the transpiration, evaporation and interception (ETIa). Based on the phenology-information, the total seasonal ETIa and P are calculated. The WDI is then defined as the ratio of the seasonal P (Ps) and the seasonal ETIa (ETIas). For Ps, the accumulation starts one month before the start of the growing season to account for water already available in the soil at the beginning of the growing season.  
+
+![LCC1.png](https://bitbucket.org/repo/LbaLA5k/images/3025732242-LCC1.png)  
+
+A WDI of 1 of larger means that water made available through P sufficed to sustain the water that was consumed by the crops (ETIas). A WDI<1 means a larger water consumption was observed in relation to the available water from precipitation over the growing season. For the labelling of irrigated areas, a threshold of WDI<0.9 was used to determine irrigation on a seasonal basis. All pixels for which the cumulated ETIa was below 100 mm were labeled as fallow for that particular season.  
+
+##### From seasonal irrigation maps to annual land cover maps  
+At level 2 a few additional steps were needed to go from a seasonal irrigation detection based on the WDI to the annual land cover maps where croplands were further specified in irrigated cropland, rainfed cropland and fallow:  
+- Only areas where the ETIas was above 100mm were considered, to account for fallow areas.  
+- For a given target year, the croplands were labeled as irrigated if in a five-year window in at least two years an irrigated season was detected. For example, for the target year 2015, all WDI’s in the period 2013   
+- 2017 were evaluated, and needed to be below 0.9 in at least two years.   
+- This evaluation was also performed for fallow areas (i.e. ETIas <100mm), to label fallow croplands.  
+
+##### Paddy rice mapping  
+Specifically for Sri-Lanka, paddy rice has been added as a separate land cover class to the legend at level 2. Cultivation of paddy rice requires massive amounts of irrigation water. However, due to the fact that detection of irrigation at level 2 is (1) merely based on a simple water balance between precipitation and evapotranspiration and (2) large parts of Sri-Lanka are characterized by large amounts of precipitation, not all paddy rice was being picked up as irrigated agriculture. Instead of using the water balance approach, we developed a dedicated classification model for paddy rice based on optical satellite data at high resolution. Starting from 20 m Sentinel-2 data, a range of relevant vegetation indices were computed and used to generate growing season-specific classification features. Together with labeled land cover reference data, these features were used to train a pixel-based CatBoost classification algorithm to detect paddy rice at 20 m resolution. 
+In Sri-Lanka, two growing seasons can be distinguished: the Maha season runs generally from September to March, followed by the Yala season starting in May up to end of August. Reference data of both seasons were obtained for the year 2021 and combined to train the paddy rice classification model. For the Maha season we received 317 reference polygons containing land cover and crop type information, of which 121 were labeled as paddy rice. For the Yala season, a total of 397 polygons were received, 109 of which were paddy rice.  
+
+For both growing seasons, Sentinel-2 L2A data was acquired from AWS. Clouds were removed from the images using the Sentinel-2 Scene Classification Layer. Since this cloud mask is known to be rather conservative, with many cloud- and shadow-related impurities remained unflagged, two operations were performed in order to improve its quality. First, the original mask was eroded by 30m to reduce bright surfaces wrongly labelled as clouds. Second, the mask was dilated by 130m to reduce impurities near cloud edges. The masked time series were composited to 10 daily composites by computing median reflectance values of all available non-masked acquisitions in a 20-day moving window. Any remaining no data gaps were linearly interpolated.  
+ 
+The resulting time series was used to compute a range of relevant spectral indices for paddy rice detection (Table 3). For all the computed indices, and additionally reflectance bands B11 and B12, the 10th, 50th and 90th percentile and the standard deviation over the growing season were computed. On top, for the indices mNDWI, NDFI and NDWIv1, six additional ‘tsteps’ features were computed. These features were obtained by resampling the full time series to six equidistant points in time (using SciPy resample function). The resulting features represent the values of the resampled time series at those 6 points in time.  
+
+***Table 3 Spectral indices for paddy rice detection***  
+
+|Abbreviation	|Full name	|Formula	|Reference|
+|--|--|--|--|
+|NDVI	|Normalized Difference Vegetation Index	   |(B08 – B04) / (B08 + B04)|Rouse et al. (1974)|
+|mNDWI	|Modified Normalized Difference Water Index|(B03 – B11) / (B03 + B11)|Xu (2006)|
+|NDFI	|Normalized Difference Flooding Index	   |(B04 – B12) / (B04 + B12)|Boschetti et al. (2017)|
+|NDWI v1|Normalized Difference Water Index	   |(B08 – B11) / (B08 + B11)|Gao (1996)|
+|NDWI v2|Normalized Difference Water Index	   |(B08 – B12) / (B08 + B12)|Sun et al. (2020)|	
+|NDRE1  |Normalized Difference Red Edge Index      |(B08 – B05) / (B08 + B05)|Sun et al. (2020)|
+|NDRE4  |Normalized Difference Red Edge Index      |(B06 – B05) / (B06 + B05)|Sun et al. (2020)|
+|NDRE5  |Normalized Difference Red Edge Index      |(B07 – B05) / (B07 + B05)|Sun et al. (2020)|
+
+
+In total 90% of the reference data was used for model training, the remaining 10% was used to compute the validation metrics. The final model had an overall accuracy of 0.97, F1 score of 0.90, precision of 0.92 and a recall of 0.88. Note that the recall is slightly lower than the precision, meaning that the classifier did not succeed in identifying all paddy rice fields, but those that were labeled as paddy rice have a high chance of being actually paddy rice (slightly higher omission compared to commission error).
+Once trained, the paddy rice detection model was applied to each growing season of each year separately. Results of both seasons of the same year were combined into one paddy rice mask: a pixel received a value of 1 as soon as paddy rice was detected in either of both seasons, a value of 0 otherwise. The 20 m paddy rice mask was then resampled to the 100 m L2 grid using a simple majority vote within each 100 m pixel. All active cropland pixels (LC = 41 or 42) at 100 m in which paddy rice was detected, were then relabeled to LC class 44.
+ 
+Challenges
+The result of a land cover classification can be evaluated in several ways, where the use of confusion matrix is commonly applied. However, the development of methods for the accuracy assessment of products derived from moderate to low spatial resolution data is still being researched (Foody, 2002). Landscape characteristics such as land cover heterogeneity and patch size impact classification accuracy at coarser resolutions, with the probability of a correct classification decreasing with decreasing patch size and increasing heterogeneity (Smith et al, 2003). The land cover classifications are independently validated and calibrated where necessary (see Reports on Validation results).
+The L3 crops maps encountered the following limitations:
+-	Reference data only covered recent years but was also used to classify other years
+-	In areas with high cloud cover the phenology layer had trouble detecting start and end of season.
+-	The classification was performed at 30m pixels while the spatial heterogeneity was often much higher, in particular in areas with smallholder farming and intercropping/agro-forestry practices.
+Input metrics for L3 LCC
+The level 3 land cover classification used the following input metrics:
+1.	Seasonal metrics (defined by phenology data for the target season): 
+•	Derived from the dekadal NDVI dataset:
+o	Percentiles: p5, p10, p25, p50, p75, p90, p95
+o	IQR = (p75-p25)
+o	Average, 
+o	Standard deviation, 
+o	Coefficient of variation
+o	Minimum NDVI (that is not <0)
+o	Dekad number of min NDVI
+o	Maximum NDVI
+o	Range (Max - min)
+o	Dekad number of max NDVI
+o	NDVI gradient up (first min value of the season to max NDVI)
+o	NDVI gradient down (max NDVI to last min value of the season)
+
+•	Spectral reflectances for the Landsat image with the max NDVI over the season:
+o	Bands 1, 2, 3, 4, 5, 6
+o	NDWI = (b4-b5)/(b4+b5) 
+
+2.	Long-term metrics:
+•	Derived from the dekadal NDVI dataset:
+o	Percentiles over time: p5, p10, p25, p50, p75, p90, p95
+o	IQR = (p75-p25)
+o	Average, 
+o	Standard deviation, 
+o	Coefficient of variation
