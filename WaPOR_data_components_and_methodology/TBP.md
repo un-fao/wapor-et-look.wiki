@@ -26,7 +26,7 @@ The equation to compute the seasonal TBP for a given pixel thus becomes:
 where:  
 - DMP(i) is the Dry Matter Production at dekad i, expressed in kgDM/ha/day.  
 - Nd(i) is the number of days within each dekad, varying between 8 (end February) and 11.  
-- The first term, &sum;N<sup>d</sup>(i), is needed to obtain the TBP sum in terms of kgDM/ha. Without it, one would obtain the mean.  
+- The first term, &sum;N<sub>d</sub>(i), is needed to obtain the TBP sum in terms of kgDM/ha. Without it, one would obtain the mean.  
 
 #### Challenges  
 
