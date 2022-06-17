@@ -1,3 +1,5 @@
+*in process, equation missing*
+
 ## Light use efficiency  
 
 Light or radiation use efficiency is a land cover specific variable that denotes how well the vegetation can convert the energy from the absorbed sunlight into biomass, and is expressed in kg dry matter produced per GJ of PAR absorbed.  
@@ -62,4 +64,8 @@ NPP<sub>crop</sub> = crop specific Net Primary Production (gC/m<sup>2</sup>)
 NPP<sub>WaPOR</sub> = Net Primary Production in WaPOR (gC/<m<sup>2</sup>)  
 LUE<sub>max</sub>, WaPOR L2  = maximum Light Use Efficiency based on WaPOR L2 land cover (kgDM/GJPA)  
 LUE<sub>max</sub>, crop = maximum Light Use Efficiency of the crop (kgDM/GJPA)  
-LUE<sub>cf</sub> = Light Use Efficiency correction factor (-)
+LUE<sub>cf</sub> = Light Use Efficiency correction factor (-)  
+
+The NPP for pixels classified as cropland or fallow in the L2 land cover classification has been calculated assuming a standard C3 crop with a Light Use Efficiency factor of 2.7 kgDM/GJPA. For cropland pixels the light use efficiency correction factor can be calculated as follows:  
+
+![LUE3.png](https://bitbucket.org/repo/LbaLA5k/images/4084070251-LUE3.png)
