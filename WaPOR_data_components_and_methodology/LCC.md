@@ -125,40 +125,43 @@ The resulting time series was used to compute a range of relevant spectral indic
 |NDRE5  |Normalized Difference Red Edge Index      |(B07 – B05) / (B07 + B05)|Sun et al. (2020)|
 
 
-In total 90% of the reference data was used for model training, the remaining 10% was used to compute the validation metrics. The final model had an overall accuracy of 0.97, F1 score of 0.90, precision of 0.92 and a recall of 0.88. Note that the recall is slightly lower than the precision, meaning that the classifier did not succeed in identifying all paddy rice fields, but those that were labeled as paddy rice have a high chance of being actually paddy rice (slightly higher omission compared to commission error).
-Once trained, the paddy rice detection model was applied to each growing season of each year separately. Results of both seasons of the same year were combined into one paddy rice mask: a pixel received a value of 1 as soon as paddy rice was detected in either of both seasons, a value of 0 otherwise. The 20 m paddy rice mask was then resampled to the 100 m L2 grid using a simple majority vote within each 100 m pixel. All active cropland pixels (LC = 41 or 42) at 100 m in which paddy rice was detected, were then relabeled to LC class 44.
+In total 90% of the reference data was used for model training, the remaining 10% was used to compute the validation metrics. The final model had an overall accuracy of 0.97, F1 score of 0.90, precision of 0.92 and a recall of 0.88. Note that the recall is slightly lower than the precision, meaning that the classifier did not succeed in identifying all paddy rice fields, but those that were labeled as paddy rice have a high chance of being actually paddy rice (slightly higher omission compared to commission error).  
+
+Once trained, the paddy rice detection model was applied to each growing season of each year separately. Results of both seasons of the same year were combined into one paddy rice mask: a pixel received a value of 1 as soon as paddy rice was detected in either of both seasons, a value of 0 otherwise. The 20 m paddy rice mask was then resampled to the 100 m L2 grid using a simple majority vote within each 100 m pixel. All active cropland pixels (LC = 41 or 42) at 100 m in which paddy rice was detected, were then relabeled to LC class 44.  
  
-Challenges
-The result of a land cover classification can be evaluated in several ways, where the use of confusion matrix is commonly applied. However, the development of methods for the accuracy assessment of products derived from moderate to low spatial resolution data is still being researched (Foody, 2002). Landscape characteristics such as land cover heterogeneity and patch size impact classification accuracy at coarser resolutions, with the probability of a correct classification decreasing with decreasing patch size and increasing heterogeneity (Smith et al, 2003). The land cover classifications are independently validated and calibrated where necessary (see Reports on Validation results).
-The L3 crops maps encountered the following limitations:
--	Reference data only covered recent years but was also used to classify other years
--	In areas with high cloud cover the phenology layer had trouble detecting start and end of season.
--	The classification was performed at 30m pixels while the spatial heterogeneity was often much higher, in particular in areas with smallholder farming and intercropping/agro-forestry practices.
-Input metrics for L3 LCC
-The level 3 land cover classification used the following input metrics:
-1.	Seasonal metrics (defined by phenology data for the target season): 
-•	Derived from the dekadal NDVI dataset:
-o	Percentiles: p5, p10, p25, p50, p75, p90, p95
-o	IQR = (p75-p25)
-o	Average, 
-o	Standard deviation, 
-o	Coefficient of variation
-o	Minimum NDVI (that is not <0)
-o	Dekad number of min NDVI
-o	Maximum NDVI
-o	Range (Max - min)
-o	Dekad number of max NDVI
-o	NDVI gradient up (first min value of the season to max NDVI)
-o	NDVI gradient down (max NDVI to last min value of the season)
+### Challenges  
+The result of a land cover classification can be evaluated in several ways, where the use of confusion matrix is commonly applied. However, the development of methods for the accuracy assessment of products derived from moderate to low spatial resolution data is still being researched (Foody, 2002). Landscape characteristics such as land cover heterogeneity and patch size impact classification accuracy at coarser resolutions, with the probability of a correct classification decreasing with decreasing patch size and increasing heterogeneity (Smith et al, 2003). The land cover classifications are independently validated and calibrated where necessary (see Reports on Validation results).  
 
-•	Spectral reflectances for the Landsat image with the max NDVI over the season:
-o	Bands 1, 2, 3, 4, 5, 6
-o	NDWI = (b4-b5)/(b4+b5) 
+The L3 crops maps encountered the following limitations:  
+- Reference data only covered recent years but was also used to classify other years  
+- In areas with high cloud cover the phenology layer had trouble detecting start and end of season.  
+- The classification was performed at 30m pixels while the spatial heterogeneity was often much higher, in particular in areas with smallholder farming and intercropping/agro-forestry practices.  
 
-2.	Long-term metrics:
-•	Derived from the dekadal NDVI dataset:
-o	Percentiles over time: p5, p10, p25, p50, p75, p90, p95
-o	IQR = (p75-p25)
-o	Average, 
-o	Standard deviation, 
+### Input metrics for L3 LCC  
+The level 3 land cover classification used the following input metrics:  
+1. Seasonal metrics (defined by phenology data for the target season):  
+•	Derived from the dekadal NDVI dataset:  
+o	Percentiles: p5, p10, p25, p50, p75, p90, p95  
+o	IQR = (p75-p25)  
+o	Average   
+o	Standard deviation   
+o	Coefficient of variation  
+o	Minimum NDVI (that is not <0)  
+o	Dekad number of min NDVI  
+o	Maximum NDVI  
+o	Range (Max - min)  
+o	Dekad number of max NDVI  
+o	NDVI gradient up (first min value of the season to max NDVI)  
+o	NDVI gradient down (max NDVI to last min value of the season)  
+
+•	Spectral reflectances for the Landsat image with the max NDVI over the season:  
+o	Bands 1, 2, 3, 4, 5, 6  
+o	NDWI = (b4-b5)/(b4+b5)  
+
+2.	Long-term metrics:  
+•	Derived from the dekadal NDVI dataset:  
+o	Percentiles over time: p5, p10, p25, p50, p75, p90, p95  
+o	IQR = (p75-p25)  
+o	Average  
+o	Standard deviation  
 o	Coefficient of variation
