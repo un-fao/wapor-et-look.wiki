@@ -43,7 +43,7 @@ The LUE values for non-crop land have been derived from the Copernicus Global La
 |Grassland						|Grassland		|2.39|
 |Urban							|Urban			|1.42|
 |Bare soil/sparse vegetation				|Bare soil		|1.42|			
-|Waterbodies						|Water		|	|0   |
+|Waterbodies						|Water			|0   |
 |Wetlands						|Wetlands		|1.43|
 |Cropland						|Cropland 		|2.70|
 |Fallow							|Fallow			|2.70|
