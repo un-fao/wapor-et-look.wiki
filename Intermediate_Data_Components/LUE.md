@@ -24,6 +24,7 @@ The LUE values for non-crop land have been derived from the Copernicus Global La
 ***Table x: WaPOR land cover classes with parameterized Light Use Efficiency (LUE) values for all three levels (derived from the WaPOR NPP data manual v2 document)***
 
 |WaPOR land cover L2					|WaPOR land cover L3	|LUEmax [kgDM/GJPA]|
+|--|--|--|
 |Tree							|Tree cover (closed)	|2.23|
 |							|Tree cover (open)	|2.23|
 |Tree cover: closed needleleaved, evergreen (>40%)	|			|1.98|
