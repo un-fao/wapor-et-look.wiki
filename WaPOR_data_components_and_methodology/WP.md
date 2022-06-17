@@ -9,7 +9,7 @@ Gross biomass water productivity is calculated and made available through WaPOR 
 
 ***Table x: Overview of Biomass Water productivity data components***  
 
-|**Data component	|Unit	|Range	|Use	|Temporal resolution|
+|**Data component	|Unit	|Range	|Use	|Temporal resolution**|
 |--|--|--|--|--|
 |GBWP 	|kg/m³	|0 to 6<br>(values observed in WaPOR study area, theoretical range could go up to 25) 	|Measures quantity of dry biomass output in relation to consumptive water use	|seasonal (further aggregated to user-defined)|
 |NBWP 	|kg/m³	|0 to 6	|Measures quantity of dry biomass output in relation to transpiration (or beneficial water consumption)	|annual|
