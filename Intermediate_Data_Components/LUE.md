@@ -47,3 +47,12 @@ The LUE values for non-crop land have been derived from the Copernicus Global La
 |Wetlands						|Wetlands		|1.43|
 |Cropland						|Cropland 		|2.70|
 |Fallow							|Fallow			|2.70|
+
+Crop specific Light Use Efficiency values can be found in scientific literature. However, these values should be carefully applied, as LUE values do not have a common basis due to the use of different definitions, and can greatly vary (Gitelson and Gamon, 2015). Kooman and Rabbinge (1996) found that the difference in light use efficiency of potatoes between years was larger than between cultivars within a given year, and partly attributed that to the differences in rainfall. According to Monteith (1972) the light use efficiency varies, in the absence of water shortage, only between c3 and c4 crops. This implies that the exact crop type does not need to be known (Bastiaanssen and Ali, 2003).  
+
+When the LUE cannot be determined for unknown crops, perennial crops and fallow, a default LUE value 2.7 g/(MJ PAR) is used.  
+
+Once the L3 crop maps are available, the NPP can be updated using correction factors containing maximum LUE values specific for each type of natural vegetation (e.g. woodland, shrubland and grassland) and crop type (C3 and C4). The LUE correction factor is the ratio between the actual LUE and the LUE applied for the NPP calculation in WaPOR. The user can multiply the (preliminary) NPP or TBP data with the LUE correction factor.  
+ 
+The procedure to be followed is:  
+![LUE2.png](https://bitbucket.org/repo/LbaLA5k/images/2664972023-LUE2.png)
