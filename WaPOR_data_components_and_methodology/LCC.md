@@ -139,29 +139,29 @@ The L3 crops maps encountered the following limitations:
 
 ### Input metrics for L3 LCC  
 The level 3 land cover classification used the following input metrics:  
-1. Seasonal metrics (defined by phenology data for the target season):  
-- Derived from the dekadal NDVI dataset:  
-    - Percentiles: p5, p10, p25, p50, p75, p90, p95  
-    - IQR = (p75-p25)  
-    - Average   
-    - Standard deviation   
-    - Coefficient of variation  
-    - Minimum NDVI (that is not <0)  
-    - Dekad number of min NDVI  
-    - Maximum NDVI  
-    - Range (Max - min)  
-    - Dekad number of max NDVI  
-    - NDVI gradient up (first min value of the season to max NDVI)  
-    - NDVI gradient down (max NDVI to last min value of the season)  
+#### Seasonal metrics (defined by phenology data for the target season):  
+Derived from the dekadal NDVI dataset:  
+- Percentiles: p5, p10, p25, p50, p75, p90, p95  
+- IQR = (p75-p25)  
+- Average   
+- Standard deviation   
+- Coefficient of variation  
+- Minimum NDVI (that is not <0)  
+- Dekad number of min NDVI  
+- Maximum NDVI  
+- Range (Max - min)  
+- Dekad number of max NDVI  
+- NDVI gradient up (first min value of the season to max NDVI)  
+- NDVI gradient down (max NDVI to last min value of the season)  
 
-- Spectral reflectances for the Landsat image with the max NDVI over the season:  
-    - Bands 1, 2, 3, 4, 5, 6  
-    - NDWI = (b4-b5)/(b4+b5)  
+Spectral reflectances for the Landsat image with the max NDVI over the season:  
+- Bands 1, 2, 3, 4, 5, 6  
+- NDWI = (b4-b5)/(b4+b5)  
 
-2. Long-term metrics:  
-- Derived from the dekadal NDVI dataset:  
-    - Percentiles over time: p5, p10, p25, p50, p75, p90, p95  
-    - IQR = (p75-p25)  
-    - Average  
-    - Standard deviation  
-    - Coefficient of variation
+#### Long-term metrics:  
+Derived from the dekadal NDVI dataset:  
+- Percentiles over time: p5, p10, p25, p50, p75, p90, p95  
+- IQR = (p75-p25)  
+- Average  
+- Standard deviation  
+- Coefficient of variation
