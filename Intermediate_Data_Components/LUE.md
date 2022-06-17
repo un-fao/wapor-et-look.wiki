@@ -3,9 +3,8 @@
 Light or radiation use efficiency is a land cover specific variable that denotes how well the vegetation can convert the energy from the absorbed sunlight into biomass, and is expressed in kg dry matter produced per GJ of PAR absorbed.  
 
 There are at least three commonly used definitions of photosynthetic LUE based on (1) incident radiation, (2) total absorbed light, and (3) radiation absorbed by photosynthetically active vegetation (Gitelson et al, 2018).  In WaPOR we use the last definition with light use efficiency expressed in kilograms (kg) dry matter (DM) produced per Gigajoule (GJ) of photosynthetically active radiation (PAR) absorbed: kgDM/GJPA. In scientific literature light use efficiency is often expressed in gram carbon per Megajoule (gC/MJ). Schlesinger (1991) noted that the carbon content of biomass is almost always found to be between 45 and 50% of dry matter biomass  (http://www.fao.org/forestry/17111/en/). In the current WaPOR analyses a carbon fraction of 0.45 in organic matter is assumed, which means the conversion is gDM = 0.45 gC, and together with 1kg/GJ = 1 g/MJ, we can convert:  
-![LUE1.png](https://bitbucket.org/repo/LbaLA5k/images/1642291959-LUE1.png)  
 
-![LUE2.png](https://bitbucket.org/repo/LbaLA5k/images/522594638-LUE2.png)  
+![LUE1.png](https://bitbucket.org/repo/LbaLA5k/images/618076126-LUE1.png)
 
 One can distinct real and maximum light use efficiency, where LUEreal = LUEmax * stress (mainly soil moisture and temperature related stress). Since stress is already added to the NPP calculation of WaPOR the LUE used in WaPOR is the LUE<sub>max</sub>. The approach does not take into consideration that maximum light use efficiency may not be constant over the cropping season as the physiological conditions of the plant varies with time (e.g. chlorophyl content).  
 
