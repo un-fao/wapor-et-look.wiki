@@ -9,10 +9,8 @@ The phenology data component is produced at level 2 and 3. The phenology for eac
 
 |Data component	|Unit	|Range	|Use	|Temporal resolution|
 |--|--|--|--|--|
-|Phenology|dekad|1-108	|It is used to calculate TBP and as input for the land cover classification (Level 2 and Level 3)|seasonal|
+|Phenology|dekad|1-108 *where 36+3<EOS<72+3 and SOS1<MOS1<EOS1<SOS2<MOS2<EOS2*|It is used to calculate TBP and as input for the land cover classification (Level 2 and Level 3)|seasonal|
 
-*1Where the range is 36+3<EOS<72+3 and SOS1<MOS1<EOS1<SOS2<MOS2<EOS2*  
-  
 Phenology is produced using NDVI dekadal time series as input and is in turn used for generating the seasonal total biomass production (TBP) product, for detection of irrigated agriculture in the L2 land cover product and for converting dekadal land cover products at level 3 to a seasonal product (Figure 1).  
 
 ### Methodology  
