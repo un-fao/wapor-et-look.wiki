@@ -72,7 +72,7 @@ The collection of optical satellite data can be hampered by the presence of clou
 
 #### Functions and flowcharts
 
-| |Functions | Module |
+| Data Component |Functions | Module |
 |--|--|--|
 |NPP | Fpar<br>ParCo2_level_annual<br>Temperature_dependency<br>Co2_o2_specificity_ratio<br>Inhibition_constant_o2<br>Affinity_constant_co2<br>Co2_fertilisation<br>Autotrophic_respiration<br>Net_primary_production_max<br>Net_primary_production	| Biomass |
 |NPP| mean_temperature_kelvin_daily<br>mean_temperature_kelvin_daytime|	Meteo|
