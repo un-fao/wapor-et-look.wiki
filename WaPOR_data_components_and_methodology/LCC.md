@@ -8,6 +8,7 @@ WaPOR land cover mapping focuses on agricultural land cover. Data on agricultura
 The classes used for land cover mapping at levels 2 and 3 as shown in Table 1 are compatible with the Land Cover Classification System (LCCS) that was developed by FAO and UNEP (Di Gregorio, 2005). This ensures that the land cover data created at all levels is standardised, making it compatible with and easily compared, correlated and harmonized with other land cover data using this system.  
  
 ***Table 1: Overview of land cover classes per Level***  
+
 |Level 2	|Level 3|
 |--|--|
 |Cropland rainfed	|Maize<br>Rice<br>Wheat<br>Specific crops (covering more than 10% of  the area)|
