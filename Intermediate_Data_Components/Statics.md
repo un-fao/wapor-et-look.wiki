@@ -11,6 +11,7 @@ The DEM is used to generate information on surface characteristics required for 
 ***Table 13:  Overview of the intermediate data components related to elevation***  
 
 |Data component	|Unit	|Range	|Use	|Temporal resolution|
+|--|--|--|--|--|
 |Elevation	|M	|	|Used to correct for meteorological effects in mountainous areas, and to retrieve surface characteristics|	Static|
 |Slope	Rad	|0-π	||Used to calculate local solar radiation	|Static|
 |Aspect	Rad	|0-2π	||Used to calculate local solar radiation	|Static|
