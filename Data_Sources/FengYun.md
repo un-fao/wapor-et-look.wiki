@@ -1,0 +1,11 @@
+FengYun
+Atmospheric transmissivity determines the fraction of solar radiation that transverses through the atmosphere and reaches the Earth’s surface. Cloud cover information is used to quantify the transmissivity of the atmosphere for shortwave solar radiation. The Chinese meteorological satellites FengYun, or FY in acronym, take place in series. The FengYun GEO satellites FY-2 have VISSR-II and SEM instruments and provide a Surface Solar Irradiance (SSI) product. 
+Purpose of data
+The Feng Yun SSI product is used to calculate daily transmissivity which, in turn, is used to produce the solar radiation data component for all levels.
+Approach
+MSG shortwave radiation product is not available for Sri Lanka. The CERES product is used as an alternative for Sri Lanka but not available NRT. For this reason Feng Yun 2-H is used for NRT processing of Sri Lanka. The Feng Yun 2-H (and its alternatives 2-G and 2-F) have a 1 degree spatial resolution and have a latency of 1 day. 
+Challenges
+The FY-2 SSI products are of uncertain quality and it has been observed that data varies between satellite versions. For this reason only the most recent system (2-H) is used. Only in the case of gaps Feng Yun 2-G is used as an alternative. FengYun 2-F was discontinued in April 2022. 
+Also the SSI product is only available by manual download which limits its operational application.
+ Alternative sources
+AgERA5 has a solar radiation flux product that could serve as a backup.
