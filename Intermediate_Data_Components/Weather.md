@@ -19,7 +19,7 @@ These intermediate data components are not published through WaPOR.
 |Minimum, maximum and average air temperature	|K	|270-320	|Used to calculate E, T, RET, NPP|daily|
 |Air temperature|K		||Hourly temperature data is interpolated to obtain instantaneous temperature for calculating soil moisture|daily|
 |Specific humidity|g/kg of air	|0-100	|Used to calculate E, T, RET, NPP and soil moisture.	|daily and hourly|
-|Wind speed	|ms<sup-1</sup|Used to calculate E, T, RET, NPP and soil moisture.	|daily and hourly|
+|Wind speed	|ms<sup>-1</sup||Used to calculate E, T, RET, NPP and soil moisture.	|daily and hourly|
 
 ### Methodology  
 
