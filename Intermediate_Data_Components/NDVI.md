@@ -8,8 +8,9 @@ Dekadal NDVI composites are produced and used internally as input for the comput
 
 ***Table 10:  Overview of NDVI intermediate data component (see also the chapter on quality layers)***  
 
-Data component	Unit	Range	Use	Temporal resolution
-NDVI 	-	-1 to 1	Measure of greenness of vegetation.	Dekadal
+|Data component	|Unit	|Range	|Use	|Temporal resolution|
+|--|--|--|--|--|
+|NDVI 	|-	|-1 to 1	|Measure of greenness of vegetation|dekadal|
 
 ### Methodology  
 NDVI is based on the spectral reflectance of the red and near-infrared wavelengths. It is calculated as follows:  
