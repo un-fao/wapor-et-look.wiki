@@ -19,22 +19,23 @@ These intermediate data components are not published through WaPOR.
 |Minimum, maximum and average air temperature	|K	|270-320	|Used to calculate E, T, RET, NPP|daily|
 |Air temperature|K		||Hourly temperature data is interpolated to obtain instantaneous temperature for calculating soil moisture|daily|
 |Specific humidity|g/kg of air	|0-100	|Used to calculate E, T, RET, NPP and soil moisture.	|daily and hourly|
-|Wind speed	|ms<sup>-1</sup||Used to calculate E, T, RET, NPP and soil moisture.	|daily and hourly|
+|Wind speed	|ms<sup>-1</sup>||Used to calculate E, T, RET, NPP and soil moisture.	|daily and hourly|
 
 ### Methodology  
 
 For NRT processing the meteorological data is derived from GEOS-5 while for final data processing the meteorological data is derived from ERA5 (instantaneous data) and AgERA5 (daily data).   
 
-Models	Data components	NRT processing	Final processing	Period
-ET	Air temperature mean, min, max	GEOS-5	AgERA5	24h
-	Sea level pressure	GEOS-5	AgERA5	24h
-	Wind speed	GEOS-5	AgERA5	24h
-	Relative humidity	GEOS-5	AgERA5	24h
-Soil moisture	Air temperature	GEOS-5	ERA5	instantaneous
-	Sea level pressure	GEOS-5	ERA5	instantaneous
-	Wind speed	GEOS-5	ERA5	instantaneous
-	Relative humidity	GEOS-5	ERA5	instantaneous
-	Clear-sky radiation	GEOS-5	GEOS-5	instantaneous
+|Models		|Data components		|NRT processing	|Final processing|Period|
+|--		|--				|--	|--	|--|
+|ET		|Air temperature mean, min, max	|GEOS-5	|AgERA5	|24h|
+|ET		|Sea level pressure		|GEOS-5	|AgERA5	|24h|
+|ET		|Wind speed			|GEOS-5	|AgERA5	|24h|
+|ET		|Relative humidity		|GEOS-5	|AgERA5	|24h|
+|Soil moisture	|Air temperature		|GEOS-5	|ERA5	|instantaneous|
+|Soil moisture	|Sea level pressure		|GEOS-5	|ERA5	|instantaneous|
+|Soil moisture	|Wind speed			|GEOS-5	|ERA5	|instantaneous|
+|Soil moisture	|Relative humidity		|GEOS-5	|ERA5	|instantaneous|
+|Soil moisture	|Clear-sky radiation		|GEOS-5	|GEOS-5	|instantaneous|
 
 Weather shows large variation over short distances, particularly in mountainous areas. Characterising this variability is difficult without detailed monitoring with many ground stations. Temperature is strongly affected by elevation. In general, temperature decreases 6˚C for every km of increasing elevation. The average input data temperature values are at 0.10-0.25 degrees resolution (i.e. pixel values representing  the average temperature within an area of approximately 10-25km) do not sufficiently take the effect of topography and elevation into account in mountainous areas. The temperature data is therefore resampled on the basis of elevation.  
 
