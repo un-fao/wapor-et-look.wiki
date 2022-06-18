@@ -8,7 +8,7 @@ This data is used to produce NRT NPP and relative soil moisture content for Leve
 
 ### Approach  
 
-The GEOS-5 systems are being developed by the Global Modeling and Assimilation Office (GMAO) to support NASA's earth science research. The data are available for download from the NASA ftp-site: ftp://gmao_ops@ftp.nccs.nasa.gov/fp/das/. Data is freely available with a time-step of 6 hours. The data is also available as OpenDap data on the http://opendap.nccs.nasa.gov/ server. GEOS-5 data is available from 21 February 2014.  
+The GEOS-5 systems are being developed by the Global Modeling and Assimilation Office (GMAO) to support NASA's earth science research. The data are available for download from the [NASA ftp-site](ftp://gmao_ops@ftp.nccs.nasa.gov/fp/das/). Data is freely available with a time-step of 6 hours. The data is also available as [OpenDap data](http://opendap.nccs.nasa.gov/). GEOS-5 data is available from 21 February 2014.  
 
 The datasets used are air temperature at 2m height, sea level pressure, specific humidity at 2 m above the displacement height and wind speed in the east-west and north-south direction, total column water vapor, total column ozone, total aerosol angstrom parameter, total aerosol extinction AOT.  
 
