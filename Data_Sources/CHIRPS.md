@@ -1,12 +1,12 @@
 ## CHIRPS  
 
-The Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) is the primary source for the L1 PCP data component.  
+The Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) is the primary source for the [L1 PCP data component](../WaPOR_data_components_and_methodology/PCP).  
 
 ### Purpose of the data  
 
 Precipitation data is used for the production of the following data components:  
- - Input to the estimation of Interception at L2 and L3  
- - L1 PCP  
+ - Input to the estimation of [Interception at L2 and L3](../WaPOR_data_components_and_methodology/AETI)    
+ - [L1 PCP](../WaPOR_data_components_and_methodology/PCP)    
 
 ### Approach  
 
