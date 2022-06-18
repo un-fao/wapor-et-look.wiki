@@ -4,10 +4,11 @@
 [Definitions](./Getting_Started#markdown-header-definitions)  
 
 ## [Understanding the WaPOR pipeline](./Understanding_the_WaPOR_Pipeline)    
-[WaPOR database](./Understanding_the_WaPOR_Pipeline#markdown-header-wapor database)  
-[Technical Approach](./Understanding_the_WaPOR_Pipeline#markdown-header-technical approach)  
-[WaPOR intermediate Data Components and Related Inputs](./Understanding_the_WaPOR_Pipeline#markdown-header-wapor intermediate data components and related inputs)  
-[Code Repository](./Understanding_the_WaPOR_Pipeline#markdown-header-code repository)  
+[WaPOR database](./Understanding_the_WaPOR_Pipeline#markdown-header-wapor-database)  
+[Technical Approach](./Understanding_the_WaPOR_Pipeline#markdown-header-technical-approach)  
+[WaPOR intermediate Data Components and Related Inputs](./Understanding_the_WaPOR_Pipeline#markdown-header-wapor-intermediate-data-components-and-related-inputs)  
+[Code Repository](./Understanding_the_WaPOR_Pipeline#markdown-header-code-repository)  
+
 
 ## [Intermediate Data Components](./Intermediate Data Components)  
 [Albedo](./Intermediate_Data_Components/ALB)  
