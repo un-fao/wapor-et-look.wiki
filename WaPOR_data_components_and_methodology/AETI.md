@@ -25,8 +25,8 @@ The Penman-Monteith equation is also known as the combination-equation because i
 ![AET1.png](https://bitbucket.org/repo/Lbe5nML/images/3220839050-AET1.png)
 
 where:  
-&lambda;    >latent heat of evaporation [J kg<sup>-1</sup>]  
-E    >evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]  
+    &lambda;    >latent heat of evaporation [J kg<sup>-1</sup>]  
+    E    >evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]  
 T	  transpiration [kg m<sup>-2</sup> s<sup>-1</sup>]  
 R<sub>n</sub>	 net radiation [W m<sup>-2</sup>]   
 G 	 soil heat flux [W m<sup>-2</sup>]  
