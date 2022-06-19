@@ -110,7 +110,7 @@ The surface resistances in the Penman-Monteith equations describe the influence 
 
 The soil resistance r<sub>s,soil</sub> is modelled using the minimal soil resistance r<sub>soil,min</sub> and relative soil moisture content S<sub>e</sub> by means of a constant power function (Camillo and Gurney, 1986; Clapp and Hornberger, 1978; Dolman, 1993; Wallace et al., 1986):  
 
-![AET11.png](https://bitbucket.org/repo/Lbe5nML/images/1568828023-AET11.png)  
+![AET11a.png](https://bitbucket.org/repo/LbaLA5k/images/61591529-AET11a.png)  
 
 The canopy resistance is a function of the leaf area index, minimum stomatal resistance r<sub>canopy,min</sub> and a number of reduction factors (Jarvis, 1976; Stewart, 1988).  The Jarvis-Stewart parameterization describes the joint response of soil moisture and LAI on transpiration considering meteorological conditions (solar radiation, temperature and relative humidity &phi;):  
 
@@ -124,11 +124,12 @@ S<sub>m</sub>		    = soil moisture stress originating from a lack of soil moistu
 
 The minimum stomatal resistance r<sub>canopy,min</sub> can have different values for different types of vegetation. This is derived from land cover information. The canopy resistance equation is based on a single leaf layer, therefore effective leaf area index has to be calculated as follows (Mehrez et al.,  1992; Allen et al., 2006a):  
 
-![AET13.png](https://bitbucket.org/repo/Lbe5nML/images/1807000923-AET13.png)
-
+![AET11.png](https://bitbucket.org/repo/Lbe5nML/images/1568828023-AET11.png)  
 
 #### Aerodynamic resistance (r<sub>a</sub>)  
 The aerodynamic resistance determines the transfer of heat and water vapour from the evaporating surface into the air above the canopy. The aerodynamic resistance has to be calculated for both neutral and non-neutral conditions. Neutral conditions exist when turbulence is created by shear stress (wind) only. Buoyancy (thermal rise of air) causes unstable non-neutral conditions. Under neutral conditions the aerodynamic resistance for soil (r<sub>a,soil</sub>) and canopy (r<sub>a,canopy</sub>) can be computed (Allen et al., 1998; Choudhury et al., 1986; Holtslag, 1984) with:  
+![AET12.png](https://bitbucket.org/repo/LbaLA5k/images/3770258895-AET12.png)  
+![AET13.png](https://bitbucket.org/repo/Lbe5nML/images/1807000923-AET13.png)  
 ![AET14.png](https://bitbucket.org/repo/Lbe5nML/images/3032171019-AET14.png)
 ![AET15.png](https://bitbucket.org/repo/Lbe5nML/images/1975141684-AET15.png)  
 ![AET16.png](https://bitbucket.org/repo/Lbe5nML/images/984430001-AET16.png)  
