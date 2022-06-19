@@ -70,16 +70,17 @@ The leaf area index (LAI) I<sub>lai</sub> [m<sup>2</sup>m<sup>-2</sup>] describe
 ![AET7.png](https://bitbucket.org/repo/Lbe5nML/images/2147685083-AET7.png)  
 
 The second step is the conversion from vegetation cover to leaf area index I<sub>lai</sub> according to the following relationships:   
-![AET8.png](https://bitbucket.org/repo/Lbe5nML/images/3332748434-AET8.png)  
+![AET7b.png](https://bitbucket.org/repo/LbaLA5k/images/3567784769-AET7b.png)  
 
 This relationship has been derived using a large number of LAI functions compiled from literature (e.g. Carlson and Ripley, 1997; Duchemin, et al., 2006). The above relationship represents the average from these compiled relationships.  
 
 Interception is the process where rainfall is intercepted by the leaves. This evaporates directly from the leaves and requires energy that is not available for transpiration. Interception I  [mm day<sup>-1</sup>] is a function of the vegetation cover, LAI and precipitation (P), expressed as (Hoyningen-Hüne, 1983, Braden, 1985):   
-![AET9.png](https://bitbucket.org/repo/Lbe5nML/images/547454966-AET9.png)
+![AET8.png](https://bitbucket.org/repo/Lbe5nML/images/3332748434-AET8.png)  
 
 Interception is relatively high with a small amount of precipitation, with the fraction intercepted decreasing quickly as precipitation increases. The maximum interception is determined by the LAI. The energy I needed to evaporate I_{mm} is calculated as follows:  
 
-![AET10.png](https://bitbucket.org/repo/Lbe5nML/images/424874762-AET10.png) 
+![AET9.png](https://bitbucket.org/repo/Lbe5nML/images/547454966-AET9.png)
+
 where:  
 &lambda;	latent heat of evaporation [J kg<sup>-1</sup>]  
 
@@ -90,7 +91,9 @@ As indicated above, the total evapotranspiration is obtained by summing the soil
 #### Soil heat flux (G)  
 
 The soil heat flux G is required to calculate evaporation from the soil surface. It is calculated according to FAO report no 56 (Allen et al., 1998). For northern latitudes, the maximum value for G is recorded in May. For southern latitudes this occurs in November. For northern latitudes it is calculated with the equation below. -&pi;/4 is replaced by 3&pi;/4 for southern latitudes.  
-![AET11.png](https://bitbucket.org/repo/Lbe5nML/images/1568828023-AET11.png)  
+
+![AET10.png](https://bitbucket.org/repo/Lbe5nML/images/424874762-AET10.png) 
+
 where:
  A<sub>t,year</sub> 	yearly air temperature amplitude [K]
 k 		soil thermal conductivity [W m<sup>-1</sup> K<sup>-1</sup>]
@@ -107,7 +110,7 @@ The surface resistances in the Penman-Monteith equations describe the influence 
 
 The soil resistance r<sub>s,soil</sub> is modelled using the minimal soil resistance r<sub>soil,min</sub> and relative soil moisture content S<sub>e</sub> by means of a constant power function (Camillo and Gurney, 1986; Clapp and Hornberger, 1978; Dolman, 1993; Wallace et al., 1986):  
 
-![AET13.png](https://bitbucket.org/repo/Lbe5nML/images/1807000923-AET13.png)
+![AET11.png](https://bitbucket.org/repo/Lbe5nML/images/1568828023-AET11.png)  
 
 The canopy resistance is a function of the leaf area index, minimum stomatal resistance r<sub>canopy,min</sub> and a number of reduction factors (Jarvis, 1976; Stewart, 1988).  The Jarvis-Stewart parameterization describes the joint response of soil moisture and LAI on transpiration considering meteorological conditions (solar radiation, temperature and relative humidity &phi;):  
 
@@ -120,10 +123,12 @@ S<sub>r</sub> 		radiation stress induced by the lack of incoming shortwave radia
 S<sub>m</sub>		soil moisture stress originating from a lack of soil moisture in the root zone [-]  
 
 The minimum stomatal resistance r<sub>canopy,min</sub> can have different values for different types of vegetation. This is derived from land cover information. The canopy resistance equation is based on a single leaf layer, therefore effective leaf area index has to be calculated as follows (Mehrez et al.,  1992; Allen et al., 2006a):  
-![AET14.png](https://bitbucket.org/repo/Lbe5nML/images/3032171019-AET14.png)
+![AET13.png](https://bitbucket.org/repo/Lbe5nML/images/1807000923-AET13.png)
+
 
 #### Aerodynamic resistance (r<sub>a</sub>)  
 The aerodynamic resistance determines the transfer of heat and water vapour from the evaporating surface into the air above the canopy. The aerodynamic resistance has to be calculated for both neutral and non-neutral conditions. Neutral conditions exist when turbulence is created by shear stress (wind) only. Buoyancy (thermal rise of air) causes unstable non-neutral conditions. Under neutral conditions the aerodynamic resistance for soil (r<sub>a,soil</sub>) and canopy (r<sub>a,canopy</sub>) can be computed (Allen et al., 1998; Choudhury et al., 1986; Holtslag, 1984) with:  
+![AET14.png](https://bitbucket.org/repo/Lbe5nML/images/3032171019-AET14.png)
 ![AET15.png](https://bitbucket.org/repo/Lbe5nML/images/1975141684-AET15.png)  
 ![AET16.png](https://bitbucket.org/repo/Lbe5nML/images/984430001-AET16.png)  
 Where: 
