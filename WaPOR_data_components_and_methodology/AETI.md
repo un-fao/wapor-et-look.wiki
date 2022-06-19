@@ -25,19 +25,19 @@ The Penman-Monteith equation is also known as the combination-equation because i
 ![AET1.png](https://bitbucket.org/repo/Lbe5nML/images/3220839050-AET1.png)
 
 where:  
-&lambda;        =latent heat of evaporation [J kg<sup>-1</sup>]  
-E               =evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]  
-T	  transpiration [kg m<sup>-2</sup> s<sup>-1</sup>]  
-R<sub>n</sub>	 net radiation [W m<sup>-2</sup>]   
-G 	 soil heat flux [W m<sup>-2</sup>]  
-&rho;<sub>a</sub> 	 air density [kg m<sup>-3</sup>]  
-c<sub>p</sub> 	 specific heat of dry air [J kg<sup>-1</sup> K<sup>-1</sup>]   
-e<sub>a</sub>	 actual vapour pressure of the air [Pa]  
-e<sub>s</sub> 	 saturated vapour pressure [Pa] which is a function of the air temperature    
-&Delta; 	 slope of the saturation vapour pressure vs. temperature curve [Pa K<sup>-1</sup>]   
-&gamma; 	 psychrometric constant [Pa K<sup>-1</sup>]  
-r<sub>a</sub> 	 aerodynamic resistance [s m<sup>-1</sup>]    
-r<sub>s</sub> 	 bulk surface resistance [s m<sup>-1</sup>]  
+&lambda;    = latent heat of evaporation [J kg<sup>-1</sup>]  
+E    = evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]  
+T    = transpiration [kg m<sup>-2</sup> s<sup>-1</sup>]  
+R<sub>n</sub>    = net radiation [W m<sup>-2</sup>]   
+G    = soil heat flux [W m<sup>-2</sup>]  
+&rho;<sub>a</sub>    = air density [kg m<sup>-3</sup>]  
+c<sub>p</sub>    = specific heat of dry air [J kg<sup>-1</sup> K<sup>-1</sup>]   
+e<sub>a</sub>    = actual vapour pressure of the air [Pa]  
+e<sub>s</sub>    = saturated vapour pressure [Pa] which is a function of the air temperature    
+&Delta;     = slope of the saturation vapour pressure vs. temperature curve [Pa K<sup>-1</sup>]   
+&gamma;    = psychrometric constant [Pa K<sup>-1</sup>]  
+r<sub>a</sub>    = aerodynamic resistance [s m<sup>-1</sup>]    
+r<sub>s</sub>    = bulk surface resistance [s m<sup>-1</sup>]  
 
 The ETLook model solves two versions of the P-M equation: one for the soil evaporation (E) and one for the canopy transpiration (T):  
 ![AET2.png](https://bitbucket.org/repo/Lbe5nML/images/1310537256-AET2.png)  
