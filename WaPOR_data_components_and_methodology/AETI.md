@@ -112,7 +112,7 @@ The soil resistance r<sub>s,soil</sub> is modelled using the minimal soil resist
 
 ![AET11.png](https://bitbucket.org/repo/Lbe5nML/images/1568828023-AET11.png)  
 
-The canopy resistance is a function of the leaf area index, minimum stomatal resistance r<sub>canopy,min</sub> and a number of reduction factors (Jarvis, 1976; Stewart, 1988).  The Jarvis-Stewart parameterization describes the joint response of soil moisture and LAI on transpiration considering meteorological conditions (solar radiation, temperature and relative humidity &phi;):  
+The canopy resistance is a function of the leaf area index, minimum stomatal resistance r<sub>canopy,min</sub> and a number of reduction factors (Jarvis, 1976; Stewart, 1988).  The Jarvis-Stewart parameterization describes the joint response of soil moisture and LAI on transpiration considering meteorological conditions (solar radiation, temperature and relative humidity &Phi;):  
 
 where:  
 r<sub>canopy,min</sub>	    = minimum stomatal resistance [s m-1]  
