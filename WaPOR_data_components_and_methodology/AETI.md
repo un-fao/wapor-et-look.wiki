@@ -84,7 +84,7 @@ Interception is relatively high with a small amount of precipitation, with the f
 where:  
 &lambda;	latent heat of evaporation [J kg<sup>-1</sup>]  
 
-The net long wave radiation L*, i.e. the difference between the incoming and outgoing long wave radiation, is computed using the formulation described in FAO report no 56 (Allen et al., 1998). This is a function of the air temperature (T<sub>a</sub>), actual vapour pressure (e<sub>a</sub>) and transmissivity ($tau;).  
+The net long wave radiation L*, i.e. the difference between the incoming and outgoing long wave radiation, is computed using the formulation described in FAO report no 56 (Allen et al., 1998). This is a function of the air temperature (T<sub>a</sub>), actual vapour pressure (e<sub>a</sub>) and transmissivity (&tau;).  
 
 As indicated above, the total evapotranspiration is obtained by summing the soil evaporation and canopy transpiration calculated from the Penman-Monteith equation and the interception by the leaves.  
 
@@ -95,7 +95,7 @@ The soil heat flux G is required to calculate evaporation from the soil surface.
 ![AET10.png](https://bitbucket.org/repo/Lbe5nML/images/424874762-AET10.png) 
 
 where:  
- A<sub>t,year</sub>     = yearly air temperature amplitude [K]  
+A<sub>t,year</sub>     = yearly air temperature amplitude [K]  
 k 		    = soil thermal conductivity [W m<sup>-1</sup> K<sup>-1</sup>]  
 J		    = day of year [-]  
 p		    = number of days in year [-]  
@@ -115,12 +115,12 @@ The soil resistance r<sub>s,soil</sub> is modelled using the minimal soil resist
 The canopy resistance is a function of the leaf area index, minimum stomatal resistance r<sub>canopy,min</sub> and a number of reduction factors (Jarvis, 1976; Stewart, 1988).  The Jarvis-Stewart parameterization describes the joint response of soil moisture and LAI on transpiration considering meteorological conditions (solar radiation, temperature and relative humidity &phi;):  
 
 where:  
-r<sub>canopy,min</sub>	minimum stomatal resistance [s m-1]  
-I<sub>lai,eff</sub>		effective leaf area index [-] 
-S<sub>t</sub> 	temperature stress [-], a function of minimum, maximum and optimum temperatures as defined by Jarvis (1976)  
-S<sub>v</sub> 		vapour pressure stress induced due to persistent vapour pressure deficit [-]  
-S<sub>r</sub> 		radiation stress induced by the lack of incoming shortwave radiation [-]  
-S<sub>m</sub>		soil moisture stress originating from a lack of soil moisture in the root zone [-]  
+r<sub>canopy,min</sub>	    = minimum stomatal resistance [s m-1]  
+I<sub>lai,eff</sub>		    = effective leaf area index [-] 
+S<sub>t</sub> 	    = temperature stress [-], a function of minimum, maximum and optimum temperatures as defined by Jarvis (1976)  
+S<sub>v</sub> 		    = vapour pressure stress induced due to persistent vapour pressure deficit [-]  
+S<sub>r</sub> 		    = radiation stress induced by the lack of incoming shortwave radiation [-]  
+S<sub>m</sub>		    = soil moisture stress originating from a lack of soil moisture in the root zone [-]  
 
 The minimum stomatal resistance r<sub>canopy,min</sub> can have different values for different types of vegetation. This is derived from land cover information. The canopy resistance equation is based on a single leaf layer, therefore effective leaf area index has to be calculated as follows (Mehrez et al.,  1992; Allen et al., 2006a):  
 ![AET13.png](https://bitbucket.org/repo/Lbe5nML/images/1807000923-AET13.png)
@@ -132,12 +132,12 @@ The aerodynamic resistance determines the transfer of heat and water vapour from
 ![AET15.png](https://bitbucket.org/repo/Lbe5nML/images/1975141684-AET15.png)  
 ![AET16.png](https://bitbucket.org/repo/Lbe5nML/images/984430001-AET16.png)  
 Where: 
-k 		von Karman constant [-]  
-u<sub>obs</sub> 		wind speed at observation height [m s<sup>-1</sup>]  
-d		displacement height [m]  
-z<sub>0,soil</sub>		soil surface roughness [m]   
-z<sub>0,canopy</sub>	canopy surface roughness [m]  
-z<sub>obs</sub> 		observation height [m]   
+k 		    = von Karman constant [-]  
+u<sub>obs</sub> 		    = wind speed at observation height [m s<sup>-1</sup>]  
+d		    = displacement height [m]  
+z<sub>0,soil</sub>		    = soil surface roughness [m]   
+z<sub>0,canopy</sub>	    = canopy surface roughness [m]  
+z<sub>obs</sub> 		    = observation height [m]   
 
 The soil and canopy surface roughness are derived from land cover and NDVI. Land cover classes are used to assign the obstacle height from which surface roughness to momentum (z<sub>0,m</sub>) is derived. To account for seasonal variation during the growing season, NDVI is used to scale the obstacle height for vegetation.  
 
@@ -149,9 +149,9 @@ Where &psi;<sub>h,obs</sub> is the stability correction for heat which is a func
 ![AET19.png](https://bitbucket.org/repo/Lbe5nML/images/2492180937-AET19.png)  
 
 Where:  
-T<sub>a</sub> 		air temperature [K]  
-u* 		friction velocity [m s<sup>-1</sup>]  
-H 		sensible heat flux (see text below)   
+T<sub>a</sub> 		    = air temperature [K]  
+u* 		    = friction velocity [m s<sup>-1</sup>]  
+H 		    = sensible heat flux (see text below)   
 
 The Monin-Obukhov length can be thought of as the height in the boundary layer at which the contribution of shear stress to turbulence is equal to the contribution of buoyancy to turbulence.   
 
