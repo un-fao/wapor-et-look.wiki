@@ -58,7 +58,7 @@ The main concepts of the ETLook model are illustrated in the schematic represent
 The net radiation R<sub>n</sub> represents the available energy at the earth’s surface, which can be described by the radiation balance:  
 ![AET4.png](https://bitbucket.org/repo/Lbe5nML/images/922576181-AET4.png)  
 
-where &alpha;<sub>0</sub> is the surface albedo [-], R<sub>s</sub> is incoming [solar radiation](../Intermediate_Data_Components/SolarRadiatio) [W m<sup>-2</sup>], L* is net long wave radiation [W m<sup>-2</sup>], I represents energy dissipation due to interception losses [W m<sup>-2</sup>].   
+where &alpha;<sub>0</sub> is the surface albedo [-], R<sub>s</sub> is incoming [solar radiation](../Intermediate_Data_Components/SolarRadiation) [W m<sup>-2</sup>], L* is net long wave radiation [W m<sup>-2</sup>], I represents energy dissipation due to interception losses [W m<sup>-2</sup>].   
 
 The net radiation is derived differently for the soil and canopy. Leaf area index I<sub>lai</sub>, a measure of canopy density, is used to separate the net radiation into soil net radiation and canopy net radiation. An increase in leaf area index results in an exponential decrease in the fraction of the radiation available for the soil as more is captured by the canopy. The division is calculated using Beer’s law (which describes the attenuation of light through a material), leading to the following descriptions of soil and canopy net radiation:  
 
