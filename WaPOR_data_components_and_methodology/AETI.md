@@ -52,7 +52,7 @@ The main concepts of the ETLook model are illustrated in the schematic represent
 
 ![ETlookScheme_new.png](https://bitbucket.org/repo/Lbe5nML/images/3626906129-ETlookScheme_new.png)  
 
-*Figure *: Schematic diagram illustrating the main concepts of the ETLook model, where two parallel Penman-Monteith equations are solved. For transpiration the coupling with the soil is made via the subsoil or root zone soil moisture content whereas for evaporation the coupling is made via the soil moisture content of the topsoil. Interception is the process where rainfall is intercepted by the leaves and evaporates directly from the leaves using energy that is not available for transpiration.*  
+***Figure x: Schematic diagram illustrating the main concepts of the ETLook model, where two parallel Penman-Monteith equations are solved. For transpiration the coupling with the soil is made via the subsoil or root zone soil moisture content whereas for evaporation the coupling is made via the soil moisture content of the topsoil. Interception is the process where rainfall is intercepted by the leaves and evaporates directly from the leaves using energy that is not available for transpiration.***  
 
 #### Net radiation (R_n)  
 The net radiation R_n  represents the available energy at the earth’s surface, which can be described by the radiation balance:  
