@@ -6,7 +6,7 @@ AgERA5 makes the ERA5 data available to users in the agricultural domain. It inc
 
 ### Purpose of data  
 
-ERA5 and AgERA5 data is used for the final run and historical processing. AgERA5 is used as input for the ET model. The temperature, dewpoint temperature and windspeed are directly acquired, and the relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature. The ERA5 data is used as input for the soil moisture model. The temperature and mean sea level pressure are directly acquired. Wind speed is derived using eastward and northward wind speed components. The relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature.  
+ERA5 and AgERA5 data is used for the final run and historical processing. AgERA5 is used as input for the [ET model](../WaPOR_data_components_and_methodology/AETI) The temperature, dewpoint temperature and windspeed are directly acquired, and the relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature. The ERA5 data is used as input for the [soil moisture model](../WaPOR_data_components_and_methodology/RSM). The temperature and mean sea level pressure are directly acquired. Wind speed is derived using eastward and northward wind speed components. The relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature.  
 
 ### Approach  
 
@@ -19,4 +19,4 @@ The biggest challenge, and the reason why the ERA5 and AgERA5 datasets are used 
 ### Alternative sources  
 
  - MERRA for the period spanning 1979 to February 2016
- - GEOS-5 from February 2014
+ - [GEOS-5](../Data_Sources/GEOS-5)   from February 2014
