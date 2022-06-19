@@ -40,7 +40,7 @@ r<sub>s</sub> 	 bulk surface resistance [s m<sup>-1</sup>]
 
 The resistance to vapour flow from the transpiring reference crop is set to 70 sm<sup>-1</sup>. &Delta;, &gamma; and &rho;<sub>a</sub> are a function of air temperature and elevation.  
 
-As [previously defined](./WaPOR_data_components_and_methodology/AETI#markdown-header-net-radiation), the net radiation {R_n}^\  is solved using the radiation balance:  
+[The net radiation R<sub>n</sub>](./WaPOR_data_components_and_methodology/AETI#markdown-header-net-radiation-(rn)),  is solved using the radiation balance:  
 ![RET3.png](https://bitbucket.org/repo/LbaLA5k/images/4107721620-RET3.png)  
 where &alpha;<sub>0</sub> is the surface albedo [-] (a fixed albedo of 0.23 is used for the reference crop), R<sub>s</sub> is incoming solar radiation [W m<sup>-2</sup>], L&ast; is net long wave radiation [W m<sup>-2</sup>], I is the energy needed for interception [W m<sup>-2</sup>], which is set at 0 for calculating RET.  
 For more information on the parameterization, see FAO report 56, page 21 (Allen, 1998).  
