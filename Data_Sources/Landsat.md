@@ -5,10 +5,10 @@ The Landsat satellites are together with [Sentinel-2 data](../Data_Sources/Senti
 ### Purpose of data  
 
 Landsat data is used for the production of the following data components:  
- ‐ Surface albedo at Level 3  
- ‐ NDVI/fAPAR composites for Level 3  
- ‐ Land surface temperature at Level 3  
- ‐ Land Cover and Crop Classification at Level 3  
+ ‐ [Surface albedo](../Intermediate_Data_Components/ALB) at Level 3  
+ ‐ [NDVI](../Intermediate_Data_Components/NDVI)/[fAPAR](../Intermediate_Data_Components/fAPAR) composites for Level 3  
+ ‐ [Land surface temperature](../Intermediate_Data_Components/LST) at Level 3  
+ ‐ [Land Cover and Crop Classification](../WaPOR_data_components_and_methodology/LCC) at Level 3  
 
 ### Approach  
 
@@ -28,6 +28,6 @@ Another challenge when producing time series is the high cloud cover that occurs
 Alternative sources of freely available, moderate resolution multi-spectral (in VNIR) satellite sensors exist that could be used as alternatives if significant data gaps in the Landsat archives occur for a Level 3 ROI.   
 
 These are as follows:  
- - Sentinel-2A and 2B data are available from 2015 and 2017 respectively. Its VNIR bands are at 10m resolution and compare well with those of Landsat 8. The Sentinel-2 constellation can serve as back up for recent data acquisitions.  Unfortunately, Sentinel-2 satellites do not have thermal bands.  
+ - [Sentinel-2A and 2B data](../Data_Sources/Sentinel-2) are available from 2015 and 2017 respectively. Its VNIR bands are at 10m resolution and compare well with those of Landsat 8. The Sentinel-2 constellation can serve as back up for recent data acquisitions.  Unfortunately, Sentinel-2 satellites do not have thermal bands.  
  - ASTER onboard Terra has VNIR data at 15 m resolution and thermal infrared bands at 90m resolution. It has a temporal extent from 2000 to present but data has only been acquired for areas that have been requested in the past. Spectrally, ASTER’s Green, Red and NIR bands compare well with those of Landsat 7 ETM.  
  - CBERS (China Brazil Resource Satellite) has VNIR and thermal sensors (CCD, PANMUX, IRMSS) which are spectrally similar to Landsat. , CBERS-2B and CBERS 4 form potential alternative data sources within the period of interest. Limited data is freely available from INPE for Africa.
