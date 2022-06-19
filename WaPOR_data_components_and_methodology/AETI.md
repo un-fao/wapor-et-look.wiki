@@ -55,10 +55,10 @@ The main concepts of the ETLook model are illustrated in the schematic represent
 ***Figure x: Schematic diagram illustrating the main concepts of the ETLook model, where two parallel Penman-Monteith equations are solved. For transpiration the coupling with the soil is made via the subsoil or root zone soil moisture content whereas for evaporation the coupling is made via the soil moisture content of the topsoil. Interception is the process where rainfall is intercepted by the leaves and evaporates directly from the leaves using energy that is not available for transpiration.***  
 
 #### Net radiation (R_n)  
-The net radiation R<sub>n</sub>  represents the available energy at the earth’s surface, which can be described by the radiation balance:  
+The net radiation R<sub>n</sub> represents the available energy at the earth’s surface, which can be described by the radiation balance:  
 ![AET4.png](https://bitbucket.org/repo/Lbe5nML/images/922576181-AET4.png)  
 
-where &alpha;<sub>0</sub> is the surface albedo [-], R<sub>s</sub> is incoming solar radiation [W m<sup>-2</sup>], L* is net long wave radiation [W m<sup>-2</sup>], I represents energy dissipation due to interception losses [W m<sup>-2</sup>].   
+where &alpha;<sub>0</sub> is the surface albedo [-], R<sub>s</sub> is incoming [solar radiation](../Intermediate_Data_Components/SolarRadiatio) [W m<sup>-2</sup>], L* is net long wave radiation [W m<sup>-2</sup>], I represents energy dissipation due to interception losses [W m<sup>-2</sup>].   
 
 The net radiation is derived differently for the soil and canopy. Leaf area index I<sub>lai</sub>, a measure of canopy density, is used to separate the net radiation into soil net radiation and canopy net radiation. An increase in leaf area index results in an exponential decrease in the fraction of the radiation available for the soil as more is captured by the canopy. The division is calculated using Beer’s law (which describes the attenuation of light through a material), leading to the following descriptions of soil and canopy net radiation:  
 
@@ -66,10 +66,12 @@ The net radiation is derived differently for the soil and canopy. Leaf area inde
 ![AET6.png](https://bitbucket.org/repo/Lbe5nML/images/2989265007-AET6.png)  
 where a is the light extinction factor for net radiation [-].  
 
-The leaf area index (LAI) I<sub>lai</sub> [m<sup>2</sup>m<sup>-2</sup>] describes the amount of green leaf area per unit of soil area. A leaf area index equal to zero indicates that there is no vegetation present, a leaf area index larger than zero indicates the presence of green leaves. The NDVI I<sub>ndvi</sub> [-] is used to derive\ I<sub>lai</sub>.  This is done in two steps. First, NDVI is used to calculate vegetation cover c<sub>veg</sub>, which is subsequently converted into leaf area index. The two equations below describe this conversion for a specific range of the NDVI value.  
+The leaf area index (LAI) I<sub>lai</sub> [m<sup>2</sup>m<sup>-2</sup>] describes the amount of green leaf area per unit of soil area. A leaf area index equal to zero indicates that there is no vegetation present, a leaf area index larger than zero indicates the presence of green leaves. The [NDVI](../Intermediate_Data_Components/NDVI) I<sub>ndvi</sub> [-] is used to derive\ I<sub>lai</sub>.  This is done in two steps. First, NDVI is used to calculate vegetation cover c<sub>veg</sub>, which is subsequently converted into leaf area index. The two equations below describe this conversion for a specific range of the NDVI value.  
+
 ![AET7.png](https://bitbucket.org/repo/Lbe5nML/images/2147685083-AET7.png)  
 
 The second step is the conversion from vegetation cover to leaf area index I<sub>lai</sub> according to the following relationships:   
+
 ![AET7b.png](https://bitbucket.org/repo/LbaLA5k/images/3567784769-AET7b.png)  
 
 This relationship has been derived using a large number of LAI functions compiled from literature (e.g. Carlson and Ripley, 1997; Duchemin, et al., 2006). The above relationship represents the average from these compiled relationships.  
