@@ -4,30 +4,32 @@ Reference evapotranspiration (RET) is defined as the evapotranspiration from a h
 
 ### WaPOR data component
 
-The reference evapotranspiration data component (RET) is produced at a spatial resolution of 20 km. The data are produced on a daily basis and pixel values represent the daily Reference ET24 in mm/day. The highest reference evapotranspiration values can be found in the Sahara desert and on the southern part of the Arabian Peninsula where RET values can reach 16 mm/day. Here, temperature and incoming solar radiation are high as it is close to the equator and the relative humidity is low. This creates potential for high evapotranspiration, though little water is actually available to fill this potential. The equatorial rainforests have a lower reference evapotranspiration compared to the desert area as the relative humidity is high, supressing the potential for evapotranspiration. In this area, the RET ranges from 1 to 5 mm/day.
+The reference evapotranspiration data component (RET) is produced at a spatial resolution of 20 km. The data are produced on a daily basis and pixel values represent the daily Reference ET<sub>24</sub> in mm/day. The highest reference evapotranspiration values can be found in the Sahara desert and on the southern part of the Arabian Peninsula where RET values can reach 16 mm/day. Here, temperature and incoming solar radiation are high as it is close to the equator and the relative humidity is low. This creates potential for high evapotranspiration, though little water is actually available to fill this potential. The equatorial rain forests have a lower reference evapotranspiration compared to the desert area as the relative humidity is high, suppressing the potential for evapotranspiration. In this area, the RET ranges from 1 to 5 mm/day.
 
-***Table 15: Overview of RET data component***
+***Table X: Overview of RET data component***
 
-|**Data component**|**Unit**|**Range**|**Use**|**Temporal resolution**
+|Data component|Unit|Range|Use|Temporal resolution|
 |--|--|--|--|--|
 |Reference ET|mm/day| 0.5-16 | Can be used to estimate potential ET for different crops by applying predefined crop coefficients | daily|
 
 ### Methodology
-Reference evapotranspiration is calculated in a similar way as evaporation and transpiration, applying the Penman-Monteith equation. The main differences are that for calculating RET some of the variables are predefined (i.e. crop height, bulk surface resistance and albedo) and E and T are not calculated separately (see Eq 31). The theoretical background behind the Penman-Monteith equation is given in the evapotranspiration methodology description.  
+Reference evapotranspiration is calculated in a similar way as evaporation and transpiration, applying the Penman-Monteith equation. The main differences are that for calculating RET some of the variables are predefined (i.e. crop height, bulk surface resistance and albedo) and E and T are not calculated separately. The theoretical background behind the Penman-Monteith equation is given in the evapotranspiration methodology description.  
+
 ![RET1.png](https://bitbucket.org/repo/LbaLA5k/images/3451846447-RET1.png)  
+
 where:  
-&lambda;	latent heat of evaporation [J kg<sup>-1</sup>]  
-E	evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]  
-T	transpiration [kg m<sup>-2</sup> s<sup>-1</sup>]  
-R<sub>n</sub>	 net radiation [W m<sup>-2</sup>]   
-G 	 soil heat flux [W m<sup>-2</sup>]  
-&rho:<sub>a</sub> 	 air density [kg m<sup>-3</sup>]  
-c<sub>p</sub> 	 specific heat of dry air [J kg<sup>-1</sup> K<sup>-1</sup>]   
-e<sub>a</sub> 	 actual vapour pressure of the air [Pa]  
-e<sub>s</sub> 	 saturated vapour pressure [Pa]   
-&Delta; 	 slope of the saturation vapour pressure vs. temperature curve [Pa K<sup>-1</sup>]   
-&gamma; 	 psychrometric constant [Pa K<sup>-1</sup>]  
-r<sub>a</sub> 	 aerodynamic resistance [s m<sup>-1</sup>]   
+&lambda;    = latent heat of evaporation [J kg<sup>-1</sup>]  
+E	    = evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]  
+T	    = transpiration [kg m<sup>-2</sup> s<sup>-1</sup>]  
+R<sub>n</sub>	     = net radiation [W m<sup>-2</sup>]   
+G 	     = soil heat flux [W m<sup>-2</sup>]  
+&rho:<sub>a</sub> 	     = air density [kg m<sup>-3</sup>]  
+c<sub>p</sub> 	     = specific heat of dry air [J kg<sup>-1</sup> K<sup>-1</sup>]   
+e<sub>a</sub> 	     = actual vapour pressure of the air [Pa]  
+e<sub>s</sub> 	     = saturated vapour pressure [Pa]   
+&Delta; 	     = slope of the saturation vapour pressure vs. temperature curve [Pa K<sup>-1</sup>]   
+&gamma; 	     = psychrometric constant [Pa K<sup>-1</sup>]  
+r<sub>a</sub> 	     = aerodynamic resistance [s m<sup>-1</sup>]   
 The soil heat flux G is considered to be net 0 for the whole day.  
 
 The aerodynamic equation for the reference crop is parametrized taking into account the crop height of 0.12m,   
@@ -36,8 +38,9 @@ The aerodynamic equation for the reference crop is parametrized taking into acco
 where &mu;<sbu>obs</sub> is the wind speed [m<sup>-1</sup>] at observation height of 10m.  
 r<sub>s</sub> 	 bulk surface resistance [s m<sup>-1</sup>]  
 
-The resistance to vapour flow from the transpiring reference crop is set to 70 sm<sup>-1</sup>. &Delta;, &gamma; and &rho<sub>a</sub> are a function of air temperature and elevation.  
-As previously defined in **link**, the net radiation {R_n}^\  is solved using the radiation balance:  
+The resistance to vapour flow from the transpiring reference crop is set to 70 sm<sup>-1</sup>. &Delta;, &gamma; and &rho;<sub>a</sub> are a function of air temperature and elevation.  
+
+As [previously defined](./WaPOR_data_components_and_methodology/AETI#markdown-header-net-radiation), the net radiation {R_n}^\  is solved using the radiation balance:  
 ![RET3.png](https://bitbucket.org/repo/LbaLA5k/images/4107721620-RET3.png)  
 where &alpha;<sub>0</sub> is the surface albedo [-] (a fixed albedo of 0.23 is used for the reference crop), R<sub>s</sub> is incoming solar radiation [W m<sup>-2</sup>], L&ast; is net long wave radiation [W m<sup>-2</sup>], I is the energy needed for interception [W m<sup>-2</sup>], which is set at 0 for calculating RET.  
 For more information on the parameterization, see FAO report 56, page 21 (Allen, 1998).  
