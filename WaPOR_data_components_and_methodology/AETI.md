@@ -55,7 +55,7 @@ The main concepts of the ETLook model are illustrated in the schematic represent
 ***Figure x: Schematic diagram illustrating the main concepts of the ETLook model, where two parallel Penman-Monteith equations are solved. For transpiration the coupling with the soil is made via the subsoil or root zone soil moisture content whereas for evaporation the coupling is made via the soil moisture content of the topsoil. Interception is the process where rainfall is intercepted by the leaves and evaporates directly from the leaves using energy that is not available for transpiration.***  
 
 #### Net radiation (R_n)  
-The net radiation R_n  represents the available energy at the earth’s surface, which can be described by the radiation balance:  
+The net radiation R<sub>n</sub>  represents the available energy at the earth’s surface, which can be described by the radiation balance:  
 ![AET4.png](https://bitbucket.org/repo/Lbe5nML/images/922576181-AET4.png)  
 
 where &alpha;<sub>0</sub> is the surface albedo [-], R<sub>s</sub> is incoming solar radiation [W m<sup>-2</sup>], L* is net long wave radiation [W m<sup>-2</sup>], I represents energy dissipation due to interception losses [W m<sup>-2</sup>].   
@@ -103,7 +103,7 @@ z<sub>d</sub> 		    = damping depth [m]
 I<sub>lai</sub>		    = leaf area index [-]  
 &alpha;		    = light extinction factor for net radiation [-]   
 
-The damping depth (z_d) and the soil thermal conductivity (k) depend on soil characteristics. Usually these are taken as constants. The yearly air temperature amplitude is derived from climatic data.  
+The damping depth (z<sub>d</sub>) and the soil thermal conductivity (k) depend on soil characteristics. Usually these are taken as constants. The yearly air temperature amplitude is derived from climatic data.  
 
 #### Surface resistances (r<sub>s</sub>)    
 The surface resistances in the Penman-Monteith equations describe the influence (resistance) of the soil and the canopy on the flow of vapour in relation to evaporation and transpiration.  
