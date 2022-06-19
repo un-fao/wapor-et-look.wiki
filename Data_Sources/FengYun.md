@@ -8,7 +8,7 @@ The Feng Yun SSI product is used to calculate daily transmissivity which, in tur
 
 ### Approach  
 
-MSG shortwave radiation product is not available for Sri Lanka. The CERES product is used as an alternative for Sri Lanka but not available NRT. For this reason Feng Yun 2-H is used for NRT processing of Sri Lanka. The Feng Yun 2-H (and its alternatives 2-G and 2-F) have a 1 degree spatial resolution and have a latency of 1 day.  
+[MSG](../Data_Sources/MSG) shortwave radiation product is not available for Sri Lanka. The [CERES product](../Data_Sources/CERES) is used as an alternative for Sri Lanka but not available NRT. For this reason Feng Yun 2-H is used for NRT processing of Sri Lanka. The Feng Yun 2-H (and its alternatives 2-G and 2-F) have a 1 degree spatial resolution and have a latency of 1 day.  
 
 ### Challenges  
 
