@@ -94,14 +94,14 @@ The soil heat flux G is required to calculate evaporation from the soil surface.
 
 ![AET10.png](https://bitbucket.org/repo/Lbe5nML/images/424874762-AET10.png) 
 
-where:
- A<sub>t,year</sub> 	yearly air temperature amplitude [K]
-k 		soil thermal conductivity [W m<sup>-1</sup> K<sup>-1</sup>]
-J		day of year [-]
-p		number of days in year [-]
-z<sub>d</sub> 		damping depth [m]
-I<sub>lai</sub>		leaf area index [-]
-a		light extinction factor for net radiation [-] 
+where:  
+ A<sub>t,year</sub> 	yearly air temperature amplitude [K]  
+k 		soil thermal conductivity [W m<sup>-1</sup> K<sup>-1</sup>]  
+J		day of year [-]  
+p		number of days in year [-]  
+z<sub>d</sub> 		damping depth [m]  
+I<sub>lai</sub>		leaf area index [-]  
+a		light extinction factor for net radiation [-]   
 
 The damping depth (z_d) and the soil thermal conductivity (k) depend on soil characteristics. Usually these are taken as constants. The yearly air temperature amplitude is derived from climatic data.  
 
