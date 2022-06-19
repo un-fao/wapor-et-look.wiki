@@ -1,5 +1,3 @@
-*in process, equation missing*
-
 ## Light use efficiency  
 
 Light or radiation use efficiency is a land cover specific variable that denotes how well the vegetation can convert the energy from the absorbed sunlight into biomass, and is expressed in kg dry matter produced per GJ of PAR absorbed.  
