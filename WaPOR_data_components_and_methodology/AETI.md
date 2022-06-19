@@ -133,8 +133,7 @@ The aerodynamic resistance determines the transfer of heat and water vapour from
 
 ![AET13.png](https://bitbucket.org/repo/Lbe5nML/images/1807000923-AET13.png)  
 ![AET14.png](https://bitbucket.org/repo/Lbe5nML/images/3032171019-AET14.png)
-![AET15.png](https://bitbucket.org/repo/Lbe5nML/images/1975141684-AET15.png)  
-![AET16.png](https://bitbucket.org/repo/Lbe5nML/images/984430001-AET16.png)  
+
 Where: 
 k 		    = von Karman constant [-]  
 u<sub>obs</sub> 		    = wind speed at observation height [m s<sup>-1</sup>]  
