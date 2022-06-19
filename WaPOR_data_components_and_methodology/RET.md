@@ -35,14 +35,19 @@ The soil heat flux G is considered to be net 0 for the whole day.
 The aerodynamic equation for the reference crop is parametrized taking into account the crop height of 0.12m,   
 
 ![RET2.png](https://bitbucket.org/repo/LbaLA5k/images/2336882715-RET2.png)  
-where &mu;<sub>obs</sub> is the wind speed [m<sup>-1</sup>] at observation height of 10m.  
-r<sub>s</sub> 	 bulk surface resistance [s m<sup>-1</sup>]  
+where  
+&mu;<sub>obs</sub>    = the wind speed [m<sup>-1</sup>] at observation height of 10m.  
+r<sub>s</sub>    = bulk surface resistance [s m<sup>-1</sup>]  
 
 The resistance to vapour flow from the transpiring reference crop is set to 70 sm<sup>-1</sup>. &Delta;, &gamma; and &rho;<sub>a</sub> are a function of air temperature and elevation.  
 
 [The net radiation R<sub>n</sub>](../WaPOR_data_components_and_methodology/AETI#markdown-header-net-radiation),  is solved using the radiation balance:  
 ![RET3.png](https://bitbucket.org/repo/LbaLA5k/images/4107721620-RET3.png)  
-where &alpha;<sub>0</sub> is the surface albedo [-] (a fixed albedo of 0.23 is used for the reference crop), R<sub>s</sub> is incoming solar radiation [W m<sup>-2</sup>], L&ast; is net long wave radiation [W m<sup>-2</sup>], I is the energy needed for interception [W m<sup>-2</sup>], which is set at 0 for calculating RET.  
+where: 
+&alpha;<sub>0</sub>    = the surface albedo [-] (a fixed albedo of 0.23 is used for the reference crop)  
+R<sub>s</sub>     = incoming solar radiation [W m<sup>-2</sup>]  
+L&ast;     = net long wave radiation [W m<sup>-2</sup>]  
+I     = the energy needed for interception [W m<sup>-2</sup>], which is set at 0 for calculating RET.  
 For more information on the parameterization, see FAO report 56, page 21 (Allen, 1998).  
 
 ### Processing approach
