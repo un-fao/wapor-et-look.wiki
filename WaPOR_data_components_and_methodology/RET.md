@@ -33,8 +33,8 @@ The soil heat flux G is considered to be net 0 for the whole day.
 The aerodynamic equation for the reference crop is parametrized taking into account the crop height of 0.12m,   
 
 ![RET2.png](https://bitbucket.org/repo/LbaLA5k/images/2336882715-RET2.png)  
-where &mu;<sbu>obs</sub> is the wind speed [m<sup>01</sup>] at observation height of 10m.  
-r<sub>s</sub> 	 bulk surface resistance [s m<sup>01</sup>]  
+where &mu;<sbu>obs</sub> is the wind speed [m<sup>-1</sup>] at observation height of 10m.  
+r<sub>s</sub> 	 bulk surface resistance [s m<sup>-1</sup>]  
 
 The resistance to vapour flow from the transpiring reference crop is set to 70 sm<sup>-1</sup>. &Delta;, &gamma; and &rho<sub>a</sub> are a function of air temperature and elevation.  
 As previously defined in **link**, the net radiation {R_n}^\  is solved using the radiation balance:  
