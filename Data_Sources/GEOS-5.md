@@ -4,7 +4,7 @@ The Goddard Earth Observing System Model, Version 5 (GEOS-5) uses the Earth Syst
 
 ### Purpose of data  
 
-This data is used to produce NRT NPP and relative soil moisture content for Level 1, 2 and 3. For the final data processing the meteorological data is derived from (Ag)ERA5.  
+This data is used to produce NRT [NPP](../WaPOR_data_components_and_methodology/NPP) and [relative soil moisture content](../WaPOR_data_components_and_methodology/RSM) for Level 1, 2 and 3. For the final data processing the meteorological data is derived from [(Ag)ERA5](../Data_Sources/ERA5).  
 
 ### Approach  
 
@@ -16,9 +16,9 @@ Surface pressure is derived from sea level pressure [slp]. Relative humidity is 
 
 ### Challenges  
 
-The coarse resolution of the data makes it impossible to obtain location-specific meteo data. In mountainous regions corrections are made for elevation using a digital elevation model.  
+The coarse resolution of the data makes it impossible to obtain location-specific [meteo data](../Intermediate_Data_Components/Weather). In mountainous regions corrections are made for elevation using a [digital elevation model](./Data_Sources/CopernicusDEM).  
 
 ### Alternative sources  
 
  - MERRA for the period spanning 1979 to February 2016
- - ERA5 and AgERA5 from 1979 to present (not yet available at the start of WaPOR version 2)
+ - [ERA5 and AgERA5](../Data_Sources/ERA5) from 1979 to present (not yet available at the start of WaPOR version 2)
