@@ -4,13 +4,13 @@ Quality layers indicate the quality of external data used to produce a data laye
 
 ### WaPOR data components  
 
-WaPOR provides quality layers for the NDVI and LST inputs and the LCC data component:  
+WaPOR provides quality layers for the [NDVI](./Intermediate_Data_Components/NDVI) and [Land Surface Temperature (LST)](./Intermediate_Data_Components/LST) inputs and the [LCC](../WaPOR_data_components_and_methodology/LCC) data component:  
   - Quality of NDVI: a decadal layer at both L2 and L3 that indicates the quality of external data used to produce the NDVI.  
   - Quality of NDVI long term: a single layer that indicates the long term quality of external data used to produce the NDVI  
   - Quality of LST: a decadal layer at L2 that indicates the quality of the Land Surface Temperature (LST) data    
   - Quality of LCC: a seasonal layer at L3 that indicates the quality of the Land cover classification   
  
-The NDVI quality layer not only represents the quality for the NDVI, but also for Evapotranspiration, fAPAR and NPP as these are calculated using the NDVI composites as input. LST is used to produce the decadal soil moisture stress data composites and thus has impact on the quality of evapotranspiration and biomass outputs.  
+The NDVI quality layer not only represents the quality for the NDVI, but also for [Evapotranspiration](../WaPOR_data_components_and_methodology/AETI), [fAPAR](./Intermediate_Data_Components/fAPAR) and [NPP](../WaPOR_data_components_and_methodology/NPP) as these are calculated using the NDVI composites as input. LST is used to produce the decadal soil moisture stress data composites and thus has impact on the quality of evapotranspiration and biomass outputs.  
 
 ***Table X:  Overview of NDVI intermediate data component and complementary quality layer***  
 
