@@ -5,7 +5,7 @@ Evapotranspiration is the sum of the soil evaporation (E), canopy transpiration 
 ## WaPOR data components  
 The evapotranspiration data components (E, T, I) are produced using the same processing chain at all resolution levels. The data are delivered at a dekadal basis at all levels where pixel values represent the average daily E, T, I and ETIa values  for that specific dekad in mm/day. The WaPOR database also provides monthly and annual sums.  
 
-*Table *: Overview of E, T, I and ETIa data components*  
+***Table x: Overview of E, T, I and ETIa data components***  
 
 |Data component|Unit|Range|Use|Temporal resolution|
 |--|--|--|--|--|
