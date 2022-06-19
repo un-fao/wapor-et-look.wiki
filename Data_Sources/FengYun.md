@@ -4,7 +4,7 @@ Atmospheric transmissivity determines the fraction of solar radiation that trans
 
 ### Purpose of data  
 
-The Feng Yun SSI product is used to calculate daily transmissivity which, in turn, is used to produce the solar radiation data component for all levels.  
+The Feng Yun SSI product is used to calculate daily transmissivity which, in turn, is used to produce the [solar radiation data](../Intermediate_Data_Components/SolarRadiation) component for all levels.  
 
 ### Approach  
 
@@ -18,4 +18,4 @@ Also the SSI product is only available by manual download which limits its opera
 
 ### Alternative sources  
 
-AgERA5 has a solar radiation flux product that could serve as a backup.
+[ERA5](../Data_Sources/ERA5) has a solar radiation flux product that could serve as a backup.
