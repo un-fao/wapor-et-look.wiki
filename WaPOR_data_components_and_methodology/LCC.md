@@ -38,6 +38,7 @@ At level 3 the land cover map identifies the main crop types of wheat, rice and 
 ***Table x:  Overview of Land Cover data component***  
 
 |Data component	| Unit	| Range	| Use	| Temporal resolution|
+|--|--|--|--|--|  
 |Land Cover Classification|-|-|Qualitative maps that show land cover according to the land cover classification scheme shown in Table x14.|annual (Level 2)<br>dekadal (Level 3)|
 
 The land cover classification is also used to determine the land cover-specific light use efficiency, i.e. the efficiency by which the vegetation converts solar energy into biomass. At L3 it could theoretically also be used to calculate the NPP for a specific crop although the determination of the right LUE factor is complicated. More information on this aspect can be found in the section on LUE of the WaPOR documentation. 
