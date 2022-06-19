@@ -60,7 +60,7 @@ z<sub>t</sub> = temperature scaling surface length &theta; = potential temperatu
 
 The heat flux can be written as:  
 ![SMC5.png](https://bitbucket.org/repo/LbaLA5k/images/3001698476-SMC5.png)  
-When rearranged to solve for r<usb>a,h</sub>:  
+When rearranged to solve for r<sub>a,h</sub>:  
 ![SMC6.png](https://bitbucket.org/repo/LbaLA5k/images/242338700-SMC6.png)  
 Assuming &Delta;T &approx; &Delta;&theta; and by inserting equation 15 from Garrat (1992), the r<sub>a,h</sub> for the case of free convection can be calculated (independently of wind or friction velocity):  
 ![SMC7.png](https://bitbucket.org/repo/LbaLA5k/images/3385214636-SMC7.png)  
