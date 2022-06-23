@@ -52,4 +52,55 @@ The original methodology was developed by the FRAME  consortium, consisting of [
 
 Substantial contributions to the eventual methodology were provided during the first Methodology Review workshop, held in FAO Headquarters in October 2016 and during the second beta methodology review workshop, in January 2018. Participants in these workshops were: Henk Pelgrum, Karin Viergever, Pauline Jaquot, Maurits Voogt and Steven Wonink (eLEAF), Sergio Bogazzi, Amy Davidson, Jippe Hoogeveen, Michela Marinelli, Karl Morteo, Livia Peiser, Pasquale Steduto, Erik Van Ingen (FAO), Megan Blatchford, Chris Mannaerts, Sammy Muchiri Njuki, Hamideh Nouri, Zeng Yijan (ITC), Lisa-Maria Rebelo (IWMI), Job Kleijn (Ministry of Foreign Affairs, the Netherlands), Wim Bastiaanssen, Gonzalo Espinoza, Marloes Mul and Jonna Van Opstal (UNESCO-IHE), Herman Eerens, Sven Gilliams, Laurent Tits (VITO) and Koen Verberne (Waterwatch foundation).   
 
-FAO also received feedback from several users. Furthermore, two quality assessments were executed, one by ITC-UTwente (FAO, 2020) and one by IHE Delft (FAO, 2019).
+FAO also received feedback from several users. Furthermore, two quality assessments were executed, one by ITC-UTwente (FAO, 2020) and one by IHE Delft (FAO, 2019).  
+
+# Table of Content  
+## [Getting Started](./Getting_Started)   
+[Abbreviations](./Getting_Started#markdown-header-abbreviations)  
+[Definitions](./Getting_Started#markdown-header-definitions)  
+
+## [Understanding the WaPOR pipeline](./Understanding_the_WaPOR_Pipeline)    
+[WaPOR database](./Understanding_the_WaPOR_Pipeline#markdown-header-wapor-database)  
+[Technical Approach](./Understanding_the_WaPOR_Pipeline#markdown-header-technical-approach)  
+[WaPOR intermediate Data Components and Related Inputs](./Understanding_the_WaPOR_Pipeline#markdown-header-wapor-intermediate-data-components-and-related-inputs)  
+[Code Repository](./Understanding_the_WaPOR_Pipeline#markdown-header-code-repository)  
+
+
+## [Intermediate Data Components](./Intermediate Data Components)  
+[Albedo](./Intermediate_Data_Components/ALB)  
+[fAPAR](./Intermediate_Data_Components/fAPAR)  
+[Land Surface Temperature (LST)](./Intermediate_Data_Components/LST)  
+[Light Use Efficiency (LUE)](./Intermediate_Data_Components/LUE)  
+[NDVI](./Intermediate_Data_Components/NDVI)  
+[Precipitation](./Intermediate_Data_Components/Precipitation)  
+[Solar Radiation](./Intermediate_Data_Components/SolarRadiation)  
+[Static data](./Intermediate_Data_Components/Statics)  
+[Weather data](./Intermediate_Data_Components/Weather)
+
+## [Data Sources](./Data_Sources)   
+[CERES](./Data_Sources/CERES)  
+[CHIRPS](./Data_Sources/CHIRPS)  
+[Copernicus DEM](./Data_Sources/CopernicusDEM)  
+[ERA5](./Data_Sources/ERA5)  
+[Feng Yun](./Data_Sources/FengYun)  
+[GEOS-5](./Data_Sources/GEOS-5)  
+[MSG](./Data_Sources/MSG)  
+[Landsat](./Data_Sources/Landsat)  
+[Sentinel-2](./Data_Sources/Sentinel-2)  
+[Sentinel-3](./Data_Sources/Sentinel-3)  
+[VIIRS](./Data_Sources/VIIRS)
+
+
+## [WaPOR data components and methodology](./WaPOR_data_components_and_methodology)  
+[Evapotranspiration (AETI)](./WaPOR_data_components_and_methodology/AETI)  
+[Land Cover Classification (LCC)](./WaPOR_data_components_and_methodology/LCC)  
+[Net Primary Productivity (NPP)](./WaPOR_data_components_and_methodology/NPP)  
+[Precipitation (PCP)](./WaPOR_data_components_and_methodology/PCP)  
+[Phenology (PHE)](./WaPOR_data_components_and_methodology/PHE)  
+[Quality layers (QUAL)](./WaPOR_data_components_and_methodology/QUAL)  
+[Relative Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET)  
+[Soil moisture (RSM)](./WaPOR_data_components_and_methodology/RSM)  
+[Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP)  
+[Water Productivity (WP)](./WaPOR_data_components_and_methodology/WP)
+
+## [References](./References)
