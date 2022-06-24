@@ -28,22 +28,22 @@ Table 2 lists the data components available in the WaPOR database. Most data com
 
 | Data components                                   | Level1 1 (~5-20km) | Level 2 (~100m) | Level 3 (~30m) |
 |---------------------------------------------------|--------------------|-----------------|----------------|
-| Gross Biomass Water Productivity (GBWP)           |                    | S               | S              |
-| Evaporation (E)                                   |                    | D - A           | D - A          |
-| Transpiration (T)                                 |                    | D – A           | D – A          |
-| Interception (I)                                  |                    | D – A           | D – A          |
-| Actual Evapotranspiration and Interception (ETIa) |                    | D - M - A       | D - M - A      |
-| Soil Moisture (SMI)                               |                    | D               | D              |
-| Net Primary Production (NPP)                      |                    | D – M           | D – M          |
-| Total Biomass Production (TBP)                    |                    | S               | S              |
-| Phenology                                         |                    | S               | S              |
-| Reference Evapotranspiration (RET)                | 24 – D – M – Y     |                 |                |
-| Precipitation                                     | 24 – D – M - Y     |                 |                |
-| Land cover  classification                        |                    | A               | D              |
-| Quality of NDVI                                   |                    | D               | D              |
-| Quality of NDVI long term                         |                    | 1x              | 1x             |
-| Quality of LST                                    |                    | D               |                |
-| Quality of LCC                                    |                    |                 | S              |
+| [Gross Biomass Water Productivity (GBWP)](../WaPOR_data_components_and_methodology/WP)             |                    | S               | S              |
+| [Evaporation (E)](../WaPOR_data_components_and_methodology/AETI)                                   |                    | D - A           | D - A          |
+| [Transpiration (T)](../WaPOR_data_components_and_methodology/AETI)                                 |                    | D – A           | D – A          |
+| [Interception (I)](../WaPOR_data_components_and_methodology/AETI)                                  |                    | D – A           | D – A          |
+| [Actual Evapotranspiration and Interception (ETIa)](../WaPOR_data_components_and_methodology/AETI) |                    | D - M - A       | D - M - A      |
+| [Soil Moisture (SMI)](../WaPOR_data_components_and_methodology/RSM)                                |                    | D               | D              |
+| [Net Primary Production (NPP)](../WaPOR_data_components_and_methodology/NPP)                       |                    | D – M           | D – M          |
+| [Total Biomass Production (TBP)](../WaPOR_data_components_and_methodology/TBP)                     |                    | S               | S              |
+| [Phenology](../WaPOR_data_components_and_methodology/PHE)                                          |                    | S               | S              |
+| [Reference Evapotranspiration (RET)](../WaPOR_data_components_and_methodology/RET)                 | 24 – D – M – Y     |                 |                |
+| [Precipitation](../WaPOR_data_components_and_methodology/PCP)                                      | 24 – D – M - Y     |                 |                |
+| [Land cover  classification](../WaPOR_data_components_and_methodology/LCC)                         |                    | A               | D              |
+| [Quality of NDVI](../WaPOR_data_components_and_methodology/QUAL)                                   |                    | D               | D              |
+| [Quality of NDVI long term](../WaPOR_data_components_and_methodology/QUAL)                         |                    | 1x              | 1x             |
+| [Quality of LST](../WaPOR_data_components_and_methodology/QUAL)                                    |                    | D               |                |
+| [Quality of LCC](../WaPOR_data_components_and_methodology/QUAL)                                    |                    |                 | S              |
 
 ## Technical approach  
 
