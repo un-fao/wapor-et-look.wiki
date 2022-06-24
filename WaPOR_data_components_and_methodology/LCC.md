@@ -1,3 +1,6 @@
+*[Evapotranspiration (AETI)](./WaPOR_data_components_and_methodology/AETI)), [Land Cover Classification (LCC)](./WaPOR_data_components_and_methodology/LCC), [Net Primary Productivity (NPP)](./WaPOR_data_components_and_methodology/NPP), [Precipitation (PCP)](./WaPOR_data_components_and_methodology/PCP), [Phenology (PHE)](./WaPOR_data_components_and_methodology/PHE)
+[Quality layers (QUAL)](./WaPOR_data_components_and_methodology/QUAL), [Relative Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET), [Soil moisture (RSM)](./WaPOR_data_components_and_methodology/RSM), [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP) and [Water Productivity (WP)](./WaPOR_data_components_and_methodology/WP)*  
+
 ## Land cover classification (LCC) data components  
 
 Land cover can be defined as the observed (bio)-physical cover on the earth’s surface, encompassing vegetation, bare rock and soil as well as human-made features. Land use, on the other hand, can be derived from the land cover, combined or linked with the activities or actions of people in their environment (Di Gregorio, 2005).   
