@@ -10,7 +10,7 @@ Weather data is an important element for calculating biomass production and evap
 
 Although these parameters are routinely measured by most meteorological stations around the world the number of meteorological stations in the area of interest is relatively small.  WaPOR therefore derives temperature, specific humidity and wind speed from global atmospheric models which use both synoptic observations and global climate models to produce hourly grids for a large number of atmospheric variables. The advantages of these models are a good coverage of the whole project area and a high consistency. Drawback is the relatively low resolution of these data sources.  
 
-Air temperature, humidity and wind speed are produced for all levels. These intermediate data components are produced as daily meteorological grids that are used as input to calculate E, T, RET and NPP and as instantaneous (interpolated hourly) data components (at the moment of satellite overpass) to calculate relative soil moisture and soil moisture stress.  
+Air temperature, humidity and wind speed are produced for all levels. These intermediate data components are produced as daily meteorological grids that are used as input to calculate [E, T](../WaPOR_data_components_and_methodology/AETI), [RET](../WaPOR_data_components_and_methodology/RET) and [NPP](../WaPOR_data_components_and_methodology/NPP) and as instantaneous (interpolated hourly) data components (at the moment of satellite overpass) to calculate [relative soil moisture](../WaPOR_data_components_and_methodology/RSM) and soil moisture stress.  
 
 These intermediate data components are not published through WaPOR.  
 
