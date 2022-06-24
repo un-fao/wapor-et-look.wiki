@@ -9,7 +9,7 @@ Static inputs are spatially varying, temporally static (global) maps.
 
 Topography is an important land surface characteristic. Elevation, slope and aspect have a large impact on weather conditions and incoming solar radiation.  
   
-The DEM is used to generate information on surface characteristics required for the algorithms. Elevation is an input to calculate the air temperature and solar radiation parameters. The latter also uses slope and aspect to calculate local levels of solar radiation.  
+The [Copernicus DEM](../Data_Sources/CopernicusDEM) is used to generate information on surface characteristics required for the algorithms. Elevation is an input to calculate the [air temperature](../Intermediate_Data_Components/Weather) and [solar radiation](../Intermediate_Data_Components/SolarRadiation) parameters. The latter also uses slope and aspect to calculate local levels of solar radiation.  
 
 ***Table 13:  Overview of the intermediate data components related to elevation***  
 
