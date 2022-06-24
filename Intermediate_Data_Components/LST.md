@@ -4,7 +4,7 @@
 The Land Surface Temperature (LST) is the radiative skin temperature of the land surface, as measured in the direction of the remote sensor. It is an indicator of root zone soil moisture content, as land surface temperature will be lower when sufficient water is available for evaporation and transpiration.  
 
 ### WaPOR application  
-Land surface temperature is used in WaPOR to calculate the relative root zone soil moisture content.  
+Land surface temperature is used in WaPOR to calculate the [relative root zone soil moisture content](../WaPOR_data_components_and_methodology/RSM).  
 
 | Term | Meaning                  | Unit | Range   | Purpose           | Temporal resolution |  
 |--    |--                        |--    |--       |--                 |--                   |
@@ -16,7 +16,7 @@ Because most sensors are not recording LST available for the resolutions in the 
 ### Data Mining Sharpener  
 Within the current literature a large body of work exists on the use of high-resolution optical data to sharpen thermal infrared imagery (Mao et al., 2021). The methodology chosen here has been introduced by Gao et al. (2012) and is described as a data mining sharpener (DMS) technique. The DMS approach builds regression trees between TIR band brightness temperatures and shortwave / optical spectral reflectances with additional information coming from elevation maps. The methodology comes with the caveat that sharpening cannot replace actual thermal band imagery at high resolutions. An actual measurement will always be better than a sharpened result. Therefore it is recommended to only use this methodology if there are no LST measurements available for the resolution needed.  
 
-An implementation of this algorithm in Python has been made available on GitHub (https://github.com/radosuav/pyDMS) and is described by Guzinski et al. (2019).   
+An implementation of [this algorithm in Python has been made available on GitHub](https://github.com/radosuav/pyDMS) and is described by Guzinski et al. (2019).   
 
 The following section will describe the different steps of the algorithm to go from coarse resolution LST imagery to higher resolution LST using optical/shortwave infrared reflectance’s together with elevation information.  
 
@@ -89,9 +89,9 @@ After evaluating the features with some example datasets, a limited set of featu
 |            | VARI_RED_EDGE | Cosine solar zenith angle |
 |            | BI            |                           |
 
-The Land Surface Temperature (LST) at level 2 is obtained from the VIIRS Brightness Temperature layer (band I5). VIIRS has a spatial resolution of 375m and is therefore resampled to 100m using a thermal sharpening approach that uses Sentinel-2 features and digital elevation model (DEM) features to improve the spatial resolution.  
+The Land Surface Temperature (LST) at level 2 is obtained from the [VIIRS](../Data_Sources/VIIRS) Brightness Temperature layer (band I5). VIIRS has a spatial resolution of 375m and is therefore resampled to 100m using a thermal sharpening approach that uses [Sentinel-2](../Data_Sources/Sentinel-2) features and [digital elevation model (DEM)](../Data_Sources/CopernicusDEM) features to improve the spatial resolution.  
 
-LST data at Level 3 is obtained from Landsat which has fewer observations than VIIRS but a higher spatial resolution (100m). In case no Landsat LST data is available, VIIRS LST is used in combination with thermal sharpening. Rather than make a composite LST dataset, instantaneous soil moisture is calculated for the dates that LST observations are available and the relative soil moisture content data is then temporally interpolated with a Savitzky–Golay filter (Chen et al, 2004). Remaining large temporal data gaps due to cloud cover are filled with Level 2 relative soil moisture content data.  
+LST data at Level 3 is obtained from [Landsat](../Data_Sources/Landsat) which has fewer observations than VIIRS but a higher spatial resolution (100m). In case no Landsat LST data is available, VIIRS LST is used in combination with thermal sharpening. Rather than make a composite LST dataset, instantaneous soil moisture is calculated for the dates that LST observations are available and the relative soil moisture content data is then temporally interpolated with a Savitzky–Golay filter (Chen et al, 2004). Remaining large temporal data gaps due to cloud cover are filled with Level 2 relative soil moisture content data.  
 
 ### Challenges  
 The assumed statistical relationship between LST and spectral indices is more complex in reality: for example water stress may be reflected in the thermal infrared weeks before it is visible in the spectral indices. Mitigating factor is that some of the spectral features also include shortwave infrared bands which are sensible to moisture content. Another issue lies in the topography of the terrain, which could lead to shadow effects, which are not represented well by optical data. For that purpose features based on elevation information are included.  
@@ -102,6 +102,6 @@ The functions to derive the indices are provided in the ETLook code base in the 
 |(Intermediate) data component|Functions|Module|  
 |--|--|--|  
 |1 Feature selection |modified_normalized_difference_water_index<br>plant_senescence_reflectance_index<br>normalized_multiband_drought_index<br>bare_index<br>visible_atmospherically_resistant_index_red_edge| Module|  
-|2 Thermal sharpening| run_pydms|pyDMS|  
+|2 Thermal sharpening| run_pydms|[pyDMS]((https://github.com/radosuav/pyDMS)|  
 
 The flowchart of the whole process shows the inputs of the process (high resolution DEM, high resolution Sentinel-2 data, coarse resolution LST). Features are calculated based on the high resolution DEM and Sentinel-2 data. These features are being resampled to the same resolution of the LST input. Subsequently homogeneous pixels are selected using the coefficient of variation approach.  The pixels selected will be coupled the corresponding coarse resolution LST pixels and the regression will be carried out. The regression is done on two levels (global and local). Based on the regression results for global and local a coarse resolution LST is calculated. Using the difference between the original LST and both modelled coarse resolution LST the regression coefficient for both the local and global approach are being weighted. These weights are then applied to the high resolution features derived in the first step and will lead to a high resolution LST.
