@@ -36,23 +36,19 @@ The aerodynamic equation for the reference crop is parametrized taking into acco
 
 ![RET2.png](https://bitbucket.org/repo/LbaLA5k/images/2336882715-RET2.png)  
 where  
-&mu;<sub>obs</sub>    = the wind speed [m<sup>-1</sup>] at observation height of 10m.  
+&mu;<sub>obs</sub>    = the wind speed [m<sup>-1</sup>] at observation height of 10m  
 r<sub>s</sub>    = bulk surface resistance [s m<sup>-1</sup>]  
 
 The resistance to vapour flow from the transpiring reference crop is set to 70 sm<sup>-1</sup>. &Delta;, &gamma; and &rho;<sub>a</sub> are a function of air temperature and elevation.  
 
 [The net radiation R<sub>n</sub>](../WaPOR_data_components_and_methodology/AETI#markdown-header-net-radiation),  is solved using the radiation balance:  
 ![RET3.png](https://bitbucket.org/repo/LbaLA5k/images/4107721620-RET3.png)  
-where: 
+where:  
 &alpha;<sub>0</sub>    = the surface albedo [-] (a fixed albedo of 0.23 is used for the reference crop)  
 R<sub>s</sub>     = incoming solar radiation [W m<sup>-2</sup>]  
 L&ast;     = net long wave radiation [W m<sup>-2</sup>]  
 I     = the energy needed for interception [W m<sup>-2</sup>], which is set at 0 for calculating RET.  
 For more information on the parameterization, see FAO report 56, page 21 (Allen, 1998).  
-
-### Processing approach
-
-The input data components for the production of reference evapotranspiration (RET) are daily meteorological and solar radiation data. The FAO-56 procedure for the calculation of reference evapotranspiration has been split into two steps; one for obtaining the meteorological data, the other for calculating the reference evapotranspiration. The evapotranspiration of a well-watered field of grass is calculated under the current atmospheric conditions with the albedo for grass set to 0.23.
 
 ### Processing approach  
 The input data components for the production of reference evapotranspiration (RET) are daily meteorological and solar radiation data. The FAO-56 procedure for the calculation of reference evapotranspiration has been split into two steps; one for obtaining the meteorological data, the other for calculating the reference evapotranspiration. The evapotranspiration of a well-watered field of grass is calculated under the current atmospheric conditions with the albedo for grass set to 0.23.  
@@ -63,9 +59,9 @@ Since RET is produced at a resolution of 20 km, it has limited information on sp
 ### Functions and flowcharts
 |**(Intermediate) data component**|**Functions**|**Module**|
 |--|--|--|
-|1 Meteorological data|Saturated_vapour_pressure_average<br>Air_pressure_daily<br>Vapour_pressure_from_specific_humidity<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily<br>Moist_air_density_daily<br>Air_density_daily<br>Latent_heat_daily<br>Slope_saturated_vapour_pressure_daily<br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|Meteo|
-|2 Reference evapotranspiration|longwave_radiation_fao_etref<br>net_radiation_grass|Radiation|
-|2 Reference evapotranspiration|et_reference<br>et_reference_mm|evapotranspiration|
+|[1 Meteorological data](../Intermediate_Data_Components/Weather)|Saturated_vapour_pressure_average<br>Air_pressure_daily <br>Vapour_pressure_from_specific_humidity<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily <br>Moist_air_density_daily<br>Air_density_daily <br>Latent_heat_daily<br>Slope_saturated_vapour_pressure_daily <br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|[Meteo](../../src/master/ETLook/meteo.py)|
+|2 Reference evapotranspiration|longwave_radiation_fao_etref<br>net_radiation_grass|[Radiation](../../src/master/ETLook/radiation.py)|
+|2 Reference evapotranspiration|et_reference<br>et_reference_mm|[evapotranspiration](../../src/master/ETLook/evapotranspiration.py)|
 
 #### Meteorological data  
 ![et_ref_meteo.png](https://bitbucket.org/repo/LbaLA5k/images/726763417-et_ref_meteo.png)

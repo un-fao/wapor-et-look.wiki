@@ -1,8 +1,8 @@
 ## Gross and Net Biomass Water Productivity (GBWP & NBWP) data components    
 
-The gross biomass water productivity (GBWP) expresses the quantity of output (above ground biomass production) in relation to the total volume of water consumed in a given period (FAO, 2016). By relating biomass production to total evapotranspiration this indicator provides insights on the impact of vegetation development on consumptive water use and thus on water balance in a given domain.  
+The gross biomass water productivity (GBWP) expresses the quantity of output ([above ground biomass production](../WaPOR_data_components_and_methodology/TBP)) in relation to the [total volume of water consumed](../WaPOR_data_components_and_methodology/AETI) in a given period (FAO, 2016). By relating biomass production to total evapotranspiration this indicator provides insights on the impact of vegetation development on consumptive water use and thus on water balance in a given domain.  
 
-The net biomass water productivity (NBWP) expresses the quantity of output (above ground biomass production) in relation to the volume of water beneficially consumed (by canopy transpiration) in the year, and thus net of soil evaporation. Contrary to gross water productivity, net water productivity is particularly useful in monitoring how effectively vegetation (and, more importantly, crops) uses water to develop biomass (and thus yield).   
+The net biomass water productivity (NBWP) expresses the quantity of output ([above ground biomass production](../WaPOR_data_components_and_methodology/TBP)) in relation to the volume of water beneficially consumed (by [canopy transpiration](../WaPOR_data_components_and_methodology/AETI)) in the year, and thus net of soil evaporation. Contrary to gross water productivity, net water productivity is particularly useful in monitoring how effectively vegetation (and, more importantly, crops) uses water to develop biomass (and thus yield).   
 
 ### WaPOR data component  
 Gross biomass water productivity is calculated and made available through WaPOR on seasonal basis at level 2 and level 3.  
@@ -17,13 +17,17 @@ Gross biomass water productivity is calculated and made available through WaPOR 
 ### Methodology  
 
 The calculation of gross biomass water productivity is as follows:  
+
 ![WP1.png](https://bitbucket.org/repo/LbaLA5k/images/3879207766-WP1.png)  
+
 where TBP is Total Biomass Production in kgDM/ha. E is evaporation, T is transpiration and I is interception, all in mm.   
 
 Calculating GBWP requires input from above ground biomass production, evaporation, transpiration and interception and phenology if calculated on seasonal time step.  
 
 The calculation of net biomass water productivity is as follows:  
+
 ![WP2.png](https://bitbucket.org/repo/LbaLA5k/images/1333616109-WP2.png)  
+
 where TBP is Total Biomass Production in kgDM/ha and T is transpiration in mm.  
 
 Calculating GCWP requires input from phenology, above ground biomass production, harvest index as well as  actual evaporation, interception and transpiration.

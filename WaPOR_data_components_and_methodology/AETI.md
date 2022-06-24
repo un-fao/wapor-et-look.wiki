@@ -173,7 +173,7 @@ Where &psi;<sub>h,obs</sub> is the stability correction for heat which is a func
 
 Where:  
 T<sub>a</sub> = air temperature [K]  
-u* = friction velocity [m s<sup>-1</sup>]  
+u<&star;>*</sub> = friction velocity [m s<sup>-1</sup>]  
 H  = sensible heat flux (see text below)  
 
 The Monin-Obukhov length can be thought of as the height in the boundary layer at which the contribution of shear stress to turbulence is equal to the contribution of buoyancy to turbulence.   
@@ -219,12 +219,12 @@ The collection of optical satellite data can be hampered by the presence of clou
 |3 Stress Factors    |stress_moisture<br>stress_radiation<br>stress_temperature<br>stress_vpd |[Stress](../../src/master/ETLook/stress.py)|
 |[4 Net Radiation](../Intermediate_Data_Components/SolarRadiation)     |latent_heat_daily <br>air_pressure_daily<br>air_temperature_kelvin_daily <br>vapour_pressure_from_specific_humidity_daily  |[Meteo](../../src/master/ETLook/meteo.py)|
 |[4 Net Radiation](../Intermediate_Data_Components/SolarRadiation)     |interception_wm2<br>longwave_radiation_fao<br>net_radiation|[Radiation](../../src/master/ETLook/radiation.py)| 
-|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |effective_leaf_area_index|[Leaf](../../src/masterETLook/leaf.py)|
-|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |soil_fraction<br>net_radiation_canopy|[Radiation](../../src/master/ETLook/radiation.py)|
-|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |initial_canopy_aerodynamic_resistance<br>initial_daily_transpiration|[Neutral](../../src/master/ETLook/neutral.py)|
-|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |atmospheric_canopy_resistance<br>canopy_resistance|[Resistance](../../src/master/ETLook/resistance.py)|
-|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |initial_friction_velocity_daily <br>initial_sensible_heat_flux_canopy_daily <br>transpiration<br>transpiration_mm |[Unstable](../../src/master/ETLook/unstable.py)|
-|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |wind_speed_blending_height_daily|[Meteo](../../src/master/ETLook/meteo.py)|
+|5 transpiration     |effective_leaf_area_index|[Leaf](../../src/masterETLook/leaf.py)|
+|5 transpiration     |soil_fraction<br>net_radiation_canopy|[Radiation](../../src/master/ETLook/radiation.py)|
+|5 transpiration     |initial_canopy_aerodynamic_resistance<br>initial_daily_transpiration|[Neutral](../../src/master/ETLook/neutral.py)|
+|5 transpiration     |atmospheric_canopy_resistance<br>canopy_resistance|[Resistance](../../src/master/ETLook/resistance.py)|
+|5 transpiration     |initial_friction_velocity_daily <br>initial_sensible_heat_flux_canopy_daily <br>transpiration<br>transpiration_mm |[Unstable](../../src/master/ETLook/unstable.py)|
+|5 transpiration     |wind_speed_blending_height_daily|[Meteo](../../src/master/ETLook/meteo.py)|
 
 
 *Evaporation functions*   
@@ -233,12 +233,12 @@ The collection of optical satellite data can be hampered by the presence of clou
 |--|--|--|
 |6 Soil Heat Flux |bare_soil_heat_flux<br>damping_depth <br>soil_thermal_conductivity <br>volumetric_heat_capacity <br>soil_fraction< br>net_radiation_soil <br>soil_heat_flux|[Radiation](../../src/master/ETLook/radiation.py)|
 |6 Soil Heat Flux|latitude_rad|[Solar Radiation](../../src/master/ETLook/solar_radiation.py)|
-|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|soil_fraction<br>net_radiation_soil|[Radiation](../../src/master/ETLook/radiation.py)|
-|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|soil_resistance|[Resistance](../../src/master/ETLook/resistance.py)|
-|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|initial_soil_aerodynamic_resistance<br>initial_daily_evaporation|[Neutral](../../src/master/ETLook/neutral.py)|
-|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI) |evaporation<br>evaporation_mm <br>initial_friction_velocity_soil_daily <br>initial_sensible_heat_flux_soil_daily |[Unstable](../../src/master/ETLook/unstable.py)|
-|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|wind_speed_blending_height_daily|[Meteo](../../src/master/ETLook/meteo.py)|
-|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|daily_solar_radiation_toa|[Solar_radiation](../../src/master/ETLook/solar_radiation.py)|
+|7 evapotranspiration|soil_fraction<br>net_radiation_soil|[Radiation](../../src/master/ETLook/radiation.py)|
+|7 evapotranspiration|soil_resistance|[Resistance](../../src/master/ETLook/resistance.py)|
+|7 evapotranspiration|initial_soil_aerodynamic_resistance<br>initial_daily_evaporation|[Neutral](../../src/master/ETLook/neutral.py)|
+|7 evapotranspiration |evaporation<br>evaporation_mm <br>initial_friction_velocity_soil_daily <br>initial_sensible_heat_flux_soil_daily |[Unstable](../../src/master/ETLook/unstable.py)|
+|7 evapotranspiration|wind_speed_blending_height_daily|[Meteo](../../src/master/ETLook/meteo.py)|
+|7 evapotranspiration|daily_solar_radiation_toa|[Solar_radiation](../../src/master/ETLook/solar_radiation.py)|
 
 #### Leaf Area Index  
 ![lai.png](https://bitbucket.org/repo/LbaLA5k/images/1250414397-lai.png)  

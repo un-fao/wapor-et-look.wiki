@@ -4,9 +4,9 @@ Total Biomass Production (TBP) is defined as the sum of the above-ground dry mat
 
 ### WaPOR data components  
 
-The Total Biomass Production (TBP) represents the total biomass production in a given year or growing season and is delivered on a seasonal basis at levels 2 and 3. The seasonal value represents the total accumulated biomass during one growing season, from SOS to EOS. Calculating TBP requires input from NPP for dekadal biomass production and Phenology for demarcating the growing season.  
+The Total Biomass Production (TBP) represents the total biomass production in a given year or growing season and is delivered on a seasonal basis at levels 2 and 3. The seasonal value represents the total accumulated biomass during one growing season, from SOS to EOS. Calculating TBP requires input from [NPP](../WaPOR_data_components_and_methodology/NPP) for dekadal biomass production and [Phenology](../WaPOR_data_components_and_methodology/PHE) for demarcating the growing season.  
 
-TBP is a good indicator for crop yield forecasting/estimation because it integrates three important aspects: the current vegetation status (via fAPAR, which is included in NPP computation), the meteorological influences (also via NPP) and the ‘history’ (via the summation over the course of the season). TBP, expressed in kgDM/ha, typically ranges between 0 and 45 on a daily basis, although higher values are possible. As the TBP is an integration of the biomass production over time, its accuracy is closely related to the accuracy of the NPP.  
+TBP is a good indicator for crop yield forecasting/estimation because it integrates three important aspects: the current vegetation status (via [fAPAR](../Intermediate_Data_Components/fAPAR), which is included in NPP computation), the meteorological influences (also via NPP) and the ‘history’ (via the summation over the course of the season). TBP, expressed in kgDM/ha, typically ranges between 0 and 45 on a daily basis, although higher values are possible. As the TBP is an integration of the biomass production over time, its accuracy is closely related to the accuracy of the NPP.  
 
 ***Table x: Overview of TBP data component***  
 
@@ -22,7 +22,9 @@ Total Biomass Production (TBP) is defined as the sum of the above-ground dry mat
 TBP is then calculated as the sum of NPP, converted  into DMP units (kgDM/ha), between the start of the season (SOS) and the end of the season (EOS).   
 
 The equation to compute the seasonal TBP for a given pixel thus becomes:  
+
 ![TBP1.png](https://bitbucket.org/repo/LbaLA5k/images/1829155656-TBP1.png)  
+
 where:  
 - DMP(i) is the Dry Matter Production at dekad i, expressed in kgDM/ha/day.  
 - Nd(i) is the number of days within each dekad, varying between 8 (end February) and 11.  

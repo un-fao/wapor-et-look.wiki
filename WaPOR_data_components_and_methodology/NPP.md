@@ -16,11 +16,11 @@ The Net Primary Production component (NPP) is produced using the same processing
 |--|--|--|--|--|
 |Net primary Production (NPP) |	gC/m<sup>2</sup>/day | 0-5.4 (typical values in region of interest)<br>0-13.5 (theoretical range) | Indicates the conversion of carbon dioxide into biomass driven by photosynthesis; Used to calculate TBP data component|dekadal|
 
-Calculating NPP requires daily input from Weather data (Tmin/Tmax) and Solar radiation, as well as dekadal inputs from fAPAR and Soil moisture stress. Land Cover is an indirect input as Light Use Efficiency (LUE) is land cover specific. NPP is in turn used as input to compute total aboveground biomass production.  
+Calculating NPP requires daily input from [Weather data (Tmin/Tmax)](../Intermediate_Data_Components/Weather) and [Solar radiation](../Intermediate_Data_Components/SolarRadiation), as well as dekadal inputs from [fAPAR](../Intermediate_Data_Components/fAPAR) and [Soil moisture](../WaPOR_data_components_and_methodology/RSM) stress. Land Cover is an indirect input as [Light Use Efficiency (LUE)](../Intermediate_Data_Components/LUE) is land cover specific. NPP is in turn used as input to compute [total aboveground biomass production](../WaPOR_data_components_and_methodology/TBP).  
 
 ### Methodology  
 
-NPP is derived from satellite imagery, land cover information and meteorological data. The core of the methodology has been detailed in Veroustraete et al. (2002), whilst the practical implementation is described in Eerens et al. (2004). These methodologies were improved within the framework of the Copernicus Global Land Component  ((http://land.copernicus.eu/global/products/dmp), the most important change being the incorporation of biome-specific light use efficiencies (LUEs). WaPOR applies this updated methodology. Specifically for WaPOR, two additional changes were made: (i) a reduction factor for soil moisture stress (SM) that accounts for short-term water deficiency was added, and (ii) the application of light use efficiencies (LUEs) specific to the type of natural vegetation and the type of crops classified within WaPOR. More information on the computation of this soil moisture stress factor and more details on LUEs can be found in the relevant documentation.  
+NPP is derived from satellite imagery, land cover information and meteorological data. The core of the methodology has been detailed in Veroustraete et al. (2002), whilst the practical implementation is described in Eerens et al. (2004). These methodologies were improved within the framework of the [Copernicus Global Land Component](http://land.copernicus.eu/global/products/dmp), the most important change being the incorporation of biome-specific light use efficiencies (LUEs). WaPOR applies this updated methodology. Specifically for WaPOR, two additional changes were made: (i) a reduction factor for soil moisture stress (SM) that accounts for short-term water deficiency was added, and (ii) the application of light use efficiencies (LUEs) specific to the type of natural vegetation and the type of crops classified within WaPOR. More information on the computation of this soil moisture stress factor and more details on LUEs can be found in the relevant documentation.  
 
 The method to compute Net Primary Production is based on Monteith (1972), which describes ecosystem productivity in response to solar radiation. The full equation as adopted in WaPOR is expressed in below equation. In the following sections, several factors of this equation are further elaborated upon.  
 
@@ -31,7 +31,7 @@ NPP	=	Net Primary Production [gC/m²/day]
 Sc	=	Scaling factor from DMP to NPP	(=0.045) [-]  
 R<sub>s</sub>	=	Total shortwave incoming radiation [GJT/ha/day]  
 &epsilon;<sub>p</sub>	=	Climate efficiency (0.48) [JP/JT]  
-fAPAR	=	Fraction of photosynthetically active radiation absorbed by green vegetation [JPA/JP]   
+fAPAR	=	Fraction of photosynthetically active radiation absorbed by green vegetation [JPA/JP]  
 SM	=	Soil moisture stress reduction factor  
 &epsilon;<sub>lue</sub>	=	Light use efficiency (DM=Dry Matter) at optimum conditions [kgDM/GJPA]  
 &epsilon;<sub>T</sub>	=	Normalized temperature effect [-]  
@@ -50,15 +50,19 @@ The factor &epsilon;<sub>RES</sub> (residual) is added in the equation x to emph
 Given the simple elaboration of the epsilons, equation x can be rewritten as follows:  
  
 ![NPP2a.png](https://bitbucket.org/repo/LbaLA5k/images/40116532-NPP2a.png)  
+
 ![NPP2b.png](https://bitbucket.org/repo/LbaLA5k/images/2478088145-NPP2b.png)  
+
 Where:  
 ![NPP3.png](https://bitbucket.org/repo/LbaLA5k/images/2120318586-NPP3.png)  
+
 ![NPP4.png](https://bitbucket.org/repo/LbaLA5k/images/1236750290-NPP4.png)  
+
 
 This formulation better highlights the fact that, within the limits of the described model, NPP is only determined by six basic factors: fAPAR, soil moisture stress, radiation, temperature, land cover specific light use efficiency and CO<sub>2</sub>. Note that NPP<sub>max</sub> (Equation x4) represents the maximum obtainable NPP, for the (virtual) cases where fAPAR would be equal to one. At the same time, the above equations provide a practical method to bypass the differences in temporal (and spatial) resolution between the inputs. The meteorological inputs (R<sub>s</sub>, T<sub>min</sub>, T<sub>max</sub>) are provided on a daily basis, fAPAR and SM are derived from the dekadal data components and the final NPP product has a dekadal frequency. More details on the radiation data component, fAPAR and soil moisture stress can be found in the relevant sections of the WaPOR documentation.  
 
 #### Processing approach  
-NPP is computed using a combination of daily weather data and solar radiation, dekadal fAPAR and soil moisture stress data and land cover information. The procedure according to Eerens et al. (2004) has been adopted, which is also visually illustrated in Figure x7. First, using Equation * and based on the daily meteo data R<sub>s</sub>, T<sub>min</sub>, T<sub>max</sub>, and the yearly fixed value of the CO<sub>2</sub> level, NPP<sub>max</sub> is calculated on a daily basis (NPP<sub>max,1</sub>. At the end of every dekad, a new data layer (NPP<sub>max,10</sub> is computed with the mean of the daily NPP<sub>max,1</sub> scenes. Next, NPP<sub>max,10</sub>, fAPAR, the land use efficiency and SM are simply multiplied to retrieve the final dekadal NPP output (Equation *).  
+NPP is computed using a combination of daily [weather data (Tmin/Tmax)](../Intermediate_Data_Components/Weather) and [Solar radiation](../Intermediate_Data_Components/SolarRadiati, dekadal [fAPAR](../Intermediate_Data_Components/fAPAR) and [soil moisture](../WaPOR_data_components_and_methodology/ stress data and land cover information. The procedure according to Eerens et al. (2004) has been adopted, which is also visually illustrated in Figure x. First, using Equation * and based on the daily meteo data R<sub>s</sub>, T<sub>min</sub>, T<sub>max</sub>, and the yearly fixed value of the CO<sub>2</sub> level, NPP<sub>max</sub> is calculated on a daily basis (NPP<sub>max,1</sub>. At the end of every dekad, a new data layer (NPP<sub>max,10</sub> is computed with the mean of the daily NPP<sub>max,1</sub> scenes. Next, NPP<sub>max,10</sub>, fAPAR, the land use efficiency and SM are simply multiplied to retrieve the final dekadal NPP output (Equation *).  
 
 ![NPP_flowchart.png](https://bitbucket.org/repo/LbaLA5k/images/4099041716-NPP_flowchart.png)  
 ***Figure x: Detailed process flow of NPP. Daily NPPmax is estimated based on meteorological data.  At the end of each dekad, a mean value composite of these NPPmax images is calculated. The final NPP10 product is retrieved by the simple multiplication of the mean value composite NPPmax  with the fAPAR, soil moisture stress and the land cover dependent light use efficiency.***  
@@ -73,8 +77,8 @@ The collection of optical satellite data can be hampered by the presence of clou
 
 | Data Component |Functions | Module |
 |--|--|--|
-|NPP | Fpar<br>ParCo2_level_annual<br>Temperature_dependency<br>Co2_o2_specificity_ratio<br>Inhibition_constant_o2<br>Affinity_constant_co2<br>Co2_fertilisation<br>Autotrophic_respiration<br>Net_primary_production_max<br>Net_primary_production	| Biomass |
-|NPP| mean_temperature_kelvin_daily<br>mean_temperature_kelvin_daytime|	Meteo|
+|NPP | Fpar<br>ParCo2_level_annual<br>Temperature_dependency <br>Co2_o2_specificity_ratio<br>Inhibition_constant_o2<br>Affinity_constant_co2<br>Co2_fertilisation <br>Autotrophic_respiration<br>Net_primary_production_max<br>Net_primary_production	| [Biomass](../../src/master/ETLook/biomass.py) |
+|NPP| mean_temperature_kelvin_daily<br>mean_temperature_kelvin_daytime|	[Meteo](../../src/master/ETLook/meteo.py)|
 
 #### NPP  
 ![npp_topdown.png](https://bitbucket.org/repo/LbaLA5k/images/3359008765-npp_topdown.png)
