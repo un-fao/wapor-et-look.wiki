@@ -11,7 +11,7 @@ Sentinel 2 satellites are used for both WaPOR L2 (resampled to 100m) and L3 (res
 ‐	[NDVI](../Intermediate_Data_Components/NDVI)/[fAPAR](../Intermediate_Data_Components/fAPAR) composites for Level 3  
 ‐	[Surface albedo](../Intermediate_Data_Components/ALB) for Level 2  
 ‐	[Surface albedo](../Intermediate_Data_Components/ALB) for Level 3  
-‐	[Land Cover and Crop Classification](../Intermediate_Data_Components/LCC) at Level 3  
+‐	[Land Cover and Crop Classification](../WaPOR_data_components_and_methodology/LCC) at Level 3  
 ‐	Paddy rice mapping at Level 2 (only for Sri Lanka)  
 ‐	Thermal sharpening at Level 2  
 
