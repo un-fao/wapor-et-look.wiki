@@ -4,7 +4,7 @@
 
 Each dataset (also called ‘level’) is defined by a unique region of interest and a specific spatial resolution. Table 1 specifies the resolution and area covered by the different levels.  
  
-The main differences between version 2 and version 3 are:  
+The main differences (besides the changes in inputs and methodology) between version 2 and version 3 are:  
 - Level 1 data components (E, T, I, NPP, TBP) were discontinued in version 3 except for RET (20km) and PCP (5km).  
 - Level 2 data expanded to the L1 extent  
 - Soil moisture added as data component
