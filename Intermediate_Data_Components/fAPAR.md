@@ -1,3 +1,5 @@
+*[Albedo](./Intermediate_Data_Components/ALB), [fAPAR](./Intermediate_Data_Components/fAPAR), [Land Surface Temperature](./Intermediate_Data_Components/LST), [Light Use Efficiency (LUE)](./Intermediate_Data_Components/LUE), [NDVI ](./Intermediate_Data_Components/NDVI), [Precipitation](./Intermediate_Data_Components/Precipitation), [Solar radiation](./Intermediate_Data_Components/SolarRadiation), [Statics](./Intermediate_Data_Components/Statics) and [Weather data](./Intermediate_Data_Components/Weather)*  
+
 ## fAPAR
 
 fAPAR is the fraction of photosynthetically active radiation (400-700nm) that is absorbed by the vegetation canopy (when only absorption by living leaves is taken into account, it is referred to as ‘green’ fAPAR).  fAPAR values range from 0 to 1. Together with albedo, fAPAR plays an important role in the radiative energy balance of ecosystems and in the estimation of the carbon balance.  
