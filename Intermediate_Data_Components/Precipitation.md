@@ -2,7 +2,7 @@
 
 ## Precipitation  
 
-Rainfall estimates are delivered to WaPOR, and is also used as input for estimating Interception at all levels.  
+Rainfall estimates are delivered to WaPOR, and is also used as input for estimating [Interception](../WaPOR_data_components_and_methodology/AETI) at all levels.  
 
 ***Table 11:  Overview of the precipitation data component***  
 
@@ -10,4 +10,4 @@ Rainfall estimates are delivered to WaPOR, and is also used as input for estimat
 |--|--|--|--|--|
 |PCP	|mm	|0 - 100	|WaPOR data component and input to estimate interception	|daily|
 
-The precipitation data is derived from the Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) dataset.
+The precipitation data is derived from the Climate Hazards Group InfraRed Precipitation with Station data ([CHIRPS](../Data_Sources/CHIRPS) dataset.
