@@ -16,11 +16,11 @@ Absorbed PAR (aPAR) is the amount of PAR actually absorbed by canopy layers, tak
 
 ### WaPOR application  
 
-Light use efficiency is used as an input to convert the (potential) maximum NPP value to actual NPP.   
+Light use efficiency is used as an input to convert the (potential) maximum [NPP](../WaPOR_data_components_and_methodology/NPP) value to actual NPP.   
 
 ### Methodology  
 
-The light use efficiency factors applied in WaPOR NPP calculations are based on the natural vegetation and cropland as classified in the L2 land cover (LCC) maps. Because the land cover and crop maps for Level 3 are produced at a later stage, the calculation of NPP at L3 also uses light use efficiency factors based on the L2 WaPOR land cover classes.  
+The light use efficiency factors applied in WaPOR NPP calculations are based on the natural vegetation and cropland as classified in the L2 [land cover (LCC)](../WaPOR_data_components_and_methodology/LCC) maps. Because the land cover and crop maps for Level 3 are produced at a later stage, the calculation of NPP at L3 also uses light use efficiency factors based on the L2 WaPOR land cover classes.  
 
 The LUE values for non-crop land have been derived from the Copernicus Global Land Component – Dry Matter Productivity algorithm [theoretical basis document](https://land.copernicus.eu/global/sites/cgls.vito.be/files/products/GIOGL1_ATBD_DMP_I2.00.pdf) . The table below gives an overview of the optimized LUE values per IGBP land cover class.  
 
