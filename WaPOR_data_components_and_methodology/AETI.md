@@ -3,7 +3,7 @@
 Evapotranspiration is the sum of the soil evaporation (E), canopy transpiration (T) and interception (I). The interception describes the rainfall intercepted by the leaves of the plants that will be directly evaporated from their surface. The Evaporation, Transpiration and Interception are limited by climate (wind speed, radiation and air temperature) and soil conditions (soil moisture content).  The sum of all three parameters i.e. the Actual Evapotranspiration and Interception (ETIa) can be used to quantify the agricultural water consumption. In combination with biomass production or yield it is possible to derive the agricultural water productivity.  
 
 ## WaPOR data components  
-The evapotranspiration data components (E, T, I) are produced using the same processing chain at all resolution levels. The data are delivered at a dekadal basis at all levels where pixel values represent the average daily E, T, I and ETIa values  for that specific dekad in mm/day. The WaPOR database also provides monthly and annual sums.  
+The [evapotranspiration](../WaPOR_data_components_and_methodology/AETI)   data components (E, T, I) are produced using the same processing chain at all resolution levels. The data are delivered at a dekadal basis at all levels where pixel values represent the average daily E, T, I and ETIa values  for that specific dekad in mm/day. The WaPOR database also provides monthly and annual sums.  
 
 ***Table x: Overview of E, T, I and ETIa data components***  
 
@@ -22,7 +22,9 @@ The method to calculate E and T is based on the ETLook model described in Bastia
 The Penman-Monteith equation (Monteith, 1965) predicts the rate of total evaporation and transpiration using commonly measured meteorological data (solar radiation, air temperature, vapour pressure and wind speed). It has become the FAO standard for calculating the actual and reference evapotranspiration. FAO irrigation and drainage paper 56 ([Allen et al., 1998](https://www.fao.org/3/X0490E/x0490e00.htm)) describes the method in detail . The reader is advised to consult this document for detailed information on the use of the P-M equation and guidelines regarding the calculation of evapotranspiration.  
 
 The Penman-Monteith equation is also known as the combination-equation because it combines two fundamental approaches to estimate evaporation (Allen et al., 2005). These are the surface energy balance equation and the aerodynamic equation. The Penman-Monteith equation is expressed as:  
+
 ![AET1.png](https://bitbucket.org/repo/Lbe5nML/images/3220839050-AET1.png)
+
 
 where:  
 &lambda;    = latent heat of evaporation [J kg<sup>-1</sup>]  
@@ -40,9 +42,12 @@ r<sub>a</sub>    = aerodynamic resistance [s m<sup>-1</sup>]
 r<sub>s</sub>    = bulk surface resistance [s m<sup>-1</sup>]  
 
 The ETLook model solves two versions of the P-M equation: one for the soil evaporation (E) and one for the canopy transpiration (T):  
+
 ![AET2.png](https://bitbucket.org/repo/Lbe5nML/images/1310537256-AET2.png)  
+
 and  
 ![AET3.png](https://bitbucket.org/repo/Lbe5nML/images/1022935184-AET3.png)  
+
 
 The two equations differ with respect to the net available radiation (R<sub>n,soil</sub> and R<sub>n,canopy</sub>) as well as the aerodynamic and surface resistance (r<sub>a,soil</sub>, r<sub>s,soil</sub> and  r<sub>a,canopy</sub>,r<sub>s, canopy</sub>). Furthermore, the soil heat flux (G) is not taken into account for transpiration.  
 
@@ -56,6 +61,7 @@ The main concepts of the ETLook model are illustrated in the schematic represent
 
 #### Net radiation   
 The net radiation R<sub>n</sub> represents the available energy at the earth’s surface, which can be described by the radiation balance:  
+
 ![AET4.png](https://bitbucket.org/repo/Lbe5nML/images/922576181-AET4.png)  
 
 where &alpha;<sub>0</sub> is the surface albedo [-], R<sub>s</sub> is incoming [solar radiation](../Intermediate_Data_Components/SolarRadiation) [W m<sup>-2</sup>], L* is net long wave radiation [W m<sup>-2</sup>], I represents energy dissipation due to interception losses [W m<sup>-2</sup>].   
@@ -63,25 +69,32 @@ where &alpha;<sub>0</sub> is the surface albedo [-], R<sub>s</sub> is incoming [
 The net radiation is derived differently for the soil and canopy. Leaf area index I<sub>lai</sub>, a measure of canopy density, is used to separate the net radiation into soil net radiation and canopy net radiation. An increase in leaf area index results in an exponential decrease in the fraction of the radiation available for the soil as more is captured by the canopy. The division is calculated using Beer’s law (which describes the attenuation of light through a material), leading to the following descriptions of soil and canopy net radiation:  
 
 ![AET5.png](https://bitbucket.org/repo/Lbe5nML/images/564995299-AET5.png)  
+
 ![AET6.png](https://bitbucket.org/repo/Lbe5nML/images/2989265007-AET6.png)  
+
 where a is the light extinction factor for net radiation [-].  
 
 The leaf area index (LAI) I<sub>lai</sub> [m<sup>2</sup>m<sup>-2</sup>] describes the amount of green leaf area per unit of soil area. A leaf area index equal to zero indicates that there is no vegetation present, a leaf area index larger than zero indicates the presence of green leaves. The [NDVI](../Intermediate_Data_Components/NDVI) I<sub>ndvi</sub> [-] is used to derive\ I<sub>lai</sub>.  This is done in two steps. First, NDVI is used to calculate vegetation cover c<sub>veg</sub>, which is subsequently converted into leaf area index. The two equations below describe this conversion for a specific range of the NDVI value.  
 
 ![AET7.png](https://bitbucket.org/repo/Lbe5nML/images/2147685083-AET7.png)  
 
+
 The second step is the conversion from vegetation cover to leaf area index I<sub>lai</sub> according to the following relationships:   
 
 ![AET7b.png](https://bitbucket.org/repo/LbaLA5k/images/3567784769-AET7b.png)  
 
+
 This relationship has been derived using a large number of LAI functions compiled from literature (e.g. Carlson and Ripley, 1997; Duchemin, et al., 2006). The above relationship represents the average from these compiled relationships.  
 
-Interception is the process where rainfall is intercepted by the leaves. This evaporates directly from the leaves and requires energy that is not available for transpiration. Interception I  [mm day<sup>-1</sup>] is a function of the vegetation cover, LAI and precipitation (P), expressed as (Hoyningen-Hüne, 1983, Braden, 1985):   
+Interception is the process where rainfall is intercepted by the leaves. This evaporates directly from the leaves and requires energy that is not available for transpiration. Interception I  [mm day<sup>-1</sup>] is a function of the vegetation cover, LAI and precipitation (P), expressed as (Hoyningen-Hüne, 1983, Braden, 1985):  
+
 ![AET8.png](https://bitbucket.org/repo/Lbe5nML/images/3332748434-AET8.png)  
+
 
 Interception is relatively high with a small amount of precipitation, with the fraction intercepted decreasing quickly as precipitation increases. The maximum interception is determined by the LAI. The energy I needed to evaporate I_{mm} is calculated as follows:  
 
-![AET9.png](https://bitbucket.org/repo/Lbe5nML/images/547454966-AET9.png)
+![AET9.png](https://bitbucket.org/repo/Lbe5nML/images/547454966-AET9.png)  
+
 
 where:  
 &lambda;	latent heat of evaporation [J kg<sup>-1</sup>]  
@@ -134,7 +147,8 @@ The minimum stomatal resistance r<sub>canopy,min</sub> can have different values
 The aerodynamic resistance determines the transfer of heat and water vapour from the evaporating surface into the air above the canopy. The aerodynamic resistance has to be calculated for both neutral and non-neutral conditions. Neutral conditions exist when turbulence is created by shear stress (wind) only. Buoyancy (thermal rise of air) causes unstable non-neutral conditions. Under neutral conditions the aerodynamic resistance for soil (r<sub>a,soil</sub>) and canopy (r<sub>a,canopy</sub>) can be computed (Allen et al., 1998; Choudhury et al., 1986; Holtslag, 1984) with:  
 
 ![AET13.png](https://bitbucket.org/repo/Lbe5nML/images/1807000923-AET13.png)  
-![AET14.png](https://bitbucket.org/repo/Lbe5nML/images/3032171019-AET14.png)
+
+![AET14.png](https://bitbucket.org/repo/Lbe5nML/images/3032171019-AET14.png)  
 
 Where: 
 k 		    = von Karman constant [-]  
@@ -147,7 +161,9 @@ z<sub>obs</sub> 		    = observation height [m]
 The soil and canopy surface roughness are derived from land cover and NDVI. Land cover classes are used to assign the obstacle height from which surface roughness to momentum (z<sub>0,m</sub>) is derived. To account for seasonal variation during the growing season, NDVI is used to scale the obstacle height for vegetation.  
 
 Under non-neutral conditions also the turbulence generated by buoyancy should be included. The Monin-Obukhov similarity theory (Monin and Obukhov, 1954) is used to describe the effect of buoyancy on the turbulence by means of stability corrections:  
+
 ![AET15.png](https://bitbucket.org/repo/LbaLA5k/images/4113376989-AET15.png)  
+
 ![AET16.png](https://bitbucket.org/repo/LbaLA5k/images/2831424852-AET16.png)  
 
 
@@ -156,9 +172,9 @@ Where &psi;<sub>h,obs</sub> is the stability correction for heat which is a func
 ![AET17.png](https://bitbucket.org/repo/Lbe5nML/images/1103339522-AET17.png)  
 
 Where:  
-T<sub>a</sub> 		    = air temperature [K]  
-u* 		    = friction velocity [m s<sup>-1</sup>]  
-H 		    = sensible heat flux (see text below)   
+T<sub>a</sub> = air temperature [K]  
+u* = friction velocity [m s<sup>-1</sup>]  
+H  = sensible heat flux (see text below)  
 
 The Monin-Obukhov length can be thought of as the height in the boundary layer at which the contribution of shear stress to turbulence is equal to the contribution of buoyancy to turbulence.   
 
@@ -168,6 +184,7 @@ Both the aerodynamic resistance under non-neutral conditions and the sensible he
 When the aerodynamic resistances are solved, evaporation and transpiration can be calculated. At this stage of the calculations they are still expressed as the available energy for evaporation and transpiration [W m<sup>-2</sup>], hence the notation: &lambda;ET, &lambda;E, &lambda;T in the P-M equation. These are then converted to mm:  
 
 ![AET18.png](https://bitbucket.org/repo/Lbe5nML/images/3275396482-AET18.png)  
+
 
 Where t<sub>day</sub> is the number of seconds in a day (86,400) and &lambda; is the latent heat of evaporation which is a function of temperature, &lambda; at 293 K is equal to 2,453,780.  
 
@@ -200,14 +217,14 @@ The collection of optical satellite data can be hampered by the presence of clou
 |1 Leaf Area Index   | vegetation_cover<br>leaf_area_index                |[Leaf](../../src/master/ETLook/leaf.py)|
 |2 Surface Roughness |roughness_length<br>obstacle_height<br>development_height |[Roughness](../../src/master/ETLook/roughness.py)|
 |3 Stress Factors    |stress_moisture<br>stress_radiation<br>stress_temperature<br>stress_vpd |[Stress](../../src/master/ETLook/stress.py)|
-|4 Net Radiation     |latent_heat_daily <br>air_pressure_daily<br>air_temperature_kelvin_daily <br>vapour_pressure_from_specific_humidity_daily  |[Meteo](../../src/master/ETLook/meteo.py)|
-|4 Net Radiation     |interception_wm2<br>longwave_radiation_fao<br>net_radiation|[Radiation](../../src/master/ETLook/radiation.py)| 
-|5 Transpiration     |effective_leaf_area_index|[Leaf](../../src/masterETLook/leaf.py)|
-|5 Transpiration     |soil_fraction<br>net_radiation_canopy|[Radiation](../../src/master/ETLook/radiation.py)|
-|5 Transpiration     |initial_canopy_aerodynamic_resistance<br>initial_daily_transpiration|[Neutral](../../src/master/ETLook/neutral.py)|
-|5 Transpiration     |atmospheric_canopy_resistance<br>canopy_resistance|[Resistance](../../src/master/ETLook/resistance.py)|
-|5 Transpiration     |initial_friction_velocity_daily <br>initial_sensible_heat_flux_canopy_daily <br>transpiration<br>transpiration_mm |[Unstable](../../src/master/ETLook/unstable.py)|
-|5 Transpiration     |wind_speed_blending_height_daily|[Meteo](../../src/master/ETLook/meteo.py)|
+|[4 Net Radiation](../Intermediate_Data_Components/SolarRadiation)     |latent_heat_daily <br>air_pressure_daily<br>air_temperature_kelvin_daily <br>vapour_pressure_from_specific_humidity_daily  |[Meteo](../../src/master/ETLook/meteo.py)|
+|[4 Net Radiation](../Intermediate_Data_Components/SolarRadiation)     |interception_wm2<br>longwave_radiation_fao<br>net_radiation|[Radiation](../../src/master/ETLook/radiation.py)| 
+|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |effective_leaf_area_index|[Leaf](../../src/masterETLook/leaf.py)|
+|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |soil_fraction<br>net_radiation_canopy|[Radiation](../../src/master/ETLook/radiation.py)|
+|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |initial_canopy_aerodynamic_resistance<br>initial_daily_transpiration|[Neutral](../../src/master/ETLook/neutral.py)|
+|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |atmospheric_canopy_resistance<br>canopy_resistance|[Resistance](../../src/master/ETLook/resistance.py)|
+|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |initial_friction_velocity_daily <br>initial_sensible_heat_flux_canopy_daily <br>transpiration<br>transpiration_mm |[Unstable](../../src/master/ETLook/unstable.py)|
+|[5 transpiration](../WaPOR_data_components_and_methodology/AETI)       |wind_speed_blending_height_daily|[Meteo](../../src/master/ETLook/meteo.py)|
 
 
 *Evaporation functions*   
@@ -216,12 +233,12 @@ The collection of optical satellite data can be hampered by the presence of clou
 |--|--|--|
 |6 Soil Heat Flux |bare_soil_heat_flux<br>damping_depth <br>soil_thermal_conductivity <br>volumetric_heat_capacity <br>soil_fraction< br>net_radiation_soil <br>soil_heat_flux|[Radiation](../../src/master/ETLook/radiation.py)|
 |6 Soil Heat Flux|latitude_rad|[Solar Radiation](../../src/master/ETLook/solar_radiation.py)|
-|7 Evaporation|soil_fraction<br>net_radiation_soil|[Radiation](../../src/master/ETLook/radiation.py)|
-|7 Evaporation|soil_resistance|[Resistance](../../src/master/ETLook/resistance.py)|
-|7 Evaporation|initial_soil_aerodynamic_resistance<br>initial_daily_evaporation|[Neutral](../../src/master/ETLook/neutral.py)|
-|7 Evaporation |evaporation<br>evaporation_mm <br>initial_friction_velocity_soil_daily <br>initial_sensible_heat_flux_soil_daily |[Unstable](../../src/master/ETLook/unstable.py)|
-|7 Evaporation|wind_speed_blending_height_daily|[Meteo](../../src/master/ETLook/meteo.py)|
-|7 Evaporation|daily_solar_radiation_toa|[Solar_radiation](../../src/master/ETLook/solar_radiation.py)|
+|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|soil_fraction<br>net_radiation_soil|[Radiation](../../src/master/ETLook/radiation.py)|
+|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|soil_resistance|[Resistance](../../src/master/ETLook/resistance.py)|
+|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|initial_soil_aerodynamic_resistance<br>initial_daily_evaporation|[Neutral](../../src/master/ETLook/neutral.py)|
+|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI) |evaporation<br>evaporation_mm <br>initial_friction_velocity_soil_daily <br>initial_sensible_heat_flux_soil_daily |[Unstable](../../src/master/ETLook/unstable.py)|
+|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|wind_speed_blending_height_daily|[Meteo](../../src/master/ETLook/meteo.py)|
+|[7 Evaporation](../WaPOR_data_components_and_methodology/AETI)|daily_solar_radiation_toa|[Solar_radiation](../../src/master/ETLook/solar_radiation.py)|
 
 #### Leaf Area Index  
 ![lai.png](https://bitbucket.org/repo/LbaLA5k/images/1250414397-lai.png)  
