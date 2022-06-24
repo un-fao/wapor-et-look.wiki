@@ -8,7 +8,7 @@ The VIIRS instrument is the primary source for the [Land Surface Temperature (LS
 ### Purpose of the data  
 
 Land Surface Temperature data is used for the production of the following data component:  
- - Input to the thermal sharpening procedure to produce soil moisture stress for Level 2 and 3   
+ - Input to the thermal sharpening procedure to produce [soil moisture](../WaPOR_data_components_and_methodology/RSM) stress for Level 2 and 3   
 
 ### Approach  
 
