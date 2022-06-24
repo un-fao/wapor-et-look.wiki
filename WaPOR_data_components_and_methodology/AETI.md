@@ -197,10 +197,10 @@ The collection of optical satellite data can be hampered by the presence of clou
 
 |(Intermediate) data component| Functions|Module|
 |--|--|--|
-|1 Leaf Area Index   | vegetation_cover<br>leaf_area_index                |[Leaf](../ETLook/leaf.py)|
-|2 Surface Roughness |roughness_length<br>obstacle_height<br>development_height |[Roughness](../ETLook/roughness.py)|
-|3 Stress Factors    |stress_moisture<br>stress_radiation<br>stress_temperature<br>stress_vpd |[Stress](../ETLook/stress.py)|
-|4 Net Radiation     |latent_heat_daily <br>air_pressure_daily<br>air_temperature_kelvin_daily <br>vapour_pressure_from_specific_humidity_daily  |[Meteo](../ETLook/meteo.py)|
+|1 Leaf Area Index   | vegetation_cover<br>leaf_area_index                |[Leaf](.../ETLook/leaf.py)|
+|2 Surface Roughness |roughness_length<br>obstacle_height<br>development_height |[Roughness](.../ETLook/roughness.py)|
+|3 Stress Factors    |stress_moisture<br>stress_radiation<br>stress_temperature<br>stress_vpd |[Stress](.../ETLook/stress.py)|
+|4 Net Radiation     |latent_heat_daily <br>air_pressure_daily<br>air_temperature_kelvin_daily <br>vapour_pressure_from_specific_humidity_daily  |[Meteo](.../ETLook/meteo.py)|
 |4 Net Radiation     |interception_wm2<br>longwave_radiation_fao<br>net_radiation|[Radiation](../ETLook/radiation.py)| 
 |5 Transpiration     |effective_leaf_area_index|[Leaf](../ETLook/leaf.py)|
 |5 Transpiration     |soil_fraction<br>net_radiation_canopy|[Radiation](../ETLook/radiation.py)|
