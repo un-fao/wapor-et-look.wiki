@@ -82,7 +82,7 @@ Table 3 provides an overview of the intermediate data components, the source and
   
 | Term             |  Intermediate data components                     | Data product                     | Type of input | L1  | L2                                | L3                                |
 |----------        |---------------------------------------------------|----------------------------------|---------------|-----|-----------------------------------|-----------------------------------|
-| T<sub>min</sub>  | Minimum air Temperature                           | GEOS-5, ERA5, AgERA5             | Model         | RET | E,T,I,NPP,TBP,PHE, RSM            | E,T,I,NPP,TBP,PHE, RSM            |
+| T<sub>min</sub>  | Minimum air Temperature                           | [GEOS-5](./Data_Sources/GEOS-5), [ERA5](./Data_Sources/ERA5), [AgERA5](./Data_Sources/ERA5)             | Model         | RET | E,T,I,NPP,TBP,PHE, RSM            | E,T,I,NPP,TBP,PHE, RSM            |
 | T<sub>max</sub>  | Maximum air Temperature                           |                                  |               |     |                                   |                                   |
 | T<sub>a</sub>    | Air Temperature                                   |                                  |               |     |                                   |                                   |
 | Φ                | Specific Humidity                                 |                                  |               |     |                                   |                                   |
