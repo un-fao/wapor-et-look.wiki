@@ -53,6 +53,8 @@ The term data is frequently used throughout this document. The following definit
 - **Data component**: A time series of similarly structured data files containing one specific type of information (e.g. Evaporation). Each individual data file contains information on the data component for a different time period.  
 - **Dataset**: A set of related data components which cover the same Region of Interest (ROI) and time period (though not necessarily with the same temporal and spatial resolution). For example, the continental dataset (Level 2) contains, amongst others, Evaporation, Transpiration and Net Primary Productivity data components.  
 
+![Figure2.png](https://bitbucket.org/repo/LbaLA5k/images/1510459627-Figure2.png)
+
 The term data is also used in relation to external sources, e.g. data used as input to produce or to validate the different data components. The following data sources can be distinguished:  
 - Regularly updated data includes satellite imagery and meteorological data, used for the production of all data components.  
 - Static data, such as elevation and soil type, that do not change within the time period of the datasets.  
