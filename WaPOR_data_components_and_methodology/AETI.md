@@ -215,13 +215,13 @@ The collection of optical satellite data can be hampered by the presence of clou
 |(Intermediate) data component| Functions|Module|
 |--|--|--|
 |6 Soil Heat Flux |bare_soil_heat_flux<br>damping_depth <br>soil_thermal_conductivity <br>volumetric_heat_capacity <br>soil_fraction< br>net_radiation_soil <br>soil_heat_flux|[Radiation](../../src/master/ETLook/radiation.py)|
-|6 Soil Heat Flux|latitude_rad|Solar Radiation|
-|7 Evaporation|soil_fraction<br>net_radiation_soil|Radiation|
-|7 Evaporation|soil_resistance|Resistance|
-|7 Evaporation|initial_soil_aerodynamic_resistance<br>initial_daily_evaporation|Neutral|
-|7 Evaporation|evaporation<br>evaporation_mm<br>initial_friction_velocity_soil_daily<br>initial_sensible_heat_flux_soil_daily|Unstable|
-|7 Evaporation|wind_speed_blending_height_daily|Meteo|
-|7 Evaporation|daily_solar_radiation_toa|Solar_radiation|
+|6 Soil Heat Flux|latitude_rad|[Solar Radiation](../../src/master/ETLook/solar_radiation.py)|
+|7 Evaporation|soil_fraction<br>net_radiation_soil|[Radiation](../../src/master/ETLook/radiation.py)|
+|7 Evaporation|soil_resistance|[Resistance](../../src/master/ETLook/resistance.py)|
+|7 Evaporation|initial_soil_aerodynamic_resistance<br>initial_daily_evaporation|[Neutral](../../src/master/ETLook/neutral.py)|
+|7 Evaporation |evaporation<br>evaporation_mm <br>initial_friction_velocity_soil_daily <br>initial_sensible_heat_flux_soil_daily |[Unstable](../../src/master/ETLook/unstable.py)|
+|7 Evaporation|wind_speed_blending_height_daily|[Meteo](../../src/master/ETLook/meteo.py)|
+|7 Evaporation|daily_solar_radiation_toa|[Solar_radiation](../../src/master/ETLook/solar_radiation.py)|
 
 #### Leaf Area Index  
 ![lai.png](https://bitbucket.org/repo/LbaLA5k/images/1250414397-lai.png)  
