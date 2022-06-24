@@ -1,3 +1,5 @@
+*[Albedo](./Intermediate_Data_Components/ALB), [fAPAR](./Intermediate_Data_Components/fAPAR), [Land Surface Temperature](./Intermediate_Data_Components/LST), [Light Use Efficiency (LUE)](./Intermediate_Data_Components/LUE), [NDVI ](./Intermediate_Data_Components/NDVI), [Precipitation](./Intermediate_Data_Components/Precipitation), [Solar radiation](./Intermediate_Data_Components/SolarRadiation), [Statics](./Intermediate_Data_Components/Statics) and [Weather data](./Intermediate_Data_Components/Weather)*  
+
 ## Solar Radiation  
 
 The availability of solar energy is the main driver for evapotranspiration and biomass production. Unless water availability is limited, places that receive more solar radiation (through latitudinal location, sun angle and/or number of sunny days) are likely to have higher crop yields. Atmospheric conditions determine how much of the solar radiation that reaches the top of the earth’s atmosphere reaches the land surface.  
