@@ -1,3 +1,6 @@
+*[CERES](./Data_Sources/CERES), [CHIRPS](./Data_Sources/CHIRPS), [Copernicus DEM](./Data_Sources/CopernicusDEM), [(Ag)ERA5](./Data_Sources/ERA5), [FengYun](./Data_Sources/FengYun), [GEOS-5](./Data_Sources/GEOS-5), [MSG](./Data_Sources/MSG), [Landsat](./Data_Sources/Landsat),
+[Sentinel-2](./Data_Sources/Sentinel-2), [Sentinel-3](./Data_Sources/Sentinel-3) and [VIIRS](./Data_Sources/VIIRS)*  
+
 ## Landsat  
 
 The Landsat satellites are together with [Sentinel-2 data](../Data_Sources/Sentinel-2) the primary source for 30m optical and [LST](../Intermediate_Data_Components/LST) data. The Landsat program started in 1972 with the Landsat 1 satellite. Currently the 9th Landsat satellite (launched in 2021) is orbiting the Earth, carrying the Operational Land Imager (OLI-2) and Thermal Infrared Sensor (TIRS-2). Furthermore Landsat 8 (2013-present) and Landsat 7 (2009-present) are also still operational.  
