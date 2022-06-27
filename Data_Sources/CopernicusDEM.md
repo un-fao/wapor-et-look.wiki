@@ -3,7 +3,7 @@
 
 ## Copernicus DEM  
 
-Topography is an important land surface characteristic. Elevation, slope and aspect have a large impact on weather conditions and incoming solar radiation.  
+Topography is an important land surface characteristic. Elevation, slope and aspect have a large impact on [weather](../Intermediate_Data_Components/Weather) conditions and incoming [solar radiation](../Intermediate_Data_Components/SolarRadiation).  
 
 ### Purpose of data  
 
