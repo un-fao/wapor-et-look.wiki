@@ -20,7 +20,7 @@ The [Copernicus DEM](../Data_Sources/CopernicusDEM) is used to generate informat
 |Aspect	Rad	|0-2π	||Used to calculate local solar radiation	|Static|
 |Latitude, Longitude	||rad	|Used for radiation calculations	|Static|
 
-The previous WaPOR versions used the digital elevation model (DEM) created by the Shuttle Radar Topography Mission (SRTM) at a resolution of 90m. For version 3 the Copernicus DEM GLO-30 (level 3) and GLO-90 (level 2) collections are used.  
+The previous WaPOR versions used the digital elevation model (DEM) created by the Shuttle Radar Topography Mission (SRTM) at a resolution of 90m. For version 3 the [Copernicus DEM](../Data_Sources/CopernicusDEM) GLO-30 (level 3) and GLO-90 (level 2) collections are used.  
 
 ETLook uses the following spatially varying, temporally static global maps:  
 
