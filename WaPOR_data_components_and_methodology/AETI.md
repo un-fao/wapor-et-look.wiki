@@ -45,11 +45,11 @@ r<sub>s</sub>    = bulk surface resistance [s m<sup>-1</sup>]
 
 The ETLook model solves two versions of the P-M equation: one for the soil evaporation (E) and one for the canopy transpiration (T):  
 
-![AET2.png](https://bitbucket.org/repo/Lbe5nML/images/1310537256-AET2.png)  
+![AET2.png](https://bitbucket.org/repo/LbaLA5k/images/1086718260-AET2.png)  
 
 and  
-![AET3.png](https://bitbucket.org/repo/Lbe5nML/images/1022935184-AET3.png)  
 
+![AET3.png](https://bitbucket.org/repo/LbaLA5k/images/2965100079-AET3.png)  
 
 The two equations differ with respect to the net available radiation (R<sub>n,soil</sub> and R<sub>n,canopy</sub>) as well as the aerodynamic and surface resistance (r<sub>a,soil</sub>, r<sub>s,soil</sub> and  r<sub>a,canopy</sub>,r<sub>s, canopy</sub>). Furthermore, the soil heat flux (G) is not taken into account for transpiration.  
 
@@ -64,39 +64,36 @@ The main concepts of the ETLook model are illustrated in the schematic represent
 #### Net radiation   
 The net radiation R<sub>n</sub> represents the available energy at the earth’s surface, which can be described by the radiation balance:  
 
-![AET4.png](https://bitbucket.org/repo/Lbe5nML/images/922576181-AET4.png)  
+![AET4.png](https://bitbucket.org/repo/LbaLA5k/images/2537088976-AET4.png)
 
 where &alpha;<sub>0</sub> is the surface albedo [-], R<sub>s</sub> is incoming [solar radiation](../Intermediate_Data_Components/SolarRadiation) [W m<sup>-2</sup>], L* is net long wave radiation [W m<sup>-2</sup>], I represents energy dissipation due to interception losses [W m<sup>-2</sup>].   
 
 The net radiation is derived differently for the soil and canopy. Leaf area index I<sub>lai</sub>, a measure of canopy density, is used to separate the net radiation into soil net radiation and canopy net radiation. An increase in leaf area index results in an exponential decrease in the fraction of the radiation available for the soil as more is captured by the canopy. The division is calculated using Beer’s law (which describes the attenuation of light through a material), leading to the following descriptions of soil and canopy net radiation:  
 
-![AET5.png](https://bitbucket.org/repo/Lbe5nML/images/564995299-AET5.png)  
+![AET5.png](https://bitbucket.org/repo/LbaLA5k/images/3043168425-AET5.png)  
 
-![AET6.png](https://bitbucket.org/repo/Lbe5nML/images/2989265007-AET6.png)  
+![AET6.png](https://bitbucket.org/repo/LbaLA5k/images/1869230022-AET6.png)  
 
 where a is the light extinction factor for net radiation [-].  
 
 The leaf area index (LAI) I<sub>lai</sub> [m<sup>2</sup>m<sup>-2</sup>] describes the amount of green leaf area per unit of soil area. A leaf area index equal to zero indicates that there is no vegetation present, a leaf area index larger than zero indicates the presence of green leaves. The [NDVI](../Intermediate_Data_Components/NDVI) I<sub>ndvi</sub> [-] is used to derive\ I<sub>lai</sub>.  This is done in two steps. First, NDVI is used to calculate vegetation cover c<sub>veg</sub>, which is subsequently converted into leaf area index. The two equations below describe this conversion for a specific range of the NDVI value.  
 
-![AET7.png](https://bitbucket.org/repo/Lbe5nML/images/2147685083-AET7.png)  
+![AET7.png](https://bitbucket.org/repo/LbaLA5k/images/651869297-AET7.png)  
 
 
 The second step is the conversion from vegetation cover to leaf area index I<sub>lai</sub> according to the following relationships:   
 
-![AET7b.png](https://bitbucket.org/repo/LbaLA5k/images/3567784769-AET7b.png)  
-
+![AET7b.png](https://bitbucket.org/repo/LbaLA5k/images/3488486496-AET7b.png)
 
 This relationship has been derived using a large number of LAI functions compiled from literature (e.g. Carlson and Ripley, 1997; Duchemin, et al., 2006). The above relationship represents the average from these compiled relationships.  
 
 Interception is the process where rainfall is intercepted by the leaves. This evaporates directly from the leaves and requires energy that is not available for transpiration. Interception I  [mm day<sup>-1</sup>] is a function of the vegetation cover, LAI and precipitation (P), expressed as (Hoyningen-Hüne, 1983, Braden, 1985):  
 
-![AET8.png](https://bitbucket.org/repo/Lbe5nML/images/3332748434-AET8.png)  
-
+![AET8.png](https://bitbucket.org/repo/LbaLA5k/images/3944270747-AET8.png)  
 
 Interception is relatively high with a small amount of precipitation, with the fraction intercepted decreasing quickly as precipitation increases. The maximum interception is determined by the LAI. The energy I needed to evaporate I_{mm} is calculated as follows:  
 
-![AET9.png](https://bitbucket.org/repo/Lbe5nML/images/547454966-AET9.png)  
-
+![AET9.png](https://bitbucket.org/repo/LbaLA5k/images/2738986216-AET9.png)  
 
 where:  
 &lambda;	latent heat of evaporation [J kg<sup>-1</sup>]  
@@ -109,7 +106,7 @@ As indicated above, the total evapotranspiration is obtained by summing the soil
 
 The soil heat flux G is required to calculate evaporation from the soil surface. It is calculated according to FAO report no 56 (Allen et al., 1998). For northern latitudes, the maximum value for G is recorded in May. For southern latitudes this occurs in November. For northern latitudes it is calculated with the equation below. -&pi;/4 is replaced by 3&pi;/4 for southern latitudes.  
 
-![AET10.png](https://bitbucket.org/repo/Lbe5nML/images/424874762-AET10.png) 
+![AET10.png](https://bitbucket.org/repo/LbaLA5k/images/1959131331-AET10.png)  
 
 where:  
 A<sub>t,year</sub>     = yearly air temperature amplitude [K]  
@@ -127,11 +124,11 @@ The surface resistances in the Penman-Monteith equations describe the influence 
 
 The soil resistance r<sub>s,soil</sub> is modelled using the minimal soil resistance r<sub>soil,min</sub> and relative soil moisture content S<sub>e</sub> by means of a constant power function (Camillo and Gurney, 1986; Clapp and Hornberger, 1978; Dolman, 1993; Wallace et al., 1986):  
 
-![AET11a.png](https://bitbucket.org/repo/LbaLA5k/images/61591529-AET11a.png)  
+![AET11a.png](https://bitbucket.org/repo/LbaLA5k/images/3701319495-AET11a.png)  
 
 The canopy resistance is a function of the leaf area index, minimum stomatal resistance r<sub>canopy,min</sub> and a number of reduction factors (Jarvis, 1976; Stewart, 1988).  The Jarvis-Stewart parameterization describes the joint response of soil moisture and LAI on transpiration considering meteorological conditions (solar radiation, temperature and relative humidity &phi;):  
 
-![AET11.png](https://bitbucket.org/repo/LbaLA5k/images/732824766-AET11.png)
+![AET11.png](https://bitbucket.org/repo/LbaLA5k/images/2852979083-AET11.png)  
 
 where:  
 r<sub>canopy,min</sub>	    = minimum stomatal resistance [s m-1]  
@@ -143,14 +140,14 @@ S<sub>m</sub>		    = soil moisture stress originating from a lack of soil moistu
 
 The minimum stomatal resistance r<sub>canopy,min</sub> can have different values for different types of vegetation. This is derived from land cover information. The canopy resistance equation is based on a single leaf layer, therefore effective leaf area index has to be calculated as follows (Mehrez et al.,  1992; Allen et al., 2006a):  
 
-![AET12.png](https://bitbucket.org/repo/LbaLA5k/images/3770258895-AET12.png)  
+![AET12.png](https://bitbucket.org/repo/LbaLA5k/images/2007807276-AET12.png)  
 
 #### Aerodynamic resistance (r<sub>a</sub>)  
 The aerodynamic resistance determines the transfer of heat and water vapour from the evaporating surface into the air above the canopy. The aerodynamic resistance has to be calculated for both neutral and non-neutral conditions. Neutral conditions exist when turbulence is created by shear stress (wind) only. Buoyancy (thermal rise of air) causes unstable non-neutral conditions. Under neutral conditions the aerodynamic resistance for soil (r<sub>a,soil</sub>) and canopy (r<sub>a,canopy</sub>) can be computed (Allen et al., 1998; Choudhury et al., 1986; Holtslag, 1984) with:  
 
-![AET13.png](https://bitbucket.org/repo/Lbe5nML/images/1807000923-AET13.png)  
+![AET13.png](https://bitbucket.org/repo/LbaLA5k/images/687506603-AET13.png)  
 
-![AET14.png](https://bitbucket.org/repo/Lbe5nML/images/3032171019-AET14.png)  
+![AET14.png](https://bitbucket.org/repo/LbaLA5k/images/6016830-AET14.png)  
 
 Where: 
 k 		    = von Karman constant [-]  
