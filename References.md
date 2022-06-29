@@ -10,6 +10,8 @@ Allen, R. G., Trezza, R., & Tasumi, M. (2006b). Analytical integrated functions 
 
 ASCE (1996), Hydrology Handbook, American Society of Civil Engineers Task Committee on Hydrology Handbook, American Society of Civil Engineering, Publ. 28, 784.Sens. 32, 3689–3709. doi:10.1080/01431161003762405    
 
+Atzberger,C. and Eilers, P.H.C. (2011). Evaluating the effectiveness of smoothing algorithms in the absence of ground reference measurements. Int.J.Remote Sens. 32, 3689–3709. doi:10.1080/01431161003762405  
+
 Bastiaanssen, W. G. M., Cheema, M. J. M., Immerzeel, W. W., Miltenburg, I. J., & Pelgrum, H. (2012). Surface energy balance and actual evapotranspiration of the transboundary Indus Basin estimated from satellite measurements and the ETLook model. Water Resources Research, 48(11).  
 
 Bastiaanssen, W.G.M and S. Ali , 2003. A new crop yield forecasting model based on satellite measurements applied across the Indus Basin, Pakistan. Agriculture, Ecosystems and Environment 94, 321–340  
