@@ -55,7 +55,7 @@ The original methodology was developed by the FRAME  consortium, consisting of [
 
 Version 3 was developed in the framework of a Long Term Agreement with FAO consortium members [eLEAF](https://eleaf.com/) and [VITO](https://vito.be).   
 
-Substantial contributions to the methodology updates were provided during several methodology review meetings by experts including from the [FAO](https://www.fao.org), [IHE Delft](https://www.un-ihe.org, [IWMI](https://www.iwmi.cgiar.org/), [ITC](https://www.itc.nl/)-[UTwente](https://www.utwente.nl/), [eLEAF](https://eleaf.com/) and [VITO](https://vito.be).   
+Substantial contributions to the methodology updates were provided during several methodology review meetings by experts including from the [FAO](https://www.fao.org), [IHE Delft](https://www.un-ihe.org), [IWMI](https://www.iwmi.cgiar.org/), [ITC](https://www.itc.nl/)-[UTwente](https://www.utwente.nl/), [eLEAF](https://eleaf.com/) and [VITO](https://vito.be).   
 
 FAO also received feedback from several users of WaPOR database in project countries. Furthermore, two quality assessments were executed, one by ITC-UTwente ([FAO, 2020](https://www.fao.org/3/cb2208en/cb2208en.pdf)) and one by IHE Delft ([FAO, 2019](https://www.fao.org/3/ca4895en/CA4895EN.pdf)).  
 
