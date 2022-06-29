@@ -49,13 +49,13 @@ This document provides a detailed description of the processing chain applied fo
 •	Tenacity factor in soil moisture stress calculations can be adjusted (implementation depending on testing)   
 
 ## Acknowledgements
-[FAO](https://www.fao.org), in partnership with and with funding from the Government of the Netherlands, is currently implementing the second phase of the WaPOR programme to monitor and improve water productivity in agriculture. This document is part of the second phase of the programme: the further improvement of the operational methodology to produce an open-access database to monitor land and water productivity (version 3 of the WaPOR database).  
+[FAO](https://www.fao.org), in partnership with and with funding from the Government of the Netherlands, is currently implementing the second phase of the [WaPOR programme](https://www.fao.org/in-action/remote-sensing-for-water-productivity/en/) to monitor and improve water productivity in agriculture. This document is part of the second phase of the programme: the further improvement of the operational methodology to produce an open-access database to monitor land and water productivity (version 3 of the WaPOR database).  
 
 The original methodology was developed by the FRAME  consortium, consisting of [eLEAF](https://eleaf.com/), [VITO](https://vito.be), [ITC](https://www.itc.nl/), [University of Twente](https://www.utwente.nl/) and [Waterwatch foundation](https://waterwatchfoundation.com/), commissioned by and in partnership with the [Land and Water Division of FAO](https://www.fao.org/land-water). The publication describing Version 2 of the methodology is available [here](https://www.fao.org/3/ca9894en/CA9894EN.pdf).  
 
-Version 3 was developed in the framework of a Long Term Agreement with FAO consortium members  [eLEAF](https://eleaf.com/) and [VITO](https://vito.be).   
+Version 3 was developed in the framework of a Long Term Agreement with FAO consortium members [eLEAF](https://eleaf.com/) and [VITO](https://vito.be).   
 
-Substantial contributions to the methodology updates were provided during several methodology review meetings by experts including from the [FAO](https://www.fao.org), IHE Delft, IWMI, ITC-UTwente, eLEAF and VITO.   
+Substantial contributions to the methodology updates were provided during several methodology review meetings by experts including from the [FAO](https://www.fao.org), [IHE Delft](https://www.un-ihe.org, [IWMI](https://www.iwmi.cgiar.org/), [ITC](https://www.itc.nl/)-[UTwente](https://www.utwente.nl/), [eLEAF](https://eleaf.com/) and [VITO](https://vito.be).   
 
 FAO also received feedback from several users of WaPOR database in project countries. Furthermore, two quality assessments were executed, one by ITC-UTwente ([FAO, 2020](https://www.fao.org/3/cb2208en/cb2208en.pdf)) and one by IHE Delft ([FAO, 2019](https://www.fao.org/3/ca4895en/CA4895EN.pdf)).  
 
