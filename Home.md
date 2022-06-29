@@ -30,7 +30,10 @@ This document provides a detailed description of the processing chain applied fo
 **[References](./References)** provides all literature references    
   
 
-## Release Notes
+## Release Notes  
+#### 3.0 2022/06/29  
+•	Added functions to meteo.py to include functions on vapour pressure from dewpoint temperature
+
 #### 3.0 2022/05/10
 •	Daily AgERA5 meteorological data replaces GEOS-5 for final processing  
 •	Hourly ERA5 meteorological data replaces GEOS-5 for final processing  
