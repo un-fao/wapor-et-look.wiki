@@ -104,7 +104,11 @@ The functions to derive the indices are provided in the ETLook code base in the 
 |1 Feature selection |modified_normalized_difference_water_index<br>plant_senescence_reflectance_index<br>normalized_multiband_drought_index<br>bare_index<br>visible_atmospherically_resistant_index_red_edge| [Indices](../../src/master/ETLook/indices.py)|  
 |2 Thermal sharpening| run_pydms|[pyDMS](https://github.com/radosuav/pyDMS)|  
 
-The flowchart of the whole process shows the inputs of the process (high resolution DEM, high resolution Sentinel-2 data, coarse resolution LST). Features are calculated based on the high resolution DEM and Sentinel-2 data. These features are being resampled to the same resolution of the LST input. Subsequently homogeneous pixels are selected using the coefficient of variation approach.  The pixels selected will be coupled the corresponding coarse resolution LST pixels and the regression will be carried out. The regression is done on two levels (global and local). Based on the regression results for global and local a coarse resolution LST is calculated. Using the difference between the original LST and both modelled coarse resolution LST the regression coefficient for both the local and global approach are being weighted. These weights are then applied to the high resolution features derived in the first step and will lead to a high resolution LST.
+The flowchart of the whole process shows the inputs of the process (high resolution DEM, high resolution Sentinel-2 data, coarse resolution LST).  
+* Features are calculated based on the high resolution DEM and Sentinel-2 data. These features are being resampled to the same resolution of the LST input.  
+* Subsequently homogeneous pixels are selected using the coefficient of variation approach.  The pixels selected will be coupled the corresponding coarse resolution LST pixels and the regression will be carried out. The regression is done on two levels (global and local).  
+* Based on the regression results for global and local a coarse resolution LST is calculated.  
+* Using the difference between the original LST and both modelled coarse resolution LST the regression coefficient for both the local and global approach are being weighted. These weights are then applied to the high resolution features derived in the first step and will lead to a high resolution LST.  
 
 ![ThermSharp_left_right.png](https://bitbucket.org/repo/LbaLA5k/images/2993587192-ThermSharp_left_right.png)
 ***Figure x Flowchart of the thermal sharpening procedure ***
