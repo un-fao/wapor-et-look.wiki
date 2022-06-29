@@ -49,13 +49,15 @@ This document provides a detailed description of the processing chain applied fo
 •	Tenacity factor in soil moisture stress calculations can be adjusted (implementation depending on testing)   
 
 ## Acknowledgements
-[FAO](https://www.fao.org), in partnership with and with funding from the Government of the Netherlands, is currently implementing the second phase of the WaPOR programme to monitor and improve the use of water in agricultural production. This document is part of the second phase of the programme: the further improvement of the operational methodology to produce an open-access database to monitor land and water productivity (version 3).  
+[FAO](https://www.fao.org), in partnership with and with funding from the Government of the Netherlands, is currently implementing the second phase of the WaPOR programme to monitor and improve water productivity in agriculture. This document is part of the second phase of the programme: the further improvement of the operational methodology to produce an open-access database to monitor land and water productivity (version 3 of the WaPOR database).  
 
-The original methodology was developed by the FRAME  consortium, consisting of [eLEAF](https://eleaf.com/), [VITO](https://vito.be), [ITC](https://www.itc.nl/), [University of Twente](https://www.utwente.nl/) and [Waterwatch foundation](https://waterwatchfoundation.com/), commissioned by and in partnership with the [Land and Water Division of FAO](https://www.fao.org/land-water). Version 3 was developed by the LTA  consortium [eLEAF](https://eleaf.com/) and [VITO](https://vito.be).   
+The original methodology was developed by the FRAME  consortium, consisting of [eLEAF](https://eleaf.com/), [VITO](https://vito.be), [ITC](https://www.itc.nl/), [University of Twente](https://www.utwente.nl/) and [Waterwatch foundation](https://waterwatchfoundation.com/), commissioned by and in partnership with the [Land and Water Division of FAO](https://www.fao.org/land-water). The publication describing Version 2 of the methodology is available [here](https://www.fao.org/3/ca9894en/CA9894EN.pdf).  
 
-Substantial contributions to the eventual methodology were provided during the first Methodology Review workshop, held in FAO Headquarters in October 2016 and during the second beta methodology review workshop, in January 2018. Participants in these workshops were: Henk Pelgrum, Karin Viergever, Pauline Jaquot, Maurits Voogt and Steven Wonink (eLEAF), Sergio Bogazzi, Amy Davidson, Jippe Hoogeveen, Michela Marinelli, Karl Morteo, Livia Peiser, Pasquale Steduto, Erik Van Ingen (FAO), Megan Blatchford, Chris Mannaerts, Sammy Muchiri Njuki, Hamideh Nouri, Zeng Yijan (ITC), Lisa-Maria Rebelo (IWMI), Job Kleijn (Ministry of Foreign Affairs, the Netherlands), Wim Bastiaanssen, Gonzalo Espinoza, Marloes Mul and Jonna Van Opstal (UNESCO-IHE), Herman Eerens, Sven Gilliams, Laurent Tits (VITO) and Koen Verberne (Waterwatch foundation).   
+Version 3 was developed in the framework of a Long Term Agreement with FAO consortium members  [eLEAF](https://eleaf.com/) and [VITO](https://vito.be).   
 
-FAO also received feedback from several users. Furthermore, two quality assessments were executed, one by ITC-UTwente (FAO, 2020) and one by IHE Delft (FAO, 2019).  
+Substantial contributions to the methodology updates were provided during several methodology review meetings by experts including from the [FAO](https://www.fao.org), IHE Delft, IWMI, ITC-UTwente, eLEAF and VITO.   
+
+FAO also received feedback from several users of WaPOR database in project countries. Furthermore, two quality assessments were executed, one by ITC-UTwente ([FAO, 2020](https://www.fao.org/3/cb2208en/cb2208en.pdf)) and one by IHE Delft ([FAO, 2019](https://www.fao.org/3/ca4895en/CA4895EN.pdf)).  
 
 # Table of Content  
 ## [Getting Started](./Getting_Started)   
