@@ -119,8 +119,8 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 
 |(Intermediate) data component | Functions | Module |
 |--|--|--|
-|1 Air density | Air_Temperature_kelvin_inst<br>Vapour_pressure_from_dewpoint_inst<br>Moist_air_density_inst<br>Dry_air_density_inst<br>Air_density_inst | [Meteo](../../src/master/ETLook/meteo.py) |
-|2 Atmospheric emissivity |Vapour_pressure_from_dewpoint_inst<br>Air_Temperature_kelvin_inst | [Meteo](../../src/master/ETLook/meteo.py) |
+|1 Air density | Air_Temperature_kelvin_inst<br>Vapour_pressure_from_specific_humidity_inst<br>Vapour_pressure_from_dewpoint_inst<br>Moist_air_density_inst<br>Dry_air_density_inst<br>Air_density_inst | [Meteo](../../src/master/ETLook/meteo.py) |
+|2 Atmospheric emissivity | Vapour_pressure_from_specific_humidity_inst<br>Vapour_pressure_from_dewpoint_inst<br>Air_Temperature_kelvin_inst | [Meteo](../../src/master/ETLook/meteo.py) |
 |2 Atmospheric emissivity | Atmospheric_emissivity_inst | [Soil Moisture](../../src/master/ETLook/soil_moisture.py) |
 |3 Bare soil maximum temperature | Air_Temperature_kelvin_inst | [Meteo](../../src/master/ETLook/meteo.py) |
 |3 Bare soil maximum temperature | wind_speed_blending_height_bare<br>net_radiation_bare<br>friction_velocity_bare_inst<br>sensible_heat_flux_bare<br>monin_obukhov_length_bare<br>wind_speed_soil_inst<br>maximum_temperature_bare<br>aerodynamical_resistance_free_convection_bare<br>aerodynamical_resistance_forced_convection_soil<br>aerodynamical_resistance_forced_convection_bare  | [Soil Moisture](../../src/master/ETLook/soil_moisture.py)|
@@ -130,8 +130,12 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 |5 Soil moisture | vegetation_cover | [Leaf](../../src/master/ETLook/leaf.py)|
 |5 Soil moisture | wet_bulb_temperature_inst<br>minimum_temperature<br>maximum_temperature<br>soil_moisture_from_maximum_temperature | [Soil Moisture](../../src/master/ETLook/soil_moisture.py)|
 
-#### Air density  
-![instantaneous_air_density.png](https://bitbucket.org/repo/LbaLA5k/images/3512591375-instantaneous_air_density.png)   
+#### Air density (NRT processing, using GEOS-5)  
+![instantaneous_air_density_NRT.png](https://bitbucket.org/repo/LbaLA5k/images/2578969906-instantaneous_air_density_NRT.png)  
+   
+#### Air density (final processing, using AgERA5)  
+![instantaneous_air_density_final.png](https://bitbucket.org/repo/LbaLA5k/images/1853206234-instantaneous_air_density_final.png)  
+
 #### Atmospheric emissivity  
 ![instantaneous_atmospheric_emissivity.png](https://bitbucket.org/repo/LbaLA5k/images/2417142687-instantaneous_atmospheric_emissivity.png)  
 #### Bare soil maximum temperature  
