@@ -119,8 +119,8 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 
 |(Intermediate) data component | Functions | Module |
 |--|--|--|
-|1 Air density | Air_Temperature_kelvin_inst<br>Vapour_pressure_from_specific_humidity_inst<br>Moist_air_density_inst<br>Dry_air_density_inst<br>Air_density_inst | [Meteo](../../src/master/ETLook/meteo.py) |
-|2 Atmospheric emissivity |Vapour_pressure_from_specific_humidity_inst<br>Air_Temperature_kelvin_inst | [Meteo](../../src/master/ETLook/meteo.py) |
+|1 Air density | Air_Temperature_kelvin_inst<br>Vapour_pressure_from_dewpoint_inst<br>Moist_air_density_inst<br>Dry_air_density_inst<br>Air_density_inst | [Meteo](../../src/master/ETLook/meteo.py) |
+|2 Atmospheric emissivity |Vapour_pressure_from_dewpoint_inst<br>Air_Temperature_kelvin_inst | [Meteo](../../src/master/ETLook/meteo.py) |
 |2 Atmospheric emissivity | Atmospheric_emissivity_inst | [Soil Moisture](../../src/master/ETLook/soil_moisture.py) |
 |3 Bare soil maximum temperature | Air_Temperature_kelvin_inst | [Meteo](../../src/master/ETLook/meteo.py) |
 |3 Bare soil maximum temperature | wind_speed_blending_height_bare<br>net_radiation_bare<br>friction_velocity_bare_inst<br>sensible_heat_flux_bare<br>monin_obukhov_length_bare<br>wind_speed_soil_inst<br>maximum_temperature_bare<br>aerodynamical_resistance_free_convection_bare<br>aerodynamical_resistance_forced_convection_soil<br>aerodynamical_resistance_forced_convection_bare  | [Soil Moisture](../../src/master/ETLook/soil_moisture.py)|
