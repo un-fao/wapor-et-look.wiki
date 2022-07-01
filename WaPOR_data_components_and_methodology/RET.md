@@ -61,7 +61,7 @@ Since RET is produced at a resolution of 20 km, it has limited information on sp
 ### Functions and flowcharts
 |**(Intermediate) data component**|**Functions**|**Module**|
 |--|--|--|
-|[1 Meteorological data](../Intermediate_Data_Components/Weather)|Saturated_vapour_pressure_average<br>Air_pressure_daily <br>Vapour_pressure_from_specific_humidity<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily <br>Moist_air_density_daily<br>Air_density_daily <br>Latent_heat_daily<br>Slope_saturated_vapour_pressure_daily <br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|[Meteo](../../src/master/ETLook/meteo.py)|
+|[1 Meteorological data](../Intermediate_Data_Components/Weather)|Saturated_vapour_pressure_daily<br>Air_pressure_daily <br>Vapour_pressure_from_dewpoint_daily<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily <br>Moist_air_density_daily<br>Air_density_daily<br>Latent_heat_daily<br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|[Meteo](../../src/master/ETLook/meteo.py)|  
 |2 Reference evapotranspiration|longwave_radiation_fao_etref<br>net_radiation_grass|[Radiation](../../src/master/ETLook/radiation.py)|
 |2 Reference evapotranspiration|et_reference<br>et_reference_mm|[evapotranspiration](../../src/master/ETLook/evapotranspiration.py)|
 
