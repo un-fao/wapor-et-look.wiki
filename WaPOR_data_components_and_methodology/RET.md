@@ -61,12 +61,15 @@ Since RET is produced at a resolution of 20 km, it has limited information on sp
 ### Functions and flowcharts
 |**(Intermediate) data component**|**Functions**|**Module**|
 |--|--|--|
-|[1 Meteorological data](../Intermediate_Data_Components/Weather)|Saturated_vapour_pressure_daily<br>Air_pressure_daily <br>Vapour_pressure_from_dewpoint_daily<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily <br>Moist_air_density_daily<br>Air_density_daily<br>Latent_heat_daily<br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|[Meteo](../../src/master/ETLook/meteo.py)|  
+|[1 Meteorological data](../Intermediate_Data_Components/Weather)|Saturated_vapour_pressure_daily<br>Air_pressure_daily <br>Vapour_pressure_from_specific_humidity<br>Vapour_pressure_from_dewpoint_daily<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily <br>Moist_air_density_daily<br>Air_density_daily<br>Latent_heat_daily<br>Slope_saturated_vapour_pressure_daily<br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|[Meteo](../../src/master/ETLook/meteo.py)|  
 |2 Reference evapotranspiration|longwave_radiation_fao_etref<br>net_radiation_grass|[Radiation](../../src/master/ETLook/radiation.py)|
 |2 Reference evapotranspiration|et_reference<br>et_reference_mm|[evapotranspiration](../../src/master/ETLook/evapotranspiration.py)|
 
-#### Meteorological data  
-![meteo.png](https://bitbucket.org/repo/LbaLA5k/images/1610640311-meteo.png)  
+#### Meteorological data (NRT processing, using GEOS-5)  
+![meteo_NRT.png](https://bitbucket.org/repo/LbaLA5k/images/31928006-meteo_NRT.png)  
+
+#### Meteorological data (final processing, using ERA5)  
+![meteo_final.png](https://bitbucket.org/repo/LbaLA5k/images/3566949310-meteo_final.png)  
 
 #### Reference evapotranspiration  
 ![et_reference.png](https://bitbucket.org/repo/LbaLA5k/images/952200201-et_reference.png)
