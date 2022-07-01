@@ -136,11 +136,17 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 #### Air density (final processing, using AgERA5)  
 ![instantaneous_air_density_final.png](https://bitbucket.org/repo/LbaLA5k/images/1853206234-instantaneous_air_density_final.png)  
 
-#### Atmospheric emissivity  
-![instantaneous_atmospheric_emissivity.png](https://bitbucket.org/repo/LbaLA5k/images/2417142687-instantaneous_atmospheric_emissivity.png)  
+#### Atmospheric emissivity (NRT processing, using GEOS-5)  
+![instantaneous_atmospheric_emissivity_NRT.png](https://bitbucket.org/repo/LbaLA5k/images/1264071963-instantaneous_atmospheric_emissivity_NRT.png)  
+
+#### Atmospheric emissivity (final processing, using AgERA5)  
+![instantaneous_atmospheric_emissivity_final.png](https://bitbucket.org/repo/LbaLA5k/images/4178778270-instantaneous_atmospheric_emissivity_final.png)  
+
 #### Bare soil maximum temperature  
 ![L1-SoilMoisture-bare-soil_v3.png](https://bitbucket.org/repo/LbaLA5k/images/3596730138-L1-SoilMoisture-bare-soil_v3.png)  
+
 #### Full canopy maximum temperature  
 ![L1-SoilMoisture-canopy_v3.png](https://bitbucket.org/repo/LbaLA5k/images/64113398-L1-SoilMoisture-canopy_v3.png)  
+
 #### Soil moisture
 ![soil_moisture_index.png](https://bitbucket.org/repo/LbaLA5k/images/3136459908-soil_moisture_index.png)
