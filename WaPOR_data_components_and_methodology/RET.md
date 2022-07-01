@@ -66,7 +66,7 @@ Since RET is produced at a resolution of 20 km, it has limited information on sp
 |2 Reference evapotranspiration|et_reference<br>et_reference_mm|[evapotranspiration](../../src/master/ETLook/evapotranspiration.py)|
 
 #### Meteorological data  
-![et_ref_meteo.png](https://bitbucket.org/repo/LbaLA5k/images/726763417-et_ref_meteo.png)
+![meteo.png](https://bitbucket.org/repo/LbaLA5k/images/1610640311-meteo.png)  
 
 #### Reference evapotranspiration  
 ![et_reference.png](https://bitbucket.org/repo/LbaLA5k/images/952200201-et_reference.png)
