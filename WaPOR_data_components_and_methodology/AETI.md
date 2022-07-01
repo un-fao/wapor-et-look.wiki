@@ -248,8 +248,8 @@ The collection of optical satellite data can be hampered by the presence of clou
 #### Stress Factors  
 ![stress.png](https://bitbucket.org/repo/LbaLA5k/images/2867138162-stress.png)  
 
-#### Net Radiation  
-![net_radiation.png](https://bitbucket.org/repo/LbaLA5k/images/3505102129-net_radiation.png)  
+#### Net Radiation   
+![net_radiation.png](https://bitbucket.org/repo/LbaLA5k/images/2142865043-net_radiation.png)   
 
 #### Transpiration
 ![transpiration.png](https://bitbucket.org/repo/LbaLA5k/images/140091430-transpiration.png)  
