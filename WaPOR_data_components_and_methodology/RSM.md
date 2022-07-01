@@ -131,9 +131,9 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 |5 Soil moisture | wet_bulb_temperature_inst<br>minimum_temperature<br>maximum_temperature<br>soil_moisture_from_maximum_temperature | [Soil Moisture](../../src/master/ETLook/soil_moisture.py)|
 
 #### Air density  
-![instantaneous_air_density.png](https://bitbucket.org/repo/LbaLA5k/images/1766991273-instantaneous_air_density.png)  
+![instantaneous_air_density.png](https://bitbucket.org/repo/LbaLA5k/images/3512591375-instantaneous_air_density.png)   
 #### Atmospheric emissivity  
-![instantaneous_atmospheric_emissivity.png](https://bitbucket.org/repo/LbaLA5k/images/4254341230-instantaneous_atmospheric_emissivity.png)  
+![instantaneous_atmospheric_emissivity.png](https://bitbucket.org/repo/LbaLA5k/images/2417142687-instantaneous_atmospheric_emissivity.png)  
 #### Bare soil maximum temperature  
 ![L1-SoilMoisture-bare-soil_v3.png](https://bitbucket.org/repo/LbaLA5k/images/3596730138-L1-SoilMoisture-bare-soil_v3.png)  
 #### Full canopy maximum temperature  
