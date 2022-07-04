@@ -2,7 +2,7 @@
 
 ## Evapotranspiration data components: E, T and I  
 
-Evapotranspiration is the sum of the soil evaporation (E), canopy transpiration (T) and interception (I). The interception describes the rainfall intercepted by the leaves of the plants that will be directly evaporated from their surface. The Evaporation, Transpiration and Interception are limited by climate (wind speed, radiation and air temperature) and soil conditions (soil moisture content).  The sum of all three parameters i.e. the Actual Evapotranspiration and Interception (ETIa) can be used to quantify the agricultural water consumption. In combination with biomass production or yield it is possible to derive the agricultural water productivity.  
+Evapotranspiration is the sum of the soil evaporation (E), canopy transpiration (T) and interception (I). The interception describes the rainfall intercepted by the leaves of the plants that will be directly evaporated from their surface. The Evaporation, Transpiration and Interception are limited by [climate](../Intermediate_Data_Components/Weather) (wind speed, [radiation](../Intermediate_Data_Components/SolarRadiation) and air temperature) and soil conditions ([soil moisture content](../WaPOR_data_components_and_methodology/RSM)).  The sum of all three parameters i.e. the Actual Evapotranspiration and Interception (ETIa) can be used to quantify the agricultural water consumption. In combination with biomass production or yield it is possible to derive the agricultural water productivity.  
 
 ## WaPOR data components  
 The [evapotranspiration](../WaPOR_data_components_and_methodology/AETI)   data components (E, T, I) are produced using the same processing chain at all resolution levels. The data are delivered at a dekadal basis at all levels where pixel values represent the average daily E, T, I and ETIa values  for that specific dekad in mm/day. The WaPOR database also provides monthly and annual sums.  
@@ -21,7 +21,7 @@ Average daily E, T, I and ETIa values can be converted into volume for a specifi
 ### Methodology  
 The method to calculate E and T is based on the ETLook model described in Bastiaanssen et al. (2012).  It uses the Penman-Monteith (P-M) equation, adapted to remote sensing input data.  
 
-The Penman-Monteith equation (Monteith, 1965) predicts the rate of total evaporation and transpiration using commonly measured meteorological data (solar radiation, air temperature, vapour pressure and wind speed). It has become the FAO standard for calculating the actual and reference evapotranspiration. FAO irrigation and drainage paper 56 ([Allen et al., 1998](https://www.fao.org/3/X0490E/x0490e00.htm)) describes the method in detail . The reader is advised to consult this document for detailed information on the use of the P-M equation and guidelines regarding the calculation of evapotranspiration.  
+The Penman-Monteith equation (Monteith, 1965) predicts the rate of total evaporation and transpiration using commonly measured [meteorological data](../Intermediate_Data_Components/Weather) ([solar radiation](../Intermediate_Data_Components/SolarRadiation), air temperature, vapour pressure and wind speed). It has become the FAO standard for calculating the actual and reference evapotranspiration. FAO irrigation and drainage paper 56 ([Allen et al., 1998](https://www.fao.org/3/X0490E/x0490e00.htm)) describes the method in detail . The reader is advised to consult this document for detailed information on the use of the P-M equation and guidelines regarding the calculation of evapotranspiration.  
 
 The Penman-Monteith equation is also known as the combination-equation because it combines two fundamental approaches to estimate evaporation (Allen et al., 2005). These are the surface energy balance equation and the aerodynamic equation. The Penman-Monteith equation is expressed as:  
 
@@ -62,7 +62,7 @@ The main concepts of the ETLook model are illustrated in the schematic represent
 ***Figure x: Schematic diagram illustrating the main concepts of the ETLook model, where two parallel Penman-Monteith equations are solved. For transpiration the coupling with the soil is made via the subsoil or root zone soil moisture content whereas for evaporation the coupling is made via the soil moisture content of the topsoil. Interception is the process where rainfall is intercepted by the leaves and evaporates directly from the leaves using energy that is not available for transpiration.***  
 
 #### Net radiation   
-The net radiation R<sub>n</sub> represents the available energy at the earth’s surface, which can be described by the radiation balance:  
+The [net radiation R<sub>n</sub>](../Intermediate_Data_Components/SolarRadiation) represents the available energy at the earth’s surface, which can be described by the radiation balance:  
 
 ![AET4.png](https://bitbucket.org/repo/LbaLA5k/images/2537088976-AET4.png)
 
