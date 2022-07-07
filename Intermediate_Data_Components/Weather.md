@@ -25,7 +25,7 @@ These intermediate data components are not published through WaPOR.
 
 ### Methodology  
 
-For NRT processing the meteorological data is derived from GEOS-5 while for final data processing the meteorological data is derived from ERA5 (instantaneous data) and AgERA5 (daily data).   
+For NRT processing the meteorological data is derived from [GEOS-5](../Data_Sources/GEOS-5) while for final data processing the meteorological data is derived from [ERA5 (instantaneous data) and AgERA5 (daily data)](../Data_Sources/ERA5).   
 
 |Models		|Data components		|NRT processing	|Final processing|Period|
 |--		|--				|--	|--	|--|
