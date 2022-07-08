@@ -102,7 +102,7 @@ Table 3 provides an overview of the intermediate data components, the source and
 | T<sub>s</sub>    | Land Surface Temperature                          | Landsat 7 ETM+, 8 TIRS, 9 TIRS-2 | Sensor        |     |                                   | E,T,I, RSM, LST_QUAL              |
 | α<sub>0</sub>    | [Surface albedo](../Intermediate_Data_Components/ALB)                               | Landsat 7 ETM+, 8 OLI, 9 OLI-2   | Sensor        |     |                                   | E,T,I,NPP,TBP,PHE, RSM            |
 | α<sub>0</sub>    | [Surface albedo](../Intermediate_Data_Components/ALB)                                    | Sentinel-2                       | Sensor        |     | E,T,I,NPP,TBP,PHE, RSM            | E,T,I,NPP,TBP,PHE, RSM            |
-| LCC              | [Land cover](../WaPOR_data_components_and_methodology/LCC)                                        | Copernicus LCC                   | Model         |     | LCC                               |                                   |
+| LCC              | [Land cover](./WaPOR_data_components_and_methodology/LCC)                                        | Copernicus LCC                   | Model         |     | LCC                               |                                   |
 | LUE              | [Light use efficiency](../Intermediate_Data_Components/LUE)                              |                                  |               |     |                                   |                                   |
 | SMS              | [Soil moisture Stress](../WaPOR_data_components_and_methodology/RSM)                              |                                  |               |     |                                   |                                   |
 
@@ -125,7 +125,7 @@ Table 5 Overview of the modules in the repository and their functionality
  
 | Module              | Content  | Required input modules |  
 |---------------------|--------- | ---------------------- |  
-| [Biomass](../../src/master/ETLook/biomass.py)             | all functions related to the biomass production and Net Primary Production data components    | [Constants](../../src/master/ETLook/constants.py)  |  
+| [Biomass](./../src/master/ETLook/biomass.py)             | all functions related to the biomass production and Net Primary Production data components    | [Constants](../../src/master/ETLook/constants.py)  |  
 | [Clear Sky Radiation](../../src/master/ETLook/clear_sky_radiation.py) | all functions related to the calculation of (instantaneous) clear sky radation. Most of these functions are based upon Šúri et Hofierka (2004). | -                      |
 | [Constants](../../src/master/ETLook/constants.py)           | constants such as conversions and reference values                                                                                              | -                      |
 | [Evapotranspiration](../../src/master/ETLook/evapotranspiration.py)  | all functions related to the calculation of evapotranspiration                                                                                  | [Constants](../../src/master/ETLook/constants.py)              |
