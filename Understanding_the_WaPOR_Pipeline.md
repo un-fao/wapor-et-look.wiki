@@ -106,7 +106,7 @@ Table 3 provides an overview of the intermediate data components, the source and
 | LUE              | Light use efficiency                              |                                  |               |     |                                   |                                   |
 | SMS              | Soil moisture Stress                              |                                  |               |     |                                   |                                   |
 
-***Table 4 Static layers required to calculate the WaPOR data components***  
+***Table 4 [Static layers](../Intermediate_Data_Components/Statics) required to calculate the WaPOR data components***  
 
 | Term     | Static layer                     |
 |----------|----------------------------------|
@@ -125,20 +125,20 @@ Table 5 Overview of the modules in the repository and their functionality
  
 | Module              | Content  | Required input modules |  
 |---------------------|--------- | ---------------------- |  
-| Biomass             | all functions related to the biomass production and Net Primary Production data components    | Constants  |  
-| Clear Sky Radiation | all functions related to the calculation of (instantaneous) clear sky radation. Most of these functions are based upon Šúri et Hofierka (2004). | -                      |
-| Constants           | constants such as conversions and reference values                                                                                              | -                      |
-| Evapotranspiration  | all functions related to the calculation of evapotranspiration                                                                                  | Constants              |
-|                     |                                                                                                                                                 | Unstable               |
-| Leaf                | all functions related to estimating vegetation cover, these functions only work on an instantaneous basis                                       |                        |
-| Meteo               | all variables related to meteorological variables. Functions can be used for instantaneous and daily calculations                               | Constants              |
-| Neutral             | Neutral atmosphere                                                                                                                              | -                      |
-| Radiation           | All functions related to radiation                                                                                                              |                        |
-| Resistance          | calculates (atmospheric) canopy and soil resistance                                                                                             | -                      |
-| Roughness           | all functions related to surface roughness                                                                                                      | -                      |
-| Soil Moisture       | all functions related to soil moisture data components                                                                                          | Constants              |
-|                     |                                                                                                                                                 | Unstable               |
-| Solar Radiation     | All functions related to solar radiation                                                                                                        | Constants              |
-| Stress              | contains all the (plant) stress functions (radiation, moisture, temperature, vapour pressure deficit)                                           | -                      |
-| Unstable            | Unstable atmosphere                                                                                                                             | Constants              |
-| Indices             | Calculates the indices (features) for thermal sharpening                                                                                        |                        |
+| [Biomass](../../src/master/ETLook/biomass.py)             | all functions related to the biomass production and Net Primary Production data components    | [Constants](../../src/master/ETLook/constants.py)  |  
+| [Clear Sky Radiation](../../src/master/ETLook/clear_sky_radiation.py) | all functions related to the calculation of (instantaneous) clear sky radation. Most of these functions are based upon Šúri et Hofierka (2004). | -                      |
+| [Constants](../../src/master/ETLook/constants.py)           | constants such as conversions and reference values                                                                                              | -                      |
+| [Evapotranspiration](../../src/master/ETLook/evapotranspiration.py)  | all functions related to the calculation of evapotranspiration                                                                                  | [Constants](../../src/master/ETLook/constants.py)              |
+|                     |                                                                                                                                                 | [Unstable](../../src/master/ETLook/unstable.py)               |
+| [Leaf](../../src/master/ETLook/leaf.py)                | all functions related to estimating vegetation cover, these functions only work on an instantaneous basis                                       |                        |
+| [Meteo](../../src/master/ETLook/meteo.py)               | all variables related to meteorological variables. Functions can be used for instantaneous and daily calculations                               | [Constants](../../src/master/ETLook/constants.py)              |
+| [Neutral](../../src/master/ETLook/neutral.py)             | Neutral atmosphere                                                                                                                              | -                      |
+| [Radiation](../../src/master/ETLook/radiation.py)           | All functions related to radiation                                                                                                              |                        |
+| [Resistance](../../src/master/ETLook/resistance.py)          | calculates (atmospheric) canopy and soil resistance                                                                                             | -                      |
+| [Roughness](../../src/master/ETLook/roughness.py)           | all functions related to surface roughness                                                                                                      | -                      |
+| [Soil Moisture](../../src/master/ETLook/soil_moisture.py)       | all functions related to soil moisture data components                                                                                          | [Constants](../../src/master/ETLook/constants.py)              |
+|                     |                                                                                                                                                 | [Unstable](../../src/master/ETLook/unstable.py)               |
+| [Solar Radiation](../../src/master/ETLook/solar_radiation.py)     | All functions related to solar radiation                                                                                                        | [Constants](../../src/master/ETLook/constants.py)              |
+| [Stress](../../src/master/ETLook/stress.py)              | contains all the (plant) stress functions (radiation, moisture, temperature, vapour pressure deficit)                                           | -                      |
+| [Unstable](../../src/master/ETLook/unstable.py)            | Unstable atmosphere                                                                                                                             | [Constants](../../src/master/ETLook/constants.py)              |
+| [Indices](../../src/master/ETLook/indices.py)             | Calculates the indices (features) for thermal sharpening                                                                                        |                        |
