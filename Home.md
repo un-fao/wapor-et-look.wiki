@@ -31,6 +31,9 @@ This document provides a detailed description of the processing chain applied fo
   
 
 ## Release Notes  
+#### 3.0 2022/07/12
+•	Updated and added albedo weights  
+
 #### 3.0 2022/07/01
 •	Replaced figures related to meteo.py (instantaneous_air_density.png and instantaneous_atmospheric_emissivity.png in RSM, meteo.png in RET, net_radation.png in AETI  
 
