@@ -21,8 +21,7 @@ The weights used are:
 •	[Sentinel-2](../Data_Sources/Sentinel-2):  b2 * 0.171 + b3 * 0.060 + b4 * 0.334 + b8 * 0.371 + 0.018  
 •	[Landsat 5](../Data_Sources/Landsat):  b1 * 0.116 + b2 * 0.010 + b3 * 0.364 + b4 * 0.360 + 0.032  
 •	[Landsat 7](../Data_Sources/Landsat): b1 * 0.085 + b2 * 0.057 + b3 * 0.349 + b4 * 0.359 + 0.033  
-•	[Landsat 8](../Data_Sources/Landsat): b2 * 0.142 + b3 * 0.113 + b4 * 0.321 + b5 * 0.364 + 0.018  
-•	[Landsat 9](../Data_Sources/Landsat): b2 * 0.140 + b3 * 0.114 + b4 * 0.322 + b5 * 0.364 + 0.018 
+•	[Landsat 8 and 9](../Data_Sources/Landsat): b2 * 0.141 + b3 * 0.114 + b4 * 0.322 + b5 * 0.364 + 0.018  
 
 ### Processing approach  
 #### Level 2 processing  
