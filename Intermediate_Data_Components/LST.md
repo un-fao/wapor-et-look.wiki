@@ -22,7 +22,7 @@ The following section will describe the different steps of the algorithm to go f
 
 First step entails the resampling of the high resolution features to the same resolution as the LST data. Any high resolution dataset can be taken as input for the high resolution features. These include the raw reflectance’s in the optical and shortwave infrared, but also indices derived from these reflectance (vegetation indices, drought indices etcetera) and information derived from high resolution elevation maps. For every resampled pixel the coefficient of variance is calculated.  
 
-![LST1_s.png](https://bitbucket.org/repo/Lbe5nML/images/3337952551-LST1_s.png)  
+![LST1.png](https://bitbucket.org/repo/LbaLA5k/images/2588483665-LST1.png)
 
 Where cv is the coefficient of variance and n is the number of features used for the regression and σi is the standard deviation of the feature and μi is the mean of the feature.  
 
@@ -32,12 +32,13 @@ Regression trees are then modelled using the training data. This is done for the
 
 The results of the global and local regression are combined based on residuals. The residuals are based on a comparison between the original coarse resolution LST and the modelled LST at the same resolution by using the regression. This analysis provides weighing coefficient which are used in the final regression result.  
 
-![LST2  ](https://bitbucket.org/repo/Lbe5nML/images/2554150593-LST2.png)
+![LST2.png](https://bitbucket.org/repo/LbaLA5k/images/1846062882-LST2.png)
 
 Where p is the result of the overall regression and pi is the result of the local/global regression and w<s>i,c</s> is the weights attributed to the local and global regression.  
 
 The weights are calculated as:  
-![LST3  ](https://bitbucket.org/repo/Lbe5nML/images/547970963-LST3.png)
+
+![LST3.png](https://bitbucket.org/repo/LbaLA5k/images/941374827-LST3.png)
 
 The prediction (local or global) with the smaller residual r at a given coarse resolution pixel represents a better prediction and thus is weighted higher using the reversed squared residual.  
 
