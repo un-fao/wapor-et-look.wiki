@@ -94,12 +94,13 @@ The Land Surface Temperature (LST) at level 2 is obtained from the [VIIRS](../Da
 
 The surface emissivity accounts for the fact that the land surface is not a perfect black body (where the surface emissivity would be equal to 1). Surface emissivity may range from 0.9 for bare soils to close to 1 for vegetation. Emissivity is estimated using the simplified Normalised Difference Vegetation Index (NDVI) thresholds method  (SNDVI<sup>THM</sup>) developed by Sobrino and Raissouni (2000).  
  
-First the fractional vegetation cover (FVC) is  calculated from the NDVI: 
+First the fractional vegetation cover (FVC) is  calculated from the NDVI:  
+ 
 ![LST1a.png](https://bitbucket.org/repo/LbaLA5k/images/2825906096-LST1a.png)  
 
 The SNDVI<sup>THM</sup> method uses NDVI thresholds to distinguish between soil pixels and pixels of full vegetation. For soil pixels it is assumed that the emissivity is equal to soil emissivity, estimated at 0.97. For full vegetation pixels the emissivity is equal to vegetation emissivity, estimated at 0.985.  For those pixels composed of soil and vegetation (mixed pixels) the emissivity is calculated using the soil and vegetation emissivity and the fractional vegetation cover FVC:   
-![LST1b.png](https://bitbucket.org/repo/LbaLA5k/images/266652603-LST1b.png)  
 
+![LST1b.png](https://bitbucket.org/repo/LbaLA5k/images/266652603-LST1b.png)  
 
 LST data at Level 3 is obtained from [Landsat](../Data_Sources/Landsat) which has fewer observations than VIIRS but a higher spatial resolution (100m). In case no Landsat LST data is available, VIIRS LST is used in combination with thermal sharpening. Rather than make a composite LST dataset, instantaneous soil moisture is calculated for the dates that LST observations are available and the relative soil moisture content data is then temporally interpolated with a Savitzky–Golay filter (Chen et al, 2004). Remaining large temporal data gaps due to cloud cover are filled with Level 2 relative soil moisture content data.  
 
