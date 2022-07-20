@@ -108,6 +108,8 @@ Schlesinger, W.H. 1991. Biogeochemistry, an Analysis of Global Change. New York,
 
 Smith, J. H., Stehman, S. V., Wickham, J. D., & Yang, L. (2003). Effects of landscape characteristics on land-cover class accuracy. Remote Sensing of Environment, 84(3), 342-349.  
 
+Sobrino, J. A., Jiménez-Muñoz, J. C., Soria, G., Romaguera Albentosa, M., Guanter, L., Moreno, J., Plaza, A., & Martinez, P. (2008). Land surface emissivity retrieval from different VNIR and TIR sensors. IEEE transactions on geoscience and remote sensing, 46(2), 316-327. https://doi.org/10.1109/TGRS.2007.904834  
+
 Steduto, P., Hsiao, T. C., Fereres, E., & Raes, D. (2012). I&D Paper 66 Crop yield response to water. Roma: FAO.  
 
 Stewart, J. B. (1988). Modelling surface conductance of pine forest. Agricultural and Forest meteorology, 43(1), 19-35.  
