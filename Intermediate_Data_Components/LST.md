@@ -92,7 +92,7 @@ After evaluating the features with some example datasets, a limited set of featu
 
 The Land Surface Temperature (LST) at level 2 is obtained from the [VIIRS](../Data_Sources/VIIRS) Brightness Temperature layer (band I5). VIIRS has a spatial resolution of 375m and is therefore resampled to 100m using a thermal sharpening approach that uses [Sentinel-2](../Data_Sources/Sentinel-2) features and [digital elevation model (DEM)](../Data_Sources/CopernicusDEM) features to improve the spatial resolution. Brightness temperature is converted to land surface temperature using the surface emissivity. 
 
-The surface emissivity accounts for the fact that the land surface is not a perfect black body (where the surface emissivity would be equal to 1). Surface emissivity may range from 0.9 for bare soils to close to 1 for vegetation. Emissivity is estimated using the simplified Normalised Difference Vegetation Index (NDVI) thresholds method  (SNDVI<sup>THM</sup>) developed by Sobrino and Raissouni (2000).  
+The surface emissivity accounts for the fact that the land surface is not a perfect black body (where the surface emissivity would be equal to 1). Surface emissivity may range from 0.9 for bare soils to close to 1 for vegetation. Emissivity is estimated using the simplified Normalised Difference Vegetation Index (NDVI) thresholds method  (SNDVI<sup>THM</sup>) developed by Sobrino et al (2008).  
  
 First the fractional vegetation cover (FVC) is  calculated from the NDVI:  
  
