@@ -23,7 +23,7 @@ First the fractional vegetation cover (FVC) is  calculated from the NDVI:
  
 ![LST1a.png](https://bitbucket.org/repo/LbaLA5k/images/2825906096-LST1a.png)  
 
-The SNDVI<sup>THM</sup> method uses NDVI thresholds to distinguish between soil pixels and pixels of full vegetation. For soil pixels it is assumed that the emissivity is equal to soil emissivity, estimated at 0.97. For full vegetation pixels the emissivity is equal to vegetation emissivity, estimated at 0.985.  For those pixels composed of soil and vegetation (mixed pixels) the emissivity is calculated using the soil and vegetation emissivity and the fractional vegetation cover FVC:   
+The SNDVI<sup>THM</sup> method uses NDVI thresholds to distinguish between soil pixels (NDVI < 0.2) and pixels of full vegetation (NDVI > 0.5). For soil pixels it is assumed that the emissivity is equal to soil emissivity, estimated at 0.97. For full vegetation pixels the emissivity is equal to vegetation emissivity, estimated at 0.985.  For those pixels composed of soil and vegetation (mixed pixels) the emissivity is calculated using the soil and vegetation emissivity and the fractional vegetation cover FVC:   
 
 ![LST1b.png](https://bitbucket.org/repo/LbaLA5k/images/266652603-LST1b.png)  
 
