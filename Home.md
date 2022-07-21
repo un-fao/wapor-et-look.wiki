@@ -32,7 +32,7 @@ This document provides a detailed description of the processing chain applied fo
 
 ## Release Notes  
 #### 3.0 2022/07/20
-•	Emissivity estimates added to LST
+•	Emissivity estimates added to VIIRS
 
 #### 3.0 2022/07/12
 •	Updated and added albedo weights  
