@@ -15,7 +15,7 @@ Albedo is produced at both levels with a dekadal temporal resolution. They are n
 | Surface Albedo  | -    | 0 - 1 | Used as input to produce E and T | Dekadal             |
 
 ### Methodology  
-The conversion from narrowband to broadband albedo is done using predefined weights for each sensor, similar to the approach described by Liang et al (1999). For the calculation of the albedo a specific weight wi is assigned to each available spectral band i. These weights compensate for the uneven distribution of the incoming solar radiation over the spectrum. The final albedo is thus computed as ∑w<sub>j</sub>•r<sub>i</sub> (summation over the i bands), with ri and wi the spectral reflectance and weight of the i-th band. ∑wi = 1. 
+The conversion from narrowband to broadband albedo is done using predefined weights for each sensor, similar to the approach described by Liang et al (1999). For the calculation of the albedo a specific weight wi is assigned to each available spectral band i. These weights compensate for the uneven distribution of the incoming solar radiation over the spectrum. The final albedo is thus computed as ∑w<sub>j</sub>•r<sub>i</sub> (summation over the i bands), with ri and wi the spectral reflectance and weight of the i-th band. . 
 
 The weights used are:   
 •	[Sentinel-2](../Data_Sources/Sentinel-2):  b2 * 0.171 + b3 * 0.060 + b4 * 0.334 + b8 * 0.371 + 0.018  
