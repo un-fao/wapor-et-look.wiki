@@ -25,7 +25,7 @@ This document provides a detailed description of the processing chain applied fo
 [Sentinel-2](./Data_Sources/Sentinel-2), [Sentinel-3](./Data_Sources/Sentinel-3) and [VIIRS](./Data_Sources/VIIRS)  
 
 **[WaPOR data components and methodology](./WaPOR_data_components_and_methodology)** described in more detail and also includes the underlying methodology as well as the scripts used: [Evapotranspiration (AETI)](./WaPOR_data_components_and_methodology/AETI)), [Land Cover Classification (LCC)](./WaPOR_data_components_and_methodology/LCC), [Net Primary Productivity (NPP)](./WaPOR_data_components_and_methodology/NPP), [Precipitation (PCP)](./WaPOR_data_components_and_methodology/PCP), [Phenology (PHE)](./WaPOR_data_components_and_methodology/PHE)
-[Quality layers (QUAL)](./WaPOR_data_components_and_methodology/QUAL), [Relative Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET), [Soil moisture (RSM)](./WaPOR_data_components_and_methodology/RSM), [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP) and [Water Productivity (WP)](./WaPOR_data_components_and_methodology/WP)  
+[Quality layers (QUAL)](./WaPOR_data_components_and_methodology/QUAL), [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET), [Soil moisture (RSM)](./WaPOR_data_components_and_methodology/RSM), [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP) and [Water Productivity (WP)](./WaPOR_data_components_and_methodology/WP)  
 
 **[References](./References)** provides all literature references    
   
