@@ -13,12 +13,12 @@ The [Copernicus DEM](../Data_Sources/CopernicusDEM) is used to generate informat
 
 ***Table 13:  Overview of the intermediate data components related to elevation***  
 
-|Data component	|Unit	|Range	|Use	|Temporal resolution|
-|--|--|--|--|--|
-|Elevation	|M	|	|Used to correct for meteorological effects in mountainous areas, and to retrieve surface characteristics|	Static|
-|Slope	Rad	|0-π	||Used to calculate local solar radiation	|Static|
-|Aspect	Rad	|0-2π	||Used to calculate local solar radiation	|Static|
-|Latitude, Longitude	||rad	|Used for radiation calculations	|Static|
+|Data component	        |Unit	|Range	|Use	                                                                                                    |Temporal resolution|
+|--                     |--     |--     |--                                                                                                         |--                 |
+|Elevation	            |M	    |	    |Used to correct for meteorological effects in mountainous areas, and to retrieve surface characteristics   | Static            |
+|Slope	Rad	            |0-π	|       |Used to calculate local solar radiation	                                                                | Static            |
+|Aspect	Rad	            |0-2π	|       |Used to calculate local solar radiation	                                                                | Static            |
+|Latitude, Longitude	|rad    |	    |Used for radiation calculations	                                                                        | Static            |
 
 The previous WaPOR versions used the digital elevation model (DEM) created by the Shuttle Radar Topography Mission (SRTM) at a resolution of 90m. For version 3 the [Copernicus DEM](../Data_Sources/CopernicusDEM) GLO-30 (level 3) and GLO-90 (level 2) collections are used.  
 
@@ -28,8 +28,8 @@ ETLook uses the following spatially varying, temporally static global maps:
 |--|--|--|
 |lwoffset	|[Longwave radiation offset](https://www.fao.org/aquastat/py-wapor/et_look_rsts/radiation.html#pywapor.et_look_v2.radiation.longwave_radiation_fao)|Variable in FAO-56. Globally calibrated parameter, calibration updated with ERA5 for version 3|
 |lwslope	|[Longwave radiation slope](https://www.fao.org/aquastat/py-wapor/et_look_rsts/radiation.html#pywapor.et_look_v2.radiation.longwave_radiation_fao) |Variable in FAO-56. Globally calibrated parameter, calibration updated with ERA5 for version 3|
-|r0_bare	|[Soil moisture calculation](https://www.fao.org/aquastat/py-wapor/et_look_rsts/soil_moisture.html#pywapor.et_look_v2.soil_moisture.net_radiation_bare) |In the original Yang paper this is a constant. For WaPOR this has been calculated as the albedo value which coincides with the lowest NDVI value for the period of 2009-2019.|
-|r0_full	|[Soil moisture calculation](https://www.fao.org/aquastat/py-wapor/et_look_rsts/soil_moisture.html#pywapor.et_look_v2.soil_moisture.net_radiation_full) |In the original Yang paper this is a constant. For WaPOR this has been calculated as the albedo value which coincides with the highest NDVI value for the period of 2009-2019.|
+|r0_bare	|[Soil moisture calculation](https://www.fao.org/aquastat/py-wapor/et_look_rsts/soil_moisture.html#pywapor.et_look_v2.soil_moisture.net_radiation_bare) |In the original Yang paper this is a constant. For WaPOR this has been calculated as the albedo value which coincides with the lowest NDVI value for the period of 2018-2022 (using Sentinel-2 for L2 and L3, and VIIRS for L1).|
+|r0_full	|[Soil moisture calculation](https://www.fao.org/aquastat/py-wapor/et_look_rsts/soil_moisture.html#pywapor.et_look_v2.soil_moisture.net_radiation_full) |In the original Yang paper this is a constant. For WaPOR this has been calculated as the albedo value which coincides with the highest NDVI value for the period of 2018-2022 (using Sentinel-2 for L2 and L3, and VIIRS for L1).|
 |rn_offset	|[Soil heat water storage](https://www.fao.org/aquastat/py-wapor/et_look_rsts/radiation.html#pywapor.et_look_v2.radiation.soil_heat_flux)|Relationship is based on MERRA data of net radiation. It makes sure that the yearly soil heat water storage is equal to zero. |
 |rn_slope	|[Soil heat water storage](https://www.fao.org/aquastat/py-wapor/et_look_rsts/radiation.html#pywapor.et_look_v2.radiation.soil_heat_flux) |Relationship is based on MERRA data of net radiation. It makes sure that the yearly soil heat water storage is equal to zero.|
 |rs_min	|[Bulk stomatal resistance](https://www.fao.org/aquastat/py-wapor/et_look_rsts/resistance.html#pywapor.et_look_v2.resistance.atmospheric_canopy_resistance) |Values are attributed to land cover.|

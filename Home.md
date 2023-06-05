@@ -21,16 +21,35 @@ This document provides a detailed description of the processing chain applied fo
 **[Intermediate data components](./Intermediate_Data_Components)** for detailed documentation on [Albedo](./Intermediate_Data_Components/ALB), [fAPAR](./Intermediate_Data_Components/fAPAR), [Land Surface Temperature](./Intermediate_Data_Components/LST), [Light Use Efficiency (LUE)](./Intermediate_Data_Components/LUE), [NDVI ](./Intermediate_Data_Components/NDVI )
 [Precipitation](./Intermediate_Data_Components/Precipitation), [Solar radiation](./Intermediate_Data_Components/SolarRadiation), [Statics](./Intermediate_Data_Components/Statics) and [Weather data](./Intermediate_Data_Components/Weather)   
  
-**[Data Sources](./Data_Sources)** for an overview of all input data (both model and sensor data) used to produce the (intermediate) data components: [CERES](./Data_Sources/CERES), [CHIRPS](./Data_Sources/CHIRPS), [Copernicus DEM](./Data_Sources/CopernicusDEM), [(Ag)ERA5](./Data_Sources/ERA5), [FengYun](./Data_Sources/FengYun), [GEOS-5](./Data_Sources/GEOS-5), [MSG](./Data_Sources/MSG), [Landsat](./Data_Sources/Landsat), 
-[Sentinel-2](./Data_Sources/Sentinel-2), [Sentinel-3](./Data_Sources/Sentinel-3) and [VIIRS](./Data_Sources/VIIRS)  
+**[Data Sources](./Data_Sources)** for an overview of all input data (both model and sensor data) used to produce the (intermediate) data components: [CHIRPS](./Data_Sources/CHIRPS), [Copernicus DEM](./Data_Sources/CopernicusDEM), [WorldCover Land Cover](./WorldCover), [(Ag)ERA5](./Data_Sources/ERA5), [GEOS-5](./Data_Sources/GEOS-5), [MSG](./Data_Sources/MSG), [Landsat](./Data_Sources/Landsat), [Sentinel-2](./Data_Sources/Sentinel-2), and [VIIRS](./Data_Sources/VIIRS)  
 
-**[WaPOR data components and methodology](./WaPOR_data_components_and_methodology)** described in more detail and also includes the underlying methodology as well as the scripts used: [Evapotranspiration (AETI)](./WaPOR_data_components_and_methodology/AETI)), [Land Cover Classification (LCC)](./WaPOR_data_components_and_methodology/LCC), [Net Primary Productivity (NPP)](./WaPOR_data_components_and_methodology/NPP), [Precipitation (PCP)](./WaPOR_data_components_and_methodology/PCP), [Phenology (PHE)](./WaPOR_data_components_and_methodology/PHE)
-[Quality layers (QUAL)](./WaPOR_data_components_and_methodology/QUAL), [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET), [Soil moisture (RSM)](./WaPOR_data_components_and_methodology/RSM), [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP) and [Water Productivity (WP)](./WaPOR_data_components_and_methodology/WP)  
+**[WaPOR data components and methodology](./WaPOR_data_components_and_methodology)** described in more detail and also includes the underlying methodology as well as the scripts used: [Evapotranspiration (AETI)](./WaPOR_data_components_and_methodology/AETI)),  [Net Primary Productivity (NPP)](./WaPOR_data_components_and_methodology/NPP), [Precipitation (PCP)](./WaPOR_data_components_and_methodology/PCP), [Quality layers (QUAL)](./WaPOR_data_components_and_methodology/QUAL), [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET), [Soil moisture (RSM)](./WaPOR_data_components_and_methodology/RSM), [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP) and [Water Productivity (WP)](./WaPOR_data_components_and_methodology/WP)  
 
 **[References](./References)** provides all literature references    
   
 
 ## Release Notes  
+#### 3.0 2023/06/05
+•	Remove CERES as input   
+•	Remove Fengyun as input   
+•	Updated description of (Ag)ERA5  
+•	Updated sourcing link and description of GEOS-5  
+•	Updated sourcing of MSG 
+•	Updated preprocessing of Landsat (cloud masking)
+•	Updated preprocessing of Sentinel-2 (preparation of thermal sharpening inputs)
+•	Added reference to Kappa Mask in Sentinel-2 description
+•	Added description of VIIRS for L1 Albedo and NDVI
+•	Added description on atmospheric correction of VIIRS brightness temperature   
+•	Replace land cover map inputs (World Cover)
+•	Updated values for minimum stomatal resistance and maximum obstacle height (World Cover))
+•	Updated thermal sharpening description
+•	Added information on Light Use Efficiency correction
+•	Updated smoothening procedure albedo   
+•	Updated Light Use Efficiency section due to new land cover inputs 
+•	Updated smoothening procedure NDVI  
+•	Updated description of R0_bare and R0_full in Statics  
+•	Quality layer units changed to dekads
+
 #### 3.0 2022/07/20
 •	Emissivity estimates added to VIIRS
 

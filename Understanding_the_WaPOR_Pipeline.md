@@ -5,29 +5,31 @@
 Each dataset (also called ‘level’) is defined by a unique region of interest and a specific spatial resolution. Table 1 specifies the resolution and area covered by the different levels.  
  
 The main differences (besides the changes in inputs and methodology) between version 2 and version 3 are:  
-- Level 1 data components (E, T, I, NPP, TBP) were discontinued in version 3 except for RET (20km) and PCP (5km).  
-- Level 2 data expanded to the L1 extent  
-- Soil moisture added as data component
+- Level 1 data expanded to global coverage   
+- Level 2 data expanded to the original L1 extent (Africa and the Near East)  
+- [Soil moisture](/Intermediate_Data_Components/RSM) was added as data component
 
 ***Table 1: Spatial resolution and Regions of Interest of the different datasets (levels)***  
 
-| Dataset | Resolution           | Region of Interest                                                                                                                                   |
-|---------|----------------------|--------------------------------------|  
-| Level 1 | 5-20 km              | Africa and Near East and Sri Lanka   |
-| Level 2 | ~100m   (0.000977°)  | Africa and Near East and Sri Lanka   |
-| Level 3 | ~30m                 | Irrigation schemes and rainfed areas in Egypt, Ethiopia (2 areas), Mali, Lebanon, Kenya, Mozambique, Sudan, Rwanda (3 areas), Senegal and Sri Lanka |  
+| Dataset       | Resolution      | Region of Interest                   |
+|---------      |-----------------|--------------------------------------|  
+| Level 1 RET   | 5 km            | Global (from 50 degrees South to 80 degrees North)    |
+| Level 1 PCP   | 20 km           | Global (from 50 degrees South to 50 degrees North)    |
+| Level 1       | 300m            | Global (from 50 degrees South to 80 degrees North)   |
+| Level 2       | 100m            | Africa and Near East and Sri Lanka   |
+| Level 3       | 20m             | Selected irrigation schemes and rainfed areas  |  
+* Current L3 areas are located in Egypt, Ethiopia (2 areas), Iraq, Jordan (1 areas), Libya (3 areas), Lebanon, Kenya, Mali, Mozambique, Sudan, Rwanda (3 areas), Senegal, Tunesia (2 areas) and Sri Lanka*
 
-
-The pixel resolutions (in m) for level 2 shown in Table 1 are approximate values. The L1 and L2 data is delivered in a geographic coordinate system that measures coordinates in latitude and longitude. The pixel size of L2 is 0.000977 degrees (2^-10 pixels per degree) and will, when expressed in meters, vary with latitude. The resolution remains the same when expressed in degrees, regardless of latitude. Pixels align with the degrees. A 0.05 degree buffer is applied for boundaries with water and a 0.10 degree buffer is applied for land boundaries. L3 data is in Universal Transverse Mercator (UTM) projection with a 30m pixel size.  
+All data is provided in Universal Transverse Mercator (UTM) projection to ensure optimal spatial resolution.    
 
 ## WaPOR data components  
 
-Table 2 lists the data components available in the WaPOR database. Most data components ([Water Productivity](./WaPOR_data_components_and_methodology/WP), [Evaporation, Transpiration, Interception](./WaPOR_data_components_and_methodology/AETI), [Net Primary Productivity](./WaPOR_data_components_and_methodology/NPP), [Total biomass production](./WaPOR_data_components_and_methodology/TBP), [Soil Moisture](./WaPOR_data_components_and_methodology/RSM), [Phenology](./WaPOR_data_components_and_methodology/PHE), [Land Cover Classification](./WaPOR_data_components_and_methodology/LCC), and the [quality layers](](./WaPOR_data_components_and_methodology/CUAL)) are produced at both 30m (L3) and 100m (L2). At L1 the [Reference Evapotranspiration](./WaPOR_data_components_and_methodology/RET) and [Precipitation](./WaPOR_data_components_and_methodology/PCP) have a much lower spatial resolution than the other data components and are both produced daily. Additional quality data layers can be applied by the user to add value to the WaPOR data components, or to inform the user about the quality of input data.   
+Table 2 lists the data components available in the WaPOR database. Most data components ([Water Productivity](./WaPOR_data_components_and_methodology/WP), [Evaporation, Transpiration, Interception](./WaPOR_data_components_and_methodology/AETI), [Net Primary Productivity](./WaPOR_data_components_and_methodology/NPP), [Total biomass production](./WaPOR_data_components_and_methodology/TBP), [Soil Moisture](./WaPOR_data_components_and_methodology/RSM), [Phenology](./WaPOR_data_components_and_methodology/PHE), [Land Cover Classification](./WaPOR_data_components_and_methodology/LCC), and the [quality layers](](./WaPOR_data_components_and_methodology/CUAL)) are produced at both 20m (L3), 100m (L2) and 300m (L1). At L1 the [Reference Evapotranspiration](./WaPOR_data_components_and_methodology/RET) and [Precipitation](./WaPOR_data_components_and_methodology/PCP) have a lower spatial resolution than the other data components and are produced daily. Additional quality data layers can be applied by the user to add value to the WaPOR data components, or to inform the user about the quality of input data.   
 
 ***Table 2: Overview of the WaPOR data components available in version 3, per Level, with temporal (24=daily, D=decadal, M=monthly, s=seasonal, A=annual) and spatial resolutions specified*** 
 
-| Data components                                   | Level1 1 (~5-20km) | Level 2 (~100m) | Level 3 (~30m) |
-|---------------------------------------------------|--------------------|-----------------|----------------|
+| Data components                                                                                   | Level1 1 (300mm)   | Level 2 (100m) | Level 3 (20m) |
+|---------------------------------------------------                                                |--------------------|-----------------|----------------|
 | [Gross Biomass Water Productivity (GBWP)](./WaPOR_data_components_and_methodology/WP)             |                    | S               | S              |
 | [Evaporation (E)](./WaPOR_data_components_and_methodology/AETI)                                   |                    | D - A           | D - A          |
 | [Transpiration (T)](./WaPOR_data_components_and_methodology/AETI)                                 |                    | D – A           | D – A          |
@@ -39,11 +41,9 @@ Table 2 lists the data components available in the WaPOR database. Most data com
 | [Phenology](./WaPOR_data_components_and_methodology/PHE)                                          |                    | S               | S              |
 | [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET)                 | 24 – D – M – Y     |                 |                |
 | [Precipitation](./WaPOR_data_components_and_methodology/PCP)                                      | 24 – D – M - Y     |                 |                |
-| [Land cover  classification](./WaPOR_data_components_and_methodology/LCC)                         |                    | A               | D              |
 | [Quality of NDVI](./WaPOR_data_components_and_methodology/QUAL)                                   |                    | D               | D              |
 | [Quality of NDVI long term](./WaPOR_data_components_and_methodology/QUAL)                         |                    | 1x              | 1x             |
 | [Quality of LST](./WaPOR_data_components_and_methodology/QUAL)                                    |                    | D               |                |
-| [Quality of LCC](./WaPOR_data_components_and_methodology/QUAL)                                    |                    |                 | S              |
 
 ## Technical approach  
 

@@ -6,30 +6,23 @@ The Normalized Difference Vegetation Index (NDVI) correlates well with the amoun
 
 ### WaPOR application  
 
-Dekadal NDVI composites are produced and used internally as input for the computation of various data components, such as [fAPAR](../Intermediate_Data_Components/fAPAR), [E and T](../WaPOR_data_components_and_methodology/AETI). Furthermore it is used to characterize the temporal dynamics of vegetation conditions and hence to define the [start and end of a growing season](../WaPOR_data_components_and_methodology/PHE). NDVI can be derived from any sensor/platform that provides red and near infrared reflectances. For WaPOR version 3 NDVI is primarily based on [Sentinel-2](../Data_Sources/Sentinel-2) and [Landsat](../Data_Sources/Landsat).  
+Dekadal NDVI composites are produced and used internally as input for the computation of various data components, such as [fAPAR](../Intermediate_Data_Components/fAPAR), [E and T](../WaPOR_data_components_and_methodology/AETI). Furthermore it is used to characterize the temporal dynamics of vegetation conditions and hence to define the [start and end of a growing season](../WaPOR_data_components_and_methodology/PHE). NDVI can be derived from any sensor/platform that provides red and near infrared reflectances. For WaPOR version 3 NDVI is primarily based on [VIIRS](../Data_Sources/VIIRS), [Sentinel-2](../Data_Sources/Sentinel-2) and [Landsat](../Data_Sources/Landsat).  
 
 ***Table 10:  Overview of NDVI intermediate data component (see also the chapter on quality layers)***  
 
 |Data component	|Unit	|Range	|Use	|Temporal resolution|
 |--|--|--|--|--|
-|NDVI 	|-	|-1 to 1	|Measure of greenness of vegetation|dekadal|
+|NDVI 	|-	|-1 to 1	|Measure of greenness of vegetation|Daily|
 
 ### Methodology  
 NDVI is based on the spectral reflectance of the red and near-infrared wavelengths. It is calculated as follows:  
 ![NDVI1.png](https://bitbucket.org/repo/LbaLA5k/images/1570836358-NDVI1.png)  
 
-#### Level 2 preprocessing  
+**Level 1 preprocessing**: NDVI is based on VIIRS reflectances. The NDVI time series is smoothened and interpolated by applying a pixel based temporal fill algorithm: the Whittaker smoother (Eilers, 2003, Eilers et al., 2017).   
 
-At Level 2 Sentinel-2 L2A reflectances are converted to dekadal NDVI composites in the following way:   
- - Pixels that cannot be used for NDVI calculations are flagged. Invalid observations are those for which the reflectance in the red or NIR wavelengths are either below 0 or above 1. In addition, pixels identified as water in the land-sea mask are dropped as well.  
- - The NDVI is computed at the native resolution of 10 m using the formula described above. At the same time, also Albedo is computed (see the Albedo section for the exact formula applied).  
-The 10m NDVI product, originally projected in UTM, is resampled to 100 m and reprojected to lat/lon (WGS84) projection.  
- - The 100m NDVI images are fed, simultaneously with 100m albedo images, into our smoothing algorithm. This algorithm will first identify and remove invalid observations based on a set of NDVI and albedo thresholds. In short, all NDVI values smaller than 0.05 are removed. Next, additional cloudy observations are eliminated by identifying significant drops and subsequent rises in NDVI (so-called V-dips, after the shape of the resulting curve) and/or maxima in albedo. An NDVI minimum is flagged as invalid if half the difference of its positive and negative slope is greater than 0.01. Likewise, for albedo, a maximum slope threshold of 0.005 is applied. After removal of all invalid observations, the remaining observations are smoothed using the Whittaker smoothing algorithm (Atzberger & Eilers, 2011), which further filters noisy observations and fills missing values.   
- - After smoothing, the resulting time series are resampled to dekadal time interval. As a result of the smoothing step, the images are completely filled with valid data unless the gap between two valid observations is larger than 150 days. In the [NDVI quality layer](../WaPOR_data_components_and_methodology/QUAL), an indication of the length of the filled gap is denoted, showing the reliability of the filled value.  
+**Level 2 preprocessing**: NDVI is based on Sentinel-2 L2a reflectances which are resampled to 100m prior to calculating NDVI. The NDVI time series is smoothened and interpolated by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017) for every 100x100m pixel.  
 
-#### Level 3 preprocessing  
-
-NDVI at Level 3 is based on both Sentinel-2 and Landsat bottom of atmosphere reflectance data. Once the Landsat and Sentinel-2 input data is pre-processed, the NDVI is calculated using the Red and NIR bands of the Landsat data. The missing data in the NDVI time series (resulting from cloud masking) is then modelled using the gap-filling approach developed by Weiss, Daniel J., et al. (2014). This approach uses both spatial and temporal information within the Landsat-based NDVI time-series to fill the missing pixels. The noise in the filled NDVI time series is later smoothed out by applying the Savitzky–Golay filter method developed by Chen et al.  (2004). As a final step, dekadal NDVI composites are created from the smoothed NDVI inputs using a simple average method: a dekadal NDVI is calculated as the mean of the NDVI data falling within this dekad.  
+**Level 3 preprocessing**: NDVI at Level 3 is based on both Sentinel-2 and Landsat bottom of atmosphere reflectance data. Once the Landsat and Sentinel-2 input data is pre-processed, the NDVI is calculated using the Red and NIR bands. The missing data in the daily NDVI time series (resulting from cloud masking) is then modelled using the gap-filling approach developed by Weiss, Daniel J., et al. (2014). This approach uses both spatial and temporal information within the NDVI time-series to fill the missing pixels. The noise in the filled NDVI time series is later smoothed out by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017).   
 
 ### Challenges  
 

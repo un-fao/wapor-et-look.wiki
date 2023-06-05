@@ -1,5 +1,6 @@
 # References
 Ajtay, G. L. (1979). Terrestrial primary production and phytomass. The global carbon cycle, SCOPE 13, 129-181.  
+
 Allen, R. G., Pereira, L. S., Raes, D., & Smith, M. (1998). Crop evapotranspiration-Guidelines for computing crop water requirements-FAO Irrigation and drainage paper 56. FAO, Rome, 300(9), D05109.  
 
 Allen, R. G., Pereira, L. S., Raes, D., & Smith, M. (2005). Penman-Monteith Equation. Encyclopedia of Soils in the Environment. Elsevier/Academic Press, Oxford/Boston, 180-188.  
@@ -44,10 +45,16 @@ Di Gregorio, A. (2005). Land cover classification system: classification concept
 
 Dolman, A. J. (1993). A multiple-source land surface energy balance model for use in general circulation models. Agricultural and Forest Meteorology, 65(1-2), 21-45.  
 
+Marharyta Domnich, Indrek Sünter, Heido Trofimov, Olga Wold, Fariha Harun, Anton Kostiukhin, Mihkel Järveoja, Mihkel Veske, Tanel Tamm, Kaupo Voormansik, Aire Olesk, Valentina Boccia, Nicolas Longepe, and Enrico Giuseppe Cadau. 2021. "KappaMask: AI-Based Cloudmask Processor for Sentinel-2" Remote Sensing 13, no. 20: 4100. https://doi.org/10.3390/rs13204100
+
 Duchemin, B., Hadria, R., Erraki, S., Boulet, G., Maisongrande, P., Chehbouni, A., ... & Khabba, S. (2006). Monitoring wheat phenology and irrigation in Central Morocco: On the use of relationships between evapotranspiration, crops coefficients, leaf area index and remotely-sensed vegetation indices. Agricultural Water Management, 79(1), 1-27.  
 
 Eerens, H., Piccard, I., Royer, A., & Orlandi, S. (2004). Methodology of the MARS crop yield forecasting system. Vol. 3: Remote sensing information, data processing and analysis. Eds. Royer A. and Genovese G., EUR, 21291  
 FAO (2020). WaPOR V2 quality assessment – Technical Report on the Data Quality of the WaPOR FAO Database version 2. Rome. https://doi.org/10.4060/cb2208en   
+
+Eilers, Paul H.C. (2003). A perfect smoother. Analytical Chemistry 2003 75 (14), 3631-3636. DOI: 10.1021/ac034173t 
+
+Eilers, P. H. C. , V. Pesendorfer and R. Bonifacio, "Automatic smoothing of remote sensing data," 2017 9th International Workshop on the Analysis of Multitemporal Remote Sensing Images (MultiTemp), Brugge, 2017, pp. 1-3. doi: 10.1109/Multi-Temp.2017.8076705 DOI: 10.1109/Multi-Temp.2017.8076705
 
 FAO (2016). Water Accounting and Auditing: A Sourcebook. FAO Water Reports, no. 43.  
 
@@ -145,3 +152,6 @@ Weiss, D.J., Atkinson, P.M., Bhatt, S., Mappin, B., Hay, S.I. and Gething, P.W.,
 Wulder, M. A., Hall, R. J., Coops, N. C., & Franklin, S. E. (2004). High spatial resolution remotely sensed data for ecosystem characterization. BioScience, 54(6), 511-521.  
 
 Xu (2006). Modification of normalised difference water index (NDWI) to enhance open water features in remotely sensed imagery. International Journal of Remote Sensing, 27, 14, 3025-3033.
+
+Zanaga, D., Van De Kerchove, R., Daems, D., De Keersmaecker, W., Brockmann, C., Kirches, G., Wevers, J., Cartus, O., Santoro, M., Fritz, S., Lesiv, M., Herold, M., Tsendbazar, N.E., Xu, P., Ramoino, F., Arino, O., 2022. ESA WorldCover 10 m 2021 v200.
+https://doi.org/10.5281/zenodo.7254221

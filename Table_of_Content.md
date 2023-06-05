@@ -22,17 +22,15 @@
 [Weather data](./Intermediate_Data_Components/Weather)
 
 ## [Data Sources](./Data_Sources)   
-[CERES](./Data_Sources/CERES)  
 [CHIRPS](./Data_Sources/CHIRPS)  
 [Copernicus DEM](./Data_Sources/CopernicusDEM)  
 [ERA5](./Data_Sources/ERA5)  
-[Feng Yun](./Data_Sources/FengYun)  
 [GEOS-5](./Data_Sources/GEOS-5)  
-[MSG](./Data_Sources/MSG)  
 [Landsat](./Data_Sources/Landsat)  
+[MSG](./Data_Sources/MSG)  
 [Sentinel-2](./Data_Sources/Sentinel-2)  
-[Sentinel-3](./Data_Sources/Sentinel-3)  
 [VIIRS](./Data_Sources/VIIRS)
+[WorldCover](./Data_Sources/WorldCover)
 
 
 ## [WaPOR data components and methodology](./WaPOR_data_components_and_methodology)  

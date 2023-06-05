@@ -20,36 +20,25 @@ Light use efficiency is used as an input to convert the (potential) maximum [NPP
 
 ### Methodology  
 
-The light use efficiency factors applied in WaPOR NPP calculations are based on the natural vegetation and cropland as classified in the L2 [land cover (LCC)](../WaPOR_data_components_and_methodology/LCC) maps. Because the land cover and crop maps for Level 3 are produced at a later stage, the calculation of NPP at L3 also uses light use efficiency factors based on the L2 WaPOR land cover classes.  
+The light use efficiency factors applied in WaPOR NPP calculations are based on the natural vegetation and cropland as classified in the ESA [WorldCover Land Cover](./WorldCover) product. The LUE values have been derived from various sources including the Copernicus Global Land Component – Dry Matter Productivity algorithm [theoretical basis document](https://land.copernicus.eu/global/sites/cgls.vito.be/files/products/GIOGL1_ATBD_DMP_I2.00.pdf). There are also several scientific papers on light use efficiency values for ecosystems (e.g. [Rong Gan et al, 2021](https://doi.org/10.1088/1748-9326/ac263b), [Mingzhu He et al, 2022](https://doi.org/10.1029/2022GL099550)) and cropland  (e.g. [Lobell et al, 2002](https://doi.org/10.1046/j.1365-2486.2002.00503.x), [Gitelson et al, 2018](https://doi.org/10.1016/j.rse.2018.08.007))
 
-The LUE values for non-crop land have been derived from the Copernicus Global Land Component – Dry Matter Productivity algorithm [theoretical basis document](https://land.copernicus.eu/global/sites/cgls.vito.be/files/products/GIOGL1_ATBD_DMP_I2.00.pdf) . The table below gives an overview of the optimized LUE values per IGBP land cover class.  
+The table below gives an overview of the optimized LUE values per World Cover land cover class.  
 
 ***Table x: WaPOR land cover classes with parameterized Light Use Efficiency (LUE) values for all three levels (derived from the WaPOR NPP data manual v2 document)***
 
-|WaPOR land cover L2					|WaPOR land cover L3	|LUEmax [kgDM/GJPA]|
-|--|--|--|
-|Tree							|Tree cover (closed)	|2.23|
-|							|Tree cover (open)	|2.23|
-|Tree cover: closed needleleaved, evergreen (>40%)	|			|1.98|
-|Tree cover: closed broadleaved, evergreen (>40%)	|			|2.56|
-|Tree cover: closed needleleaved, deciduous (>40%)	|			|1.85|
-|Tree cover: closed broadleaved, deciduous (>40%)	|			|1.99|
-|Tree cover: closed, mixed leaf type (broadleaved and needleleaved)|		|2.23|
-|Tree cover: closed unknown forest type			|			|2.23|
-|Tree cover: open needleleaved, evergreen (15-40%)	|			|1.98|
-|Tree cover: open broadleaved, evergreen (15-40%)	|			|2.56|
-|Tree cover: open needleleaved, deciduous 15-40%)	|			|1.57|
-|Tree cover: open broadleaved, deciduous 15-40%)	|			|2.48|
-|Tree cover: open, mixed leaf type (broadleaved and needleleaved)	|	|2.23|
-|Tree cover: open unknown forest type			|			|2.23|
-|Shrub							|Shrubland		|2.10|
-|Grassland						|Grassland		|2.39|
-|Urban							|Urban			|1.42|
-|Bare soil/sparse vegetation				|Bare soil		|1.42|			
-|Waterbodies						|Water			|0   |
-|Wetlands						|Wetlands		|1.43|
-|Cropland						|Cropland 		|2.70|
-|Fallow							|Fallow			|2.70|
+|ESA WorldCover 2021 class | LUE (kgDM/GJPA) | 
+| -                        | -               |
+| Tree cover               | 2.23            |
+| Shrubland                | 2.10            |
+| Grassland                | 2.39            |
+| Cropland                 | 2.70            |
+| Built-up                 | 1.42            |
+| Bare/sparse vegetation   | 1.42            |
+| Snow and ice             | 0               |
+| Permanent water bodies   | 0               |
+| Herbaceous wetland       | 1.43            |
+| Mangrove                 | 1.43            |
+| Moss and lichen          | 1.43            |
 
 Crop specific Light Use Efficiency values can be found in scientific literature. However, these values should be carefully applied, as LUE values do not have a common basis due to the use of different definitions, and can greatly vary (Gitelson and Gamon, 2015). Kooman and Rabbinge (1996) found that the difference in light use efficiency of potatoes between years was larger than between cultivars within a given year, and partly attributed that to the differences in rainfall. According to Monteith (1972) the light use efficiency varies, in the absence of water shortage, only between c3 and c4 crops. This implies that the exact crop type does not need to be known (Bastiaanssen and Ali, 2003).  
 

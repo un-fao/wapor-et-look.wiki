@@ -1,23 +1,36 @@
-*[CERES](../Data_Sources/CERES), [CHIRPS](../Data_Sources/CHIRPS), [Copernicus DEM](../Data_Sources/CopernicusDEM), [(Ag)ERA5](../Data_Sources/ERA5), [FengYun](../Data_Sources/FengYun), [GEOS-5](../Data_Sources/GEOS-5), [MSG](../Data_Sources/MSG), [Landsat](../Data_Sources/Landsat),
-[Sentinel-2](../Data_Sources/Sentinel-2), [Sentinel-3](../Data_Sources/Sentinel-3) and [VIIRS](../Data_Sources/VIIRS)*  
+[CHIRPS](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5](./ERA5), [GEOS-5](./GEOS-5), [Landsat](./Landsat), [MSG](./MSG), [Sentinel-2](./Sentinel-2), [VIIRS](./VIIRS) and [WorldCover](./WorldCover)*  
 
 ## VIIRS  
  
-The VIIRS instrument is the primary source for the [Land Surface Temperature (LST)](../Intermediate_Data_Components/LST) data at level 2 and a secondary source for LST at level 3.   
+The VIIRS instrument is the primary source for the [Land Surface Temperature (LST)](../Intermediate_Data_Components/LST) data at all levels and the primary source for optical data at 300m (L1).   
 
 ### Purpose of the data  
 
 Land Surface Temperature data is used for the production of the following data component:  
- - Input to the thermal sharpening procedure to produce [soil moisture](../WaPOR_data_components_and_methodology/RSM) stress for Level 2 and 3   
+ - [Land Surface Temperature](./Intermediate_Data_Components/LST) for level 1.    
+ - Input to the thermal sharpening procedure to produce [soil moisture](../WaPOR_data_components_and_methodology/RSM) stress for level 2 and 3.   
+ - [NDVI](../Intermediate_Data_Components/NDVI)/[fAPAR](../Intermediate_Data_Components/fAPAR) composites for Level 1  
+ - [Surface albedo](../Intermediate_Data_Components/ALB) for Level 1  
 
 ### Approach  
 
-The Visible Infrared Imaging Radiometer Suite (VIIRS) instrument is aboard the joint NASA/NOAA Suomi National Polar-orbiting Partnership (Suomi NPP, launched October 2011) and National Oceanic and Atmospheric Administration (NOAA-20, launched November 2017) satellites. VIIRS was developed based on the experiences and lessons from both Terra and Aqua MODIS. There are currently 3 more missions planned: JPSS-2 in September 2022, JPSS-3 in 2017 and JPSS-4 in 2032.  
+The Visible Infrared Imaging Radiometer Suite (VIIRS) instrument is aboard the joint NASA/NOAA Suomi National Polar-orbiting Partnership (Suomi NPP, launched October 2011) and National Oceanic and Atmospheric Administration (NOAA-20, launched November 2017, and NOAA-21, launched 10 November 2022) satellites. VIIRS was developed based on the experiences and lessons from both Terra and Aqua MODIS which were used for previous versions of WaPOR but have reached the end of its design life. There are currently 2 more missions planned: JPSS-3 in 2027 and JPSS-4 in 2032.  
 
-VIIRS has 22 channels ranging from 0.41 μm to 12.01 μm. Five of these channels are high resolution image bands (375m) and sixteen serve as moderate-resolution bands. NASA provides VIIRS Land Surface Temperature and Emissivity data product based on three thermal infrared bands (M14, M15 and M16) of 750m at nadir (VPN21_L2). 
-As the VIIRS Brightness Temperature layer (band I5) provides a higher resolution than the Land Surface Temperature and Emissivity data product (750m), it is used as input for deriving the LST with a  resolution at 375m. This layer provides the brightness temperature in Kelvin (K) calculated from top-of-the-atmosphere radiances. It does not provide an accurate temperature of either clouds nor the land surface, but it does show relative temperature differences. The VIIRS Brightness Temperature layer is calculated from VIIRS Calibrated Radiances (VNP02/VJ102) and is available from the Suomi NPP  satellite and NOAA-20 satellite.  
+VIIRS has 22 channels ranging from 0.41 μm to 12.01 μm. Five of these channels are high resolution image bands (375m) and sixteen serve as moderate-resolution bands. For the calculation of Albedo and NDVI the VIIRS VNP09 Atmospherically Corrected Surface Reflectance product is used.  
 
-Brightness temperature is converted to land surface temperature using the surface emissivity: land surface temperature equals the brighness temperature divided by the emissivity. The surface emissivity accounts for the fact that the land surface is not a perfect black body (where the surface emissivity would be equal to 1). Surface emissivity may range from 0.9 for bare soils to close to 1 for vegetation. Emissivity is estimated using the simplified Normalised Difference Vegetation Index (NDVI) thresholds method  (SNDVI<sup>THM</sup>) developed by Sobrino et al (2008).  
+NASA provides VIIRS Land Surface Temperature and Emissivity data product based on three thermal infrared bands (M14, M15 and M16) of 750m at nadir (VPN21_L2). As the VIIRS Brightness Temperature layer (band I5) provides a higher resolution than the Land Surface Temperature and Emissivity data product (750m), it is used as input for deriving the LST with a  resolution at 375m. This layer provides the brightness temperature in Kelvin (K) calculated from top-of-the-atmosphere radiances. The VIIRS Brightness Temperature layer is calculated from VIIRS Calibrated Radiances (VNP02/VJ102) and is available from the Suomi NPP  and NOAA satellites.  
+
+Top of atmosphere measurements must be corrected for atmospheric and emissivity effects to convert brightness temperature into land surface temperature. The VIIRS 750m LST product is based on the split window technique which eliminates atmospheric effect and applies surface emissivity by using the brightness temperature at the top of atmosphere in two adjacent thermal infrared channels (M15 and M16). The split window technique cannot be applied on the single 375m brightness temperature layer (band I5). JPL has recently developed a NRT LST algorithm for the 375m VIIRS I5 band but does not yet provide a historical archive.  
+
+To calculate 375m land surface temperature from VIIRS, we calculate surface emissivity (see below) and simulate the atmospheric effects by estimating the atmospheric water vapour and air temperature profiles using a single channel technique. Jimenez-Munoz et al (2009) revised, updated and extended a single-channel algorithm for theraml infrared band 6 of Landsat 5 TM and added atmospheric transfer functions to allow land surface temperature retrieval from several Landsat thermal infrared sensors. The authors developed a solution where the atmospheric water vapour content is used to estimate the atmospheric parameters using a 2nd degree polynomial fit based on simulations with the radiative transfer model MODTRAN:   
+
+add LST0a.png:
+T_s=\gamma[1/\varepsilon\ (\psi_1\ L_{sen}+\psi_2\ )+\psi_3]+\delta
+
+add LST0b.png:
+\left[\begin{matrix}\psi_1\\\psi_2\\\psi_3\\\end{matrix}\right]=\left[\begin{matrix}c_{11}&c_{12}&c_{13}\\c_{21}&c_{22}&c_{23}\\c_{31}&c_{32}&c_{33}\\\end{matrix}\right]\left[\begin{matrix}\omega^2\\\omega\\1\\\end{matrix}\right]
+
+The surface emissivity accounts for the fact that the land surface is not a perfect black body (where the surface emissivity would be equal to 1). Surface emissivity may range from 0.9 for bare soils to close to 1 for vegetation. Emissivity is estimated using the simplified Normalised Difference Vegetation Index (NDVI) thresholds method  (SNDVI<sup>THM</sup>) developed by Sobrino et al (2008).  
  
 First the fractional vegetation cover (FVC) is  calculated from the NDVI:  
  
@@ -26,6 +39,7 @@ First the fractional vegetation cover (FVC) is  calculated from the NDVI:
 The SNDVI<sup>THM</sup> method uses NDVI thresholds to distinguish between soil pixels (NDVI < 0.2) and pixels of full vegetation (NDVI > 0.5). For soil pixels it is assumed that the emissivity is equal to soil emissivity, estimated at 0.97. For full vegetation pixels the emissivity is equal to vegetation emissivity, estimated at 0.985.  For those pixels composed of soil and vegetation (mixed pixels) the emissivity is calculated using the soil and vegetation emissivity and the fractional vegetation cover FVC:   
 
 ![LST1b.png](https://bitbucket.org/repo/LbaLA5k/images/266652603-LST1b.png)  
+
 
 The VIIRS sensor was designed to extend and improve upon the series of measurements initiated by its predecessors, among which the Moderate Resolution Imaging Spectroradiometer (MODIS) used in version 1 and 2. Active since 2011, VIIRS offers a relatively large archive with historical remote sensing data, and since future missions are already planned, data continuation is also ensured. This makes it a stable and consistent data source for WaPOR data components.   
 

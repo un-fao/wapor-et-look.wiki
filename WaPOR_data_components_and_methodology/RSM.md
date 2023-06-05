@@ -2,12 +2,12 @@
 
 ## Relative Root Zone Soil Moisture (RSM) data components (beta product)  
 
-Soil moisture availability is one of the most important parameters governing [biomass production](../WaPOR_data_components_and_methodology/TBP) and [evapotranspiration](../WaPOR_data_components_and_methodology/AETI). Lack of soil moisture (soil moisture stress) can seriously hamper biomass growth by reducing vegetation transpiration. Soil moisture is directly released to the atmosphere from the top soil through evaporation and from the vegetation cover through transpiration. 
+Soil moisture availability is one of the most important parameters governing [biomass production](../WaPOR_data_components_and_methodology/TBP) and [evapotranspiration](../WaPOR_data_components_and_methodology/AETI). Lack of soil moisture (soil moisture stress) can seriously hamper biomass growth by reducing vegetation transpiration. Soil moisture is directly released to the atmosphere from the top soil through evaporation and from the vegetation cover through transpiration.  
 Evaporation reduces as vegetation cover increases. Soils fully covered by vegetation experience very little evaporation as nearly all of the available energy is captured by the vegetation cover and used for transpiration. Transpiration drives the transport of soil moisture from the sub soil through plant roots. The root zone may hold more water and enables the plant to continue with transpiration even when the top soil is dry.
 
 ### WaPOR data components  
 
-Relative soil moisture content and soil moisture stress is produced at both levels at a dekadal temporal resolution. Soil moisture stress is an intermediate data components that is used as input to other data components and are not published through WaPOR. Relative soil moisture content is published as a beta product. 
+Relative soil moisture content and soil moisture stress is produced at both levels at a dekadal temporal resolution. Soil moisture stress is an intermediate data components that is used as input to other data components and are not published through WaPOR. Relative soil moisture content is published as a beta product.  
 Soil moisture content varies strongly in time and place.  Within the WaPOR area of interest extremes occur in northern Africa and the Middle East where relative soil moisture content is very low throughout the year (with the exception of areas close to rivers) and the equatorial region which is characterised by high relative soil moisture content throughout the year. Other areas generally show more seasonal variation in soil moisture content. Pixel values of relative soil moisture content range between 0 and 1, where 0 is equal to the soil moisture content at wilting point and 1 is equal to the soil moisture content at field capacity. Soil moisture stress values also range between 0 and 1, where 0 means no stress and 1 maximum stress. 
 
 ***Table x: Overview of the (intermediate) data components related to Soil Moisture***  
@@ -15,7 +15,7 @@ Soil moisture content varies strongly in time and place.  Within the WaPOR area 
 |Data component	| Unit |Range |	Use | Temporal resolution |  
 |--|--|--|--|--|
 |Relative Soil Moisture Content | - | 0-1 | Used to calculate E and T | dekadal |
-|Soil Moisture Stress | - | 0-1	| Used to calculate E and T and to adjust NPP for the effect of soil moisture stress | dekadal |
+|Soil Moisture Stress | - | 0-1	| Used to calculate E and T and to adjust NPP for the effect of soil moisture stress | Daily |
 
 ### Methodology  
 
@@ -98,9 +98,8 @@ This soil moisture stress factor, ranging between 1 and 0, is used as input for 
 
 ### Operational approach  
 
-At level 2 daily LST is used to calculate daily relative soil moisture content. The actual daily relative soil moisture content is combined with the soil moisture composite calculated for the previous day. Each soil moisture estimate has a concomitant weight which is based on the LST observation angle (angles close to nadir carry higher weights). Where daily relative soil moisture content is missing due to a missing LST observation, the previous day’s soil moisture estimate is used and the concomitant weight is reduced by 10%.  Daily relative soil moisture content is used to create dekadal soil moisture composites.   
+Daily LST is used to calculate instantaneous relative soil moisture content. This time serie of relative soil moisture is smoothened and interpolated to daily relative soil moisture by applying a pixel based temporal fill algorithm: the Whittaker smoother (Eilers, 2003, Eilers et al., 2017). We use a weighted smoother, with weights depend on the land surface temperature input (viewing angle and distance to cloud) and are normalized between 0 and 1.  
 
-At level 3, relative soil moisture is first determined on instantaneous basis i.e. on the dates of the Landsat (and if necessary VIIRS) acquisitions from instantaneous LST images with cloud covered parts masked out.  Corresponding gaps in the soil moisture time series are filled using a smoothing method based on the Savitzky-Golay filter (Chen et al. 2004). The method was originally developed by the authors to smooth out noise in NDVI time series and deal with cloud contamination by approaching the data to the higher NDVI enveloppe. To smooth the soil moisture time series, a modified and more ‘neutral’ version of the method is applied: the linear interpolation is still followed by a Savitzky-Golay smoothing but the iterative process by which the values are approached to a higher enveloppe is skipped. It should be noted that the results of the smoothing are used on masked pixels only whereas unmasked pixel values are kept to maximize accuracy. The instantaneous soil moisture is then converted to dekadal output. Remaining large temporal data gaps due to cloud cover are filled with Level 2 relative soil moisture content data.  
 
 ### Challenges   
 

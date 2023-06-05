@@ -1,5 +1,4 @@
-*[CERES](./CERES), [CHIRPS](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5](./ERA5), [FengYun](./FengYun), [GEOS-5](./GEOS-5), [MSG](./MSG), [Landsat](./Landsat),
-[Sentinel-2](./Sentinel-2), [Sentinel-3](./Sentinel-3) and [VIIRS](./VIIRS)*  
+*[CHIRPS](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5](./ERA5), [GEOS-5](./GEOS-5), [Landsat](./Landsat), [MSG](./MSG), [Sentinel-2](./Sentinel-2), [VIIRS](./VIIRS) and [WorldCover](./WorldCover)*    
 
 ## ERA5 and AgERA5  
 
@@ -9,15 +8,19 @@ AgERA5 makes the ERA5 data available to users in the agricultural domain. It inc
 
 ### Purpose of data  
 
-ERA5 and AgERA5 data is used for the final run and historical processing. AgERA5 is used as input for the [ET model](../WaPOR_data_components_and_methodology/AETI) The temperature, dewpoint temperature and windspeed are directly acquired, and the relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature. The ERA5 data is used as input for the [soil moisture model](../WaPOR_data_components_and_methodology/RSM). The temperature and mean sea level pressure are directly acquired. Wind speed is derived using eastward and northward wind speed components. The relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature.  
+ERA5 and AgERA5 data is used to create the [Weather data](./Weather) for the final run and historical processing:
+- Daily AgERA5 data is used as input for the [ET model](../WaPOR_data_components_and_methodology/AETI). The temperature, dewpoint temperature and windspeed are directly acquired. The relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature. 
+- Hourly ERA5 data is used as input for the [soil moisture model](../WaPOR_data_components_and_methodology/RSM). The temperature and mean sea level pressure are directly acquired. The relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature.  Wind speed is calculated as the mean of the square root of the sum of eastward (u) and northward (v) wind speed components squared.  
 
 ### Approach  
 
-The full ERA5 and AgERA5 datasets are held in the ECMWF data archive (MARS) and a pertinent sub-set of these data, interpolated to a regular latitude/longitude grid, has been copied to the C3S Climate Data Store (CDS) disks. ERA5 and AgERA5 data on the CDS disks can be downloaded either from the relevant CDS download page or using the CDS API. The datasets used are temperature at 2m height, dewpoint temperature at 2m height, mean sea level pressure, wind speed in the east-west and north-south direction. ERA5 and AgERA5 data is available from January 1979.   
+The full ERA5 and AgERA5 datasets are held in the ECMWF data archive (MARS) and a pertinent sub-set of these data, interpolated to a regular latitude/longitude grid, has been copied to the C3S Climate Data Store (CDS) disks. ERA5 and AgERA5 data on the CDS disks can be downloaded either from the relevant CDS download page or using the CDS API. The datasets used are temperature at 2m height, dewpoint temperature at 2m height, mean sea level pressure, wind speed in the east-west and north-south direction, precipitation, and solar radiation. ERA5 and AgERA5 data is available from January 1979.  
 
 ### Challenges  
 
 The biggest challenge, and the reason why the ERA5 and AgERA5 datasets are used only for the final run and for the historical processing, is the latency of the datasets. ERA 5 has a latency of 5 days, while AgERA5 has a latency of 8 days. Furthermore, a potential challenge is that the final release ERA5 data is about two months after the month in question. In the event that serious flaws are detected in ERA5T (initial release data), the latter could be different to the final ERA5 data. Based on experience with the production of ERA5 so far (and ERA-Interim in the past), the expectation is that such an event would not occur often. So far, it has only occurred once: for the months September, October, November and at least a part of December 2021, the final ERA5 product is and will be different from ERA5T due to correction of the assimilation of incorrect snow observations in central Asia.  
+
+A water mask has been applied to AgERA5 data, resulting in missing pixels in coastal areas and no data for some islands. To include the coastline, a 1-2 pixel no data fill is applied on AgERA5 data. The missing islands are filled with ERA5 data. 
 
 ### Alternative sources  
 

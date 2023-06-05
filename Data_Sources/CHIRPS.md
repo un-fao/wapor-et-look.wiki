@@ -1,5 +1,4 @@
-*[CERES](./CERES), [CHIRPS](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5](./ERA5), [FengYun](./FengYun), [GEOS-5](./GEOS-5), [MSG](./MSG), [Landsat](./Landsat),
-[Sentinel-2](./Sentinel-2), [Sentinel-3](./Sentinel-3) and [VIIRS](./VIIRS)*  
+*[CHIRPS](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5](./ERA5), [GEOS-5](./GEOS-5), [Landsat](./Landsat), [MSG](./MSG), [Sentinel-2](./Sentinel-2), [VIIRS](./VIIRS) and [WorldCover](./WorldCover)*  *
 
 ## CHIRPS  
 
@@ -17,8 +16,8 @@ The Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) is a
 
 ### Challenges  
 
-CHIRPS data is produced every 5 days and sometimes data delivery is delayed. In those cases an alternative source is used.  
+CHIRPS data is produced every 5 days and sometimes data delivery is delayed. In those cases an alternative source is used. CHIRPS does not provide data above 50°N. For this reason the Interception at L1 is calculated using [GEOS-5](./GEOS-5) precipitation.  
 
 ### Alternative resources  
 
-In case CHIRPS is not available, several other precipitation datasets exist, such as GSMAP.
+In case CHIRPS is not available, several other precipitation datasets exist, such as [GEOS-5](./GEOS-5) and GSMAP.
