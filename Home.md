@@ -34,21 +34,21 @@ This document provides a detailed description of the processing chain applied fo
 •	Remove Fengyun as input   
 •	Updated description of (Ag)ERA5  
 •	Updated sourcing link and description of GEOS-5  
-•	Updated sourcing of MSG 
-•	Updated preprocessing of Landsat (cloud masking)
-•	Updated preprocessing of Sentinel-2 (preparation of thermal sharpening inputs)
-•	Added reference to Kappa Mask in Sentinel-2 description
-•	Added description of VIIRS for L1 Albedo and NDVI
+•	Updated sourcing of MSG  
+•	Updated preprocessing of Landsat (cloud masking)  
+•	Updated preprocessing of Sentinel-2 (preparation of thermal sharpening inputs)  
+•	Added reference to Kappa Mask in Sentinel-2 description  
+•	Added description of VIIRS for L1 Albedo and NDVI  
 •	Added description on atmospheric correction of VIIRS brightness temperature   
-•	Replace land cover map inputs (World Cover)
-•	Updated values for minimum stomatal resistance and maximum obstacle height (World Cover))
-•	Updated thermal sharpening description
-•	Added information on Light Use Efficiency correction
+•	Replace land cover map inputs (World Cover)   
+•	Updated values for minimum stomatal resistance and maximum obstacle height (World Cover))  
+•	Updated thermal sharpening description  
+•	Added information on Light Use Efficiency correction  
 •	Updated smoothening procedure albedo   
-•	Updated Light Use Efficiency section due to new land cover inputs 
-•	Updated smoothening procedure NDVI  
-•	Updated description of R0_bare and R0_full in Statics  
-•	Quality layer units changed to dekads
+•	Updated Light Use Efficiency section due to new land cover inputs  
+•	Updated smoothening procedure NDVI    
+•	Updated description of R0_bare and R0_full in Statics   
+•	Quality layer units changed to dekads  
 
 #### 3.0 2022/07/20
 •	Emissivity estimates added to VIIRS
