@@ -27,6 +27,8 @@
 |MODIS|MODerate-resolution Imaging Spectroradiometer|
 |MOS|Maximum of Season|
 |MS|Multi-Spectral|
+|MSG|Meteosat Second Generation|
+|MTG|Meteosat Third Generation|
 |NBWP|Net Biomass Water Productivity|
 |NDVI|Normalised Difference Vegetation Index|
 |NIR|Near Infrared|
