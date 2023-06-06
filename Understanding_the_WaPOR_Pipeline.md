@@ -11,13 +11,13 @@ The main differences (besides the changes in inputs and methodology) between ver
 
 ***Table 1: Spatial resolution and Regions of Interest of the different datasets (levels)***  
 
-| Dataset       | Resolution                 | Region of Interest                   |
-|---------      |-----------------           |--------------------------------------|  
-| Level 1 RET   | 5 km                       | Global (from 50 degrees South to 80 degrees North)    |
-| Level 1 PCP   | 20 km                      | Global (from 50 degrees South to 50 degrees North)    |
-| Level 1 E,T,I,AETI, NPP,RSM, TBP, WP       | 300m            | Global (from 50 degrees South to 80 degrees North)   |
-| Level 2 E,T,I,AETI, NPP,RSM, TBP, WP       | 100m            | Africa and Near East and Sri Lanka   |
-| Level 3 E,T,I,AETI, NPP,RSM, TBP, WP       | 20m             | Selected irrigation schemes and rainfed areas  |  
+|Level    | Dataset                     | Resolution | Region of Interest                                 |
+|------   |---------                    |------------|--------------------------------------              |  
+| Level 1 |RET                          | 5 km       | Global (from 50 degrees South to 80 degrees North) |
+| Level 1 |PCP                          | 20 km      | Global (from 50 degrees South to 50 degrees North) |
+| Level 1 |E,T,I,AETI, NPP,RSM, TBP, WP | 300m       | Global (from 50 degrees South to 80 degrees North) |
+| Level 2 |E,T,I,AETI, NPP,RSM, TBP, WP | 100m       | Africa and Near East and Sri Lanka                 |
+| Level 3 E,T,I,AETI, NPP,RSM, TBP, WP  | 20m        | Selected irrigation schemes and rainfed areas      |  
 *Current L3 areas are located in Egypt, Ethiopia (2 areas), Iraq, Jordan (1 areas), Libya (3 areas), Lebanon, Kenya, Mali, Mozambique, Sudan, Rwanda (3 areas), Senegal, Tunesia (2 areas) and Sri Lanka*
 
 All data is provided in Universal Transverse Mercator (UTM) projection to ensure optimal spatial resolution.    
