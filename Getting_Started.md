@@ -4,6 +4,7 @@
 |--|-- |
 |AET|Actual Evapotranspiration|
 |AgERA5|Agrometeorological indicators from ERA5|  
+|CHIRPS|Climate Hazards Group InfraRed Precipitation with Station data|  
 |DEM|Digital Elevation Model |
 |DMP|Dry Matter Production|
 |E|Evaporation|
