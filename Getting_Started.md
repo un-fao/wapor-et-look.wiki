@@ -3,11 +3,13 @@
 |Abbreviation |Description|
 |--|-- |
 |AET|Actual Evapotranspiration|
+|AgERA5|Agrometeorological indicators from ERA5|  
 |DEM|Digital Elevation Model |
 |DMP|Dry Matter Production|
 |E|Evaporation|
-|ECMWF|European Centre for Medium-Range Weather Forecasts|
-|EOS|End of Season|
+|ECMWF|European Centre for Medium-Range Weather Forecasts|  
+|EOS|End of Season|  
+|ERA5|fifth generation ECMWF Re-Analysis|  
 |ESU|Elementary Surface Area|
 |ET|Evapotranspiration|
 |ETIa|Actual EvapoTranspiration and Interception|
