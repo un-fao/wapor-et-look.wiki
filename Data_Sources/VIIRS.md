@@ -25,9 +25,9 @@ Top of atmosphere measurements must be corrected for atmospheric and emissivity 
 To calculate 375m land surface temperature from VIIRS, we calculate surface emissivity (see below) and simulate the atmospheric effects by estimating the atmospheric water vapour and air temperature profiles using a single channel technique. Jimenez-Munoz et al (2009) revised, updated and extended a single-channel algorithm for theraml infrared band 6 of Landsat 5 TM and added atmospheric transfer functions to allow land surface temperature retrieval from several Landsat thermal infrared sensors. The authors developed a solution where the atmospheric water vapour content is used to estimate the atmospheric parameters using a 2nd degree polynomial fit based on simulations with the radiative transfer model MODTRAN:   
 
 
-![LST0a.png](https://bitbucket.org/repo/LbaLA5k/images/2719561291-LST0a.png)  
+![LST0a.png](https://bitbucket.org/repo/LbaLA5k/images/1308914616-LST0a.png) 
 
-![LST0b.png](https://bitbucket.org/repo/LbaLA5k/images/2935399336-LST0b.png)  
+![LST0b.png](https://bitbucket.org/repo/LbaLA5k/images/2907892606-LST0b.png) 
 
 The surface emissivity accounts for the fact that the land surface is not a perfect black body (where the surface emissivity would be equal to 1). Surface emissivity may range from 0.9 for bare soils to close to 1 for vegetation. Emissivity is estimated using the simplified Normalised Difference Vegetation Index (NDVI) thresholds method  (SNDVI<sup>THM</sup>) developed by Sobrino et al (2008).  
  
