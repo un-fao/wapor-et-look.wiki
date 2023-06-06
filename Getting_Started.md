@@ -42,6 +42,7 @@
 |TOC|Top of Canopy|
 |UTM|Universal Transverse Mercator|
 |VI|Vegetation Index|
+|VIIRS|Visible Infrared Imaging Radiometer Suite|  
 |VNIR|Visible and Near Infrared|
 |WaPOR|FAO portal to monitor Water Productivity through Open access of Remotely sensed derived data|
 |WP|Water Productivity|
