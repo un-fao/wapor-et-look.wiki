@@ -6,6 +6,7 @@
 |DEM|Digital Elevation Model |
 |DMP|Dry Matter Production|
 |E|Evaporation|
+|ECMWF|European Centre for Medium-Range Weather Forecasts|
 |EOS|End of Season|
 |ESU|Elementary Surface Area|
 |ET|Evapotranspiration|
@@ -15,6 +16,7 @@
 |FRAME|Consortium consisting of eLEAF, VITO, ITC and the Waterwatch Foundation|
 |GBWP|Gross Biomass Water Productivity|
 |I|Interception|
+|IFS|Integrated Forecast System|
 |LAI|Leaf Area Index|
 |LCC|Land Cover Classification|
 |LST|Land Surface Temperature|
