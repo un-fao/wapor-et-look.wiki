@@ -17,6 +17,7 @@
 |fAPAR|Fraction Absorbed Photosynthetically Active Radiation|
 |FRAME|Consortium consisting of eLEAF, VITO, ITC and the Waterwatch Foundation|
 |GBWP|Gross Biomass Water Productivity|
+|GEOS-5|Goddard Earth Observing System Model, Version 5|
 |I|Interception|
 |IFS|Integrated Forecast System|
 |LAI|Leaf Area Index|
