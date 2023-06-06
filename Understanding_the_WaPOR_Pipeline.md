@@ -18,7 +18,7 @@ The main differences (besides the changes in inputs and methodology) between ver
 | Level 1       | 300m            | Global (from 50 degrees South to 80 degrees North)   |
 | Level 2       | 100m            | Africa and Near East and Sri Lanka   |
 | Level 3       | 20m             | Selected irrigation schemes and rainfed areas  |  
-* Current L3 areas are located in Egypt, Ethiopia (2 areas), Iraq, Jordan (1 areas), Libya (3 areas), Lebanon, Kenya, Mali, Mozambique, Sudan, Rwanda (3 areas), Senegal, Tunesia (2 areas) and Sri Lanka*
+*Current L3 areas are located in Egypt, Ethiopia (2 areas), Iraq, Jordan (1 areas), Libya (3 areas), Lebanon, Kenya, Mali, Mozambique, Sudan, Rwanda (3 areas), Senegal, Tunesia (2 areas) and Sri Lanka*
 
 All data is provided in Universal Transverse Mercator (UTM) projection to ensure optimal spatial resolution.    
 
