@@ -77,7 +77,9 @@ The input data undergoes one of the following actions:
 
 Table 3 provides an overview of the intermediate data components, the source and type of the input data, and the application of the intermediate data component per level. Table 4 list the static layers required.  
 
-***Table 3: variables required to calculate the WaPOR data components***
+***Table 3: variables required to calculate the WaPOR data components***  
+
+
 |Term            |Intermediate data components   | Data product        |Type of input | L1  | L2   | L3   |
 |----------      |-----------------------------  |-------------------- |------------- |-----|------|------|
 |T<sub>min</sub> |Minimum air Temperature                                                                  |[GEOS-5](./Data_Sources/GEOS-5), [ERA5](./Data_Sources/ERA5), [AgERA5](./Data_Sources/ERA5)             |Model  |RET,E,T,I,NPP,TBP,RSM |E,T,I,NPP,TBP,RSM                 |E,T,I,NPP,TBP,RSM            |
@@ -101,6 +103,8 @@ Table 3 provides an overview of the intermediate data components, the source and
 | α<sub>0</sub>  |[Surface albedo](./Intermediate_Data_Components/ALB)                                     |[Sentinel-2](./Data_Sources/Sentinel-2)                                |Sensor | E,T,I,NPP,TBP,RSM   |E,T,I,NPP,TBP,RSM            |
 |LUE             |[Light use efficiency](./Intermediate_Data_Components/LUE)                               |[WorldCover](./Data-Sources/WorldCover)                                |Static |NPP                  |NPP                               |NPP                         | 
 |SMS             |[Soil moisture Stress](./WaPOR_data_components_and_methodology/RSM)                      |[RSM](./WaPOR_data_components_and_methodology/RSM)                                       |Model  |E,T,I,NPP,TBP        |E,T,I,NPP,TBP                     |E,T,I,NPP,TBP |
+
+
 
 ***Table 4 [Static layers](./Intermediate_Data_Components/Statics) required to calculate the WaPOR data components***  
 
