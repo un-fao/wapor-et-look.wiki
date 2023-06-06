@@ -38,7 +38,6 @@
 [Land Cover Classification (LCC)](./WaPOR_data_components_and_methodology/LCC)  
 [Net Primary Productivity (NPP)](./WaPOR_data_components_and_methodology/NPP)  
 [Precipitation (PCP)](./WaPOR_data_components_and_methodology/PCP)  
-[Phenology (PHE)](./WaPOR_data_components_and_methodology/PHE)  
 [Quality layers (QUAL)](./WaPOR_data_components_and_methodology/QUAL)  
 [Relative Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET)  
 [Soil moisture (RSM)](./WaPOR_data_components_and_methodology/RSM)  
