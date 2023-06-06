@@ -26,23 +26,23 @@ All data is provided in Universal Transverse Mercator (UTM) projection to ensure
 
 Table 2 lists the data components available in the WaPOR database. Most data components ([Water Productivity](./WaPOR_data_components_and_methodology/WP), [Evaporation, Transpiration, Interception](./WaPOR_data_components_and_methodology/AETI), [Net Primary Productivity](./WaPOR_data_components_and_methodology/NPP), [Total biomass production](./WaPOR_data_components_and_methodology/TBP), [Soil Moisture](./WaPOR_data_components_and_methodology/RSM), and the [quality layers](](./WaPOR_data_components_and_methodology/QUAL)) are produced at both 20m (L3), 100m (L2) and 300m (L1). At L1 the [Reference Evapotranspiration](./WaPOR_data_components_and_methodology/RET) and [Precipitation](./WaPOR_data_components_and_methodology/PCP) have a lower spatial resolution than the other data components and are produced daily. Additional quality data layers can be applied by the user to add value to the WaPOR data components, or to inform the user about the quality of input data.   
 
-***Table 2: Overview of the WaPOR data components available in version 3, per Level, with temporal (24=daily, D=decadal, M=monthly, s=seasonal, A=annual) and spatial resolutions specified*** 
+***Table 2: Overview of the WaPOR data components available in version 3, per Level, with temporal (24=daily, D=decadal, M=monthly, s=seasonal, Y=annual) and spatial resolutions specified*** 
 
 | Data components                                                                                   | Level1 1 (300mm)   | Level 2 (100m) | Level 3 (20m) |
 |---------------------------------------------------                                                |--------------------|-----------------|----------------|
-| [Gross Biomass Water Productivity (GBWP)](./WaPOR_data_components_and_methodology/WP)             |                    | Y               | Y              |
-| [Evaporation (E)](./WaPOR_data_components_and_methodology/AETI)                                   |                    | D - A           | D - A          |
-| [Transpiration (T)](./WaPOR_data_components_and_methodology/AETI)                                 |                    | D – A           | D – A          |
-| [Interception (I)](./WaPOR_data_components_and_methodology/AETI)                                  |                    | D – A           | D – A          |
-| [Actual Evapotranspiration and Interception (ETIa)](./WaPOR_data_components_and_methodology/AETI) |                    | D - M - A       | D - M - A      |
-| [Soil Moisture (SMI)](./WaPOR_data_components_and_methodology/RSM)                                |                    | D               | D              |
-| [Net Primary Production (NPP)](./WaPOR_data_components_and_methodology/NPP)                       |                    | D – M           | D – M          |
-| [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP)                     |                    | Y               | Y              |
+| [Gross Biomass Water Productivity (GBWP)](./WaPOR_data_components_and_methodology/WP)             | Y                   | Y               | Y              |
+| [Evaporation (E)](./WaPOR_data_components_and_methodology/AETI)                                   | D - Y                   | D - Y           | D - Y          |
+| [Transpiration (T)](./WaPOR_data_components_and_methodology/AETI)                                 | D - Y                   | D – Y           | D – Y          |
+| [Interception (I)](./WaPOR_data_components_and_methodology/AETI)                                  | D - Y                   | D – Y           | D – Y          |
+| [Actual Evapotranspiration and Interception (ETIa)](./WaPOR_data_components_and_methodology/AETI) | D - M -Y                   | D - M - Y       | D - M - Y      |
+| [Soil Moisture (SMI)](./WaPOR_data_components_and_methodology/RSM)                                | D                   | D               | D              |
+| [Net Primary Production (NPP)](./WaPOR_data_components_and_methodology/NPP)                       | D - M                   | D – M           | D – M          |
+| [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP)                     | Y                   | Y               | Y              |
 | [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET)                 | 24 – D – M – Y     |                 |                |
 | [Precipitation](./WaPOR_data_components_and_methodology/PCP)                                      | 24 – D – M - Y     |                 |                |
-| [Quality of NDVI](./WaPOR_data_components_and_methodology/QUAL)                                   |                    | D               | D              |
-| [Quality of NDVI long term](./WaPOR_data_components_and_methodology/QUAL)                         |                    | 1x              | 1x             |
-| [Quality of LST](./WaPOR_data_components_and_methodology/QUAL)                                    |                    | D               |                |
+| [Quality of NDVI](./WaPOR_data_components_and_methodology/QUAL)                                   | D                   | D               | D              |
+| [Quality of NDVI long term](./WaPOR_data_components_and_methodology/QUAL)                         | 1x                   | 1x              | 1x             |
+| [Quality of LST](./WaPOR_data_components_and_methodology/QUAL)                                    | D                   | D               |                |
 
 ## Technical approach  
 
