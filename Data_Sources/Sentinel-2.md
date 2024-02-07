@@ -2,10 +2,10 @@
 
 ## Sentinel-2  
 
-The Sentinel-2 satellites are together with [Landsat](./Landsat) the primary source for optical data at 100m (L2) and 30m (L3). Sentinel-2 is a European wide-swath, high-resolution, multi-spectral imaging mission. Currently, two satellites are in orbit (Sentinel-2A and Sentinel-2B), flying in the same orbit but with a 180 degrees phase difference. The MSI sensor samples 13 spectral bands, with four bands at 10m, six bands at 20m and three bands at 60m spatial resolution. Sentinel-2A has been in orbit since 23 June 2015, and Sentinel-2B launched on 7 March 2017, together providing a five-daily global coverage.  
+The Sentinel-2 satellites are together with [Landsat](./Landsat) the primary source for optical data at 100m (L2) and 20m (L3). Sentinel-2 is a European wide-swath, high-resolution, multi-spectral imaging mission. Currently, two satellites are in orbit (Sentinel-2A and Sentinel-2B), flying in the same orbit but with a 180 degrees phase difference. The MSI sensor samples 13 spectral bands, with four bands at 10m, six bands at 20m and three bands at 60m spatial resolution. Sentinel-2A has been in orbit since 23 June 2015, and Sentinel-2B launched on 7 March 2017, together providing a five-daily global coverage.  
 
 ### Purpose of data  
-Sentinel 2 satellites are used for both WaPOR L2 (resampled to 100m) and L3 (resampled to 30m) to produce the following data components:  
+Sentinel 2 satellites are used for both WaPOR L2 (resampled to 100m) and L3 (resampled to 20m) to produce the following data components:  
 ‐	[NDVI](../Intermediate_Data_Components/NDVI)/[fAPAR](../Intermediate_Data_Components/fAPAR) composites for Level 2  
 ‐	[NDVI](../Intermediate_Data_Components/NDVI)/[fAPAR](../Intermediate_Data_Components/fAPAR) composites for Level 3  
 ‐	[Surface albedo](../Intermediate_Data_Components/ALB) for Level 2  
@@ -31,7 +31,7 @@ Both Sentinel-2A and 2B data is used.
 | B11  | 20 m       | 1610 nm            | Short Wave Infrared (SWIR)       | thermal sharpening                 |
 | B12  | 20 m       | 2190 nm            | Short Wave Infrared (SWIR)       | thermal sharpening                 |
 
-**Level 2 thermal sharpening:** Sentinel-2 L2A data (Bottom-Of-Atmosphere reflectances in cartographic geometry) at 10-20m spatial resolution is used to produce 100m resolution features (both individual bands and indices that combine 2 or more Sentinel-2 bands). These features are used in the thermal sharpening procedure to predict land surface temperature. The individual bands are masked with the standard Sentinel-2 Sen2cor mask andsmoothened and interpolated by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017) prior to calculating the indices.    
+**Level 2 thermal sharpening:** Sentinel-2 L2A data (Bottom-Of-Atmosphere reflectances in cartographic geometry) at 10-20m spatial resolution is used to produce 100m resolution features (both individual bands and indices that combine 2 or more Sentinel-2 bands). These features are used in the thermal sharpening procedure to predict land surface temperature. The individual bands are masked with the standard Sentinel-2 Sen2cor mask and smoothened and interpolated by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017) prior to calculating the indices.    
 
 **Level 2 data production:** Level 2 uses Sentinel-2 L2A. These images are already atmospherically corrected with the Sen2Cor atmospheric correction methodology. The data is resampled to 100m and then used for the calculation of NDVI and albedo after cloud masking, which is based on the standard Sen2cor mask and a neural network approach (KappaMask). KappaMask is a cloud detector developed by [KappaZeta LTD](https://kappazeta.ee/) for Sentinel-2 Level-1C and Level-2A input products. The project was funded by European Space Agency, Contract No. 4000132124/20/I-DT ([Domnich et al, 2021](https://doi.org/10.3390/rs13204100)).   
 
