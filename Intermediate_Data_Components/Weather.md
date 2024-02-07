@@ -2,7 +2,7 @@
 
 ## Weather data  
 
-[Biomass production](](../WaPOR_data_components_and_methodology/NPP) and [evapotranspiration](](../WaPOR_data_components_and_methodology/AETI) are driven by meteorological conditions. The transmissivity of the atmosphere affects the available solar radiation at the land surface while precipitation, temperature, wind speed and relative humidity are important factors for evapotranspiration.  
+[Biomass production](../WaPOR_data_components_and_methodology/NPP) and [evapotranspiration](../WaPOR_data_components_and_methodology/AETI) are driven by meteorological conditions. The transmissivity of the atmosphere affects the available solar radiation at the land surface while precipitation, temperature, wind speed and relative humidity are important factors for evapotranspiration.  
 
 ### WaPOR application  
 
