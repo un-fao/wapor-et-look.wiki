@@ -6,7 +6,7 @@ Topography is an important land surface characteristic. Elevation, slope and asp
 
 ### Purpose of data  
 
-The Copernicus DEM is used to generate information on surface characteristics required for the algorithms.  
+The Copernicus DEM is used to generate information on surface characteristics (elevation, slope and aspect) required for the algorithms.  
 
 ### Approach  
 
