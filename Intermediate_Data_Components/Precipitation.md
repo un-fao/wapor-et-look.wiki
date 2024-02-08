@@ -9,4 +9,4 @@ Rainfall estimates are delivered to WaPOR, and is also used as input for estimat
 |--             |--     |--         |--                                                         |--                 |
 |PCP	        |mm	    |0 - 100	|WaPOR data component and input to estimate interception	|Daily              |
 
-The L1 Precipitation data component is derived from the Climate Hazards Group InfraRed Precipitation with Station data ([CHIRPS](../Data_Sources/CHIRPS)) dataset. It is also used as input for estimating [Interception](../WaPOR_data_components_and_methodology/AETI) except, in case CHIRPS is delayed the [GEOS-5](../Data_Sources/GEOS-5) Precipitation product is used as backup for NRT processing. 
+The L1 Precipitation data component is derived from the Climate Hazards Group InfraRed Precipitation with Station data ([CHIRPS](../Data_Sources/CHIRPS)) dataset. For estimating [Interception](../WaPOR_data_components_and_methodology/AETI), the GPM iMERG precipitation product is used.
