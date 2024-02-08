@@ -1,8 +1,8 @@
 *[CHIRPS](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5](./ERA5), [GEOS-5](./GEOS-5), [Landsat](./Landsat), [MSG](./MSG), [Sentinel-2](./Sentinel-2), [VIIRS](./VIIRS) and [WorldCover](./WorldCover)*  *
 
-## The Global Precipitation Measurement Mission (GPM)   
+## The Global Precipitation Measurement (GPM) IMERG   
 
-The Global Precipitation Measurement Mission (GPM) precipitation data is used to calculate Interception.  
+NASA’s Integrated Multi-satellitE Retrievals for GPM (IMERG) Late product is used to calculate Interception.   
 
 ### Purpose of the data  
 
