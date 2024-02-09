@@ -16,7 +16,9 @@ Land Surface Temperature data is used for the production of the following data c
 
 The Visible Infrared Imaging Radiometer Suite (VIIRS) instrument is aboard the joint NASA/NOAA Suomi National Polar-orbiting Partnership (Suomi NPP, launched October 2011) and National Oceanic and Atmospheric Administration (NOAA-20, launched November 2017, and NOAA-21, launched 10 November 2022) satellites. VIIRS was developed based on the experiences and lessons from both Terra and Aqua MODIS which were used for previous versions of WaPOR but have reached the end of its design life. There are currently 2 more missions planned: JPSS-3 in 2027 and JPSS-4 in 2032.  
 
-VIIRS has 22 channels ranging from 0.41 μm to 12.01 μm. Five of these channels are high resolution image bands (375m) and sixteen serve as moderate-resolution bands. For the calculation of Albedo and NDVI the VIIRS VNP09/VJ109 Atmospherically Corrected Surface Reflectance products are used.  
+VIIRS has 22 channels ranging from 0.41 μm to 12.01 μm. Five of these channels are high resolution image bands (375m) and sixteen serve as moderate-resolution bands. 
+
+For the calculation of Albedo and NDVI the VIIRS VNP09/VJ109 Atmospherically Corrected Surface Reflectance products are used.  
 
 NASA provides VIIRS Land Surface Temperature and Emissivity data product based on three thermal infrared bands (M14, M15 and M16) of 750m at nadir (VPN21_L2). As the VIIRS Brightness Temperature layer (band I5) provides a higher resolution than the Land Surface Temperature and Emissivity data product (750m), it is used as input for deriving the LST with a  resolution at 375m. This layer provides the brightness temperature in Kelvin (K) calculated from top-of-the-atmosphere radiances. The VIIRS Brightness Temperature layer is calculated from VIIRS Calibrated Radiances (VNP02/VJ102) and is available from the Suomi NPP  and NOAA satellites.  
 
