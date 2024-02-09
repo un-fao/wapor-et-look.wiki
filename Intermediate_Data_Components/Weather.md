@@ -57,6 +57,6 @@ The quality and resolution of the input data has a strong impact on the output d
 ### Functions and workflow  
 
 The meteorological data is further processed in the following workflows:  
- - The  [Reference Evapotranspiration (RET)](../WaPOR_data_components_and_methodology/RET) and [Evapotranspiration (E, T, I)](](../WaPOR_data_components_and_methodology/AETI) workflows use daily meteorological data  
- - The [Soil Moisture](](../WaPOR_data_components_and_methodology/RSM) workflow uses instantaneous meteorological data  
- - The [NPP](](../WaPOR_data_components_and_methodology/NPP) workflow uses daily meteorological data (mean, max and min air temperature and solar radiation) and indirectly (through the soil moisture stress) instantaneous meteorological data
+ - The  [Reference Evapotranspiration (RET)](../WaPOR_data_components_and_methodology/RET) and [Evapotranspiration (E, T, I)](../WaPOR_data_components_and_methodology/AETI) workflows use daily meteorological data  
+ - The [Soil Moisture](../WaPOR_data_components_and_methodology/RSM) workflow uses instantaneous meteorological data  
+ - The [NPP](../WaPOR_data_components_and_methodology/NPP) workflow uses daily meteorological data (mean, max and min air temperature and solar radiation) and indirectly (through the soil moisture stress) instantaneous meteorological data
