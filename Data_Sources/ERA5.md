@@ -14,7 +14,7 @@ ERA5 and AgERA5 data is used to create the [Weather data](./Weather) for the fin
 
 ### Approach  
 
-The full ERA5 and AgERA5 datasets are held in the ECMWF data archive (MARS) and a pertinent sub-set of these data, interpolated to a regular latitude/longitude grid, has been copied to the C3S Climate Data Store (CDS) disks. ERA5 and AgERA5 data on the CDS disks can be downloaded either from the relevant CDS download page or using the CDS API. The datasets used are temperature at 2m height, dewpoint temperature at 2m height, mean sea level pressure, wind speed in the east-west and north-south direction, precipitation, and solar radiation. ERA5 and AgERA5 data is available from January 1979.  
+The full ERA5 and AgERA5 datasets are held in the ECMWF data archive (MARS) and a pertinent sub-set of these data, interpolated to a regular latitude/longitude grid, has been copied to the C3S Climate Data Store (CDS) disks. ERA5 and AgERA5 data on the CDS disks can be downloaded either from the relevant CDS download page or using the CDS API. The datasets used are temperature at 2m height, dewpoint temperature at 2m height, mean sea level pressure, wind speed in the east-west and north-south direction. Precipitation and solar radiation are back up datasets in case GEOS-5 and IMERG fail.. ERA5 and AgERA5 data is available from January 1979.  
 
 ### Challenges  
 
