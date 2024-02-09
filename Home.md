@@ -31,8 +31,9 @@ This document provides a detailed description of the processing chain applied fo
 ## Release Notes 
 
 #### 3.0 2024/02/09
-•	Updated Landsat (from primary to secondary source for most L3 areas)
-•	Added precipitation source
+•	Updated Landsat (from primary to secondary source for most L3 areas)  
+•	Added precipitation source GPM iMERG
+•	Added statics z_oro and z_coarse 
 
 
 #### 3.0 2023/06/05
