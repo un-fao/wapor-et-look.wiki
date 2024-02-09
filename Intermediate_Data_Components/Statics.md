@@ -37,3 +37,7 @@ ETLook uses the following spatially varying, temporally static global maps:
 |t_opt [C]	|[Yearly air temperature amplitude optimum, a parameter for the temperature stress function](https://www.fao.org/aquastat/py-wapor/et_look_rsts/stress.html#pywapor.et_look_v2.stress.stress_temperature) |The Jarvis optimum temperature is defined as the optimum temperature for plant stomatal conductance. Is based on the most common air temperature based on climate dataset|
 |vpd_slope	|[Parameter for the vapour stress function](https://www.fao.org/aquastat/py-wapor/et_look_rsts/stress.html#pywapor.et_look_v2.stress.stress_vpd) |The slope coefficient of the vapour pressure deficit stress curve|
 |z_obst_max [m]	|[Used for calculating surface roughness length](https://www.fao.org/aquastat/py-wapor/et_look_rsts/roughness.html#pywapor.et_look_v2.roughness.roughness_length) |Values are attributed to land cover.It takes into account the effect of a growing vegetation due to the relationship with NDVI.|
+
+|z_oro [m]	|[Used for calculating surface roughness length](https://www.fao.org/aquastat/py-wapor/et_look_rsts/roughness.html#pywapor.et_look_v2.roughness.roughness_length) |Values are attributed to the terrain. It takes into account the topographic relief of the Earth's surface.|
+
+|z_coarse [m]	|Used to correct the air temperature for the elevation by calculating the local difference between the actual elevation and coarse elevation. ||
