@@ -52,4 +52,4 @@ The spatial resolution of the LST product that can be derived from the VIIRS Bri
 
 In case of failure of the VIIRS sensors, the following back-ups could be used, listed in order of importance:  
  ‐ Sentinel-3, launched in 2016, with its on-board sensors OLCI and SLSTR, can provide information on land reflectance and land surface temperature in resolutions of 300 and 1000m respectively.  
- ‐ MODIS Land Surface Temperature and Emissivity (LST/E) products provide per-pixel temperature and emissivity values on a daily basis at 1 km spatial resolution. Both Aqua and Terra MODIS have reached the end of its design life but are still operational.
+ ‐ MODIS Land Surface Temperature and Emissivity (LST/E) products provide per-pixel temperature and emissivity values on a daily basis at 1 km spatial resolution. Both Aqua and Terra MODIS have reached the end of its design life but are still operational until 2025-mid 2026 (https://nsidc.org/data/modis).
