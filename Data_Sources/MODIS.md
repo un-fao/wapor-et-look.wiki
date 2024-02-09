@@ -15,7 +15,7 @@ The first Moderate-resolution Imaging Spectroradiometer (MODIS) instrument was l
 
 MODIS has 36 spectral bands ranging from 0.4 μm to 14.4 μm. Two of these bands are high resolution image bands (250m), five bands are at 500m and 29 bands serve as moderate-resolution bands (1km). 
 
-For the calculation of Albedo and NDVI the 250m and 500m products are used.  
+For the calculation of Albedo and NDVI the 250m and 500m MOD09 products are used.  
 
 All MODIS data are freely available from several ftp archives such as [Level-1 and Atmosphere Archive & Distribution System (LAADS) Distributed Active Archive Center (DAAC) platform](https://ladsweb.modaps.eosdis.nasa.gov). 
 
