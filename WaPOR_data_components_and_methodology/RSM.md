@@ -132,13 +132,13 @@ The soil moisture algorithm follows the procedure outlined by Yang et al. (2015)
 #### Air density (NRT processing, using GEOS-5)  
 ![instantaneous_air_density_NRT.png](https://bitbucket.org/repo/LbaLA5k/images/2578969906-instantaneous_air_density_NRT.png)  
    
-#### Air density (final processing, using AgERA5)  
+#### Air density (final processing, using ERA5)  
 ![instantaneous_air_density_final.png](https://bitbucket.org/repo/LbaLA5k/images/1853206234-instantaneous_air_density_final.png)  
 
 #### Atmospheric emissivity (NRT processing, using GEOS-5)  
 ![instantaneous_atmospheric_emissivity_NRT.png](https://bitbucket.org/repo/LbaLA5k/images/1264071963-instantaneous_atmospheric_emissivity_NRT.png)  
 
-#### Atmospheric emissivity (final processing, using AgERA5)  
+#### Atmospheric emissivity (final processing, using ERA5)  
 ![instantaneous_atmospheric_emissivity_final.png](https://bitbucket.org/repo/LbaLA5k/images/4178778270-instantaneous_atmospheric_emissivity_final.png)  
 
 #### Bare soil maximum temperature  
