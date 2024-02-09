@@ -13,7 +13,9 @@ Solar radiation is derived from:
 - the shortwave radiation product of [MSG](../Data_Sources/MSG) (level 2 and level 3 areas in Africa, Asia and Europe); and   
 - the slope and aspect derived from  [Copernicus DEM](../Data_Sources/CopernicusDEM) digital elevation data.  
 
-The shortwave radiation data is used to calculate daily transmissivity. The shortwave radiation data is not used directly but the the slope and aspect maps are used to calculate the solar radidation for inclined surfaces (Tasumi et al, 2006). The transmissivity is used as a proxy to distinguish between direct and diffuse radiation. At lower transmissivity values a larger percentage of the solar radiation is considered diffuse. Diffuse solar radiation is estimated by ignoring the aspect and slope of the underlying terrain. At high transmissivity values the effects of the aspect and slope of the terrain are much more visible. 
+Transmissivity is derived from MSG shortwave radiation (or GEOS-5) by also computing the shortwave radiation at the top of the atmosphere. However, because of the low spatial resolution of MSG data we use this coarse resolution transmissivity together with the solar radiation calculations which are done at the resolution of the different levels. The most important inputs for the solar radiation calculations are the slope and aspect which are provided at the different level resolutions (300m, 100m and 20m).
+
+The transmissivity is used as a proxy to distinguish between direct and diffuse radiation. At high transmissivity values most of the solar radiation is attributed to direct radiation and the effects of the aspect and slope of the terrain are much more visible. At lower transmissivity values a larger percentage of the solar radiation is considered diffuse. Diffuse solar radiation is estimated by ignoring the aspect and slope of the underlying terrain. 
 
 ***Table 12:  Overview of Solar Radiation data component***
 
