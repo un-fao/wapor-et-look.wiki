@@ -9,9 +9,9 @@ The availability of solar energy is the main driver for evapotranspiration and b
 This intermediate data component calculates the amount of solar radiation (expressed in Wm-2d-1) that reaches the land surface of a specific location on a specific day, based on the combined effect of location, date, local topography and atmospheric conditions. It is delivered on a daily basis for all three levels. Solar radiation values typically range from around 50 (when transmissivity is very low) to around 300 Wm-2d-1.  In addition to the daily solar radiation, another data component, the instantaneous solar radiation, is calculated separately. This data component calculates the amount of solar radiation (in Wm-2) at time of satellite overpass and is used as input to compute the instantaneous [soil moisture](../WaPOR_data_components_and_methodology/RSM).   
 
 Solar radiation is derived from:
-- the surface incident shortwave flux (swgdn)[GEOS-5](../Data_Sources/GEOS-5) (level 1); or
-- the shortwave radiation product of [MSG](../Data_Sources/MSG) (level 2 and level 3 areas in Africa, Asia and Europe); and 
-- the slope and aspect derived from  [Copernicus DEM](../Data_Sources/CopernicusDEM) digital elevation data. 
+- the surface incident shortwave flux (swgdn)[GEOS-5](../Data_Sources/GEOS-5) (level 1); or  
+- the shortwave radiation product of [MSG](../Data_Sources/MSG) (level 2 and level 3 areas in Africa, Asia and Europe); and   
+- the slope and aspect derived from  [Copernicus DEM](../Data_Sources/CopernicusDEM) digital elevation data.  
 
 The shortwave radiation data is used to calculate daily transmissivity. The shortwave radiation data is not used directly but the the slope and aspect maps are used to calculate the solar radidation for inclined surfaces (Tasumi et al, 2006). The transmissivity is used as a proxy to distinguish between direct and diffuse radiation. At lower transmissivity values a larger percentage of the solar radiation is considered diffuse. Diffuse solar radiation is estimated by ignoring the aspect and slope of the underlying terrain. At high transmissivity values the effects of the aspect and slope of the terrain are much more visible. 
 
