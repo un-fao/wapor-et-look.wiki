@@ -16,4 +16,4 @@ fAPAR is produced at both levels with a dekadal temporal resolution. It is not p
 
 ### Methodology
 fAPAR is estimated using a direct relationship between the [NDVI](../Intermediate_Data_Components/NDVI) and a global fAPAR product, as shown in the equation below. This equation has been derived using polynomial regression between NDVI and the Copernicus fAPAR product. As smoothed and gap-filled NDVIs are used as input, no further processing of the fAPAR is needed.   
--	fAPAR = 7.110NDVI<sup>4</sup> – 12.436NDVI3 + 7.055NDVI^2^ – 0.387NDVI – 0.0037
+-	fAPAR = 7.110NDVI<sup>4</sup> – 12.436NDVI<sup>3</sup> + 7.055NDVI<sup>2</sup> – 0.387NDVI – 0.0037
