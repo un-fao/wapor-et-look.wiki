@@ -78,7 +78,7 @@ where a is the light extinction factor for net radiation [-].
 
 The leaf area index (LAI) I<sub>lai</sub> [m<sup>2</sup>m<sup>-2</sup>] describes the amount of green leaf area per unit of soil area. A leaf area index equal to zero indicates that there is no vegetation present, a leaf area index larger than zero indicates the presence of green leaves. The [NDVI](../Intermediate_Data_Components/NDVI) I<sub>ndvi</sub> [-] is used to derive\ I<sub>lai</sub>.  This is done in two steps. First, NDVI is used to calculate vegetation cover c<sub>veg</sub>, which is subsequently converted into leaf area index. The two equations below describe this conversion for a specific range of the NDVI value.  
 
-![AET7c.png](https://bitbucket.org/repo/LbaLA5k/images/4112022925-AET7c.png)
+![AET7c.png](https://bitbucket.org/repo/LbaLA5k/images/4265354450-AET7c.png)
 
 
 The second step is the conversion from vegetation cover to leaf area index I<sub>lai</sub> according to the following relationships:   
