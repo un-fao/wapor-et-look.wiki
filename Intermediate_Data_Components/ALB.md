@@ -34,7 +34,7 @@ Surface Albedo is derived from [Sentinel-2](../Data_Sources/Sentinel-2) L2A data
 
 #### Level 3 processing  
 
-At Level 3 surface albedo is based on Landsat and Sentinel-2 reflectance data. Surface albedo is derived using the weight function described above. The missing data in the daily albedo time series (resulting from cloud masking) is then modelled using the gap-filling approach developed by Weiss, Daniel J., et al. (2014). This approach uses both spatial and temporal information within the albedo time-series to fill the missing pixels. The noise in the filled albedo time series is later smoothed out by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017).  
+At Level 3 surface albedo is based on Landsat and Sentinel-2 reflectance data. Surface albedo is derived using the weight function described above. The missing data in the daily albedo time series (resulting from cloud masking) is then modelled using the gap-filling approach developed by Weiss, Daniel J., et al. (2014). This approach uses both spatial and temporal information within the albedo time-series to fill the missing pixels. The noise in the filled albedo time series is later smoothed out by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017), a fast, flexible smoother technique.  
 
 ### Challenges  
 
