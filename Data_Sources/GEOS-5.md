@@ -13,13 +13,13 @@ This data is used to produce [Weather data](./Weather) input to create NRT [NPP]
 The GEOS-5 systems are being developed by the Global Modeling and Assimilation Office (GMAO) to support NASA's earth science research. The data are sourced from the [NASA NCCS Dataportal](https://portal.nccs.nasa.gov/gmao/geos-fp/das/). Data is freely available with a time-step of 6 hours. GEOS-5 data is available from 21 February 2014.  
 
 GEOS-5 parameters used are:  
-* Air temperature at 2m (t2m)  
-* Surface pressure is derived from sea level pressure [slp] and corrected for altitude using the DEM.   
-* Relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using GEOS-5 specific humidity at 2 m above the displacement height [qv2m], GEOS-5 sea level pressure [slp], and air temperature at 2m [t2m].  
-* Wind speed is derived from eastward [u10m] and northward [v10m] wind speed components.  
-* For atmospheric correction we use clear-sky radiation derived using GEOS5 total column water vapor [tqv], GEOS5 total column ozone [to3], and GEOS5 aerosols: total aerosol angstrom parameter (470-870 nm) [totangstr], total aerosol extinction AOT (550 nm) [totexttau].  
-* Precipitation is derived from total surface precipitation (prectot).  
-* Shortwave radiation is derived from the surface incident shortwave flux (swgdn).  
+* * Air temperature at 2m (t2m)  
+* * Surface pressure is derived from sea level pressure [slp] and corrected for altitude using the DEM.   
+* * Relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using GEOS-5 specific humidity at 2 m above the displacement height [qv2m], GEOS-5 sea level pressure [slp], and air temperature at 2m [t2m].  
+* * Wind speed is derived from eastward [u10m] and northward [v10m] wind speed components.  
+* * For atmospheric correction we use clear-sky radiation derived using GEOS5 total column water vapor [tqv], GEOS5 total column ozone [to3], and GEOS5 aerosols: total aerosol angstrom parameter (470-870 nm) [totangstr], total aerosol extinction AOT (550 nm) [totexttau].  
+* * Precipitation is derived from total surface precipitation (prectot).  
+* * Shortwave radiation is derived from the surface incident shortwave flux (swgdn).  
 
 ### Challenges  
 
