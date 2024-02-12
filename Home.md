@@ -3,7 +3,7 @@ Welcome to the wiki of the WaPOR version 3 methodology.
 
 # WaPOR methodology 
 *Version 3.0*    
-*5 June 2023*  
+*12 February 2024*  
 
 Achieving Food Security in the future while using water resources in a sustainable manner will be a major challenge for current and future generations. Increasing population, economic growth and climate change all add to increasing pressure on available resources. Agriculture is a key water user and careful monitoring of water productivity in agriculture and exploring opportunities to increase it is required. Improving water productivity often represents the most important avenue to cope with increased water demand in agriculture. Systematic monitoring of water productivity through the use of Remote Sensing techniques can help to identify water productivity gaps and evaluate appropriate solutions to close these gaps.  
 
