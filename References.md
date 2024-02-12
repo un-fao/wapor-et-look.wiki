@@ -111,7 +111,7 @@ Rozenstein, O., Qin, Z., Derimian, Y. And Karnieli, A. Derivation of Land Surfac
 
 Sánchez, J. M., Caselles, V., & Kustas, W. P. (2008). Estimating surface energy fluxes using a micro-meteorological model and satellite images. Tethys J. Weather Clim. West. Mediterr, 5, 25-36.  
 
-Schlesinger, W.H. 1991. Biogeochemistry, an Analysis of Global Change. New York, USA, Academic Press.  
+Schlesinger, W.H. 1991. Biogeochemistry, an Analysis of Global Change. New York, USA, Academic Press.
 
 Smith, J. H., Stehman, S. V., Wickham, J. D., & Yang, L. (2003). Effects of landscape characteristics on land-cover class accuracy. Remote Sensing of Environment, 84(3), 342-349.  
 
