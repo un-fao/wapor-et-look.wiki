@@ -24,7 +24,7 @@ The light use efficiency factors applied in WaPOR NPP calculations are based on 
 
 The table below gives an overview of the optimized LUE values per World Cover land cover class.  
 
-***Table x: WaPOR land cover classes with parameterized Light Use Efficiency (LUE) values for all three levels (derived from the WaPOR NPP data manual v2 document)***
+***Table 1: WaPOR land cover classes with parameterized Light Use Efficiency (LUE) values for all three levels (derived from the WaPOR NPP data manual v2 document)***
 
 |ESA WorldCover 2021 class | LUE (kgDM/GJPA) | 
 | -                        | -               |
