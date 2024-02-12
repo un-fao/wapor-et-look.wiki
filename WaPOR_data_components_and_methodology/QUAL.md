@@ -13,7 +13,7 @@ WaPOR provides quality layers for the [NDVI](./Intermediate_Data_Components/NDVI
  
 The NDVI quality layer not only represents the quality for the NDVI, but also for [Evapotranspiration](../WaPOR_data_components_and_methodology/AETI), [fAPAR](./Intermediate_Data_Components/fAPAR) and [NPP](../WaPOR_data_components_and_methodology/NPP) as these are calculated using the NDVI composites as input. LST is used to produce the decadal soil moisture stress data composites and thus has impact on the quality of evapotranspiration and biomass outputs.  
 
-***Table X:  Overview of NDVI intermediate data component and complementary quality layer***  
+***Table 1:  Overview of NDVI intermediate data component and complementary quality layer***  
 
 |Data component	|Unit	|Range	|Use	|Temporal resolution|
 |--|--|--|--|--|
@@ -31,5 +31,4 @@ The quality layer is produced during the compositing of the NDVI. The quality in
 An additional long-term NDVI quality layer is produced as a summary of the quality for the entire time period. Pixel values indicate the percentage of good NDVI observations over the entire time period. Whereas the dekadal NDVI Quality layer shows the quality of the data for a specific time of year, the long-term NDVI quality layer has been added to give users a quick overview of the areas that tend to suffer more cloud cover.  
 
 #### LST quality layer  
-Cloud cover causes data gaps in the input data required for the calculation of relative soil moisture content and soil moisture stress. Daily soil moisture is determined from daily LST images with cloud covered parts masked out. These daily images are then composited into dekadal data, taking into account the quality of the input LST layer (i.e. viewing angle and proximity to clouds). The Land Surface Temperature Quality layer indicates the number of days since the last observation, given on a pixel-by-pixel basis. The LST Quality layer is only produced for Level 1 and 2 because at level 3 Land Surface Temperature is obtained from instantaneous Landsat data which does not require compositing or interpolation methods.   
-
+Cloud cover causes data gaps in the input data required for the calculation of relative soil moisture content and soil moisture stress. Daily soil moisture is determined from daily LST images with cloud covered parts masked out. These daily images are then composited into dekadal data, taking into account the quality of the input LST layer (i.e. viewing angle and proximity to clouds). The Land Surface Temperature Quality layer indicates the number of days since the last observation, given on a pixel-by-pixel basis. The LST Quality layer is only produced for Level 1 and 2 because at level 3 Land Surface Temperature is obtained from instantaneous Landsat data which does not require compositing or interpolation methods.
