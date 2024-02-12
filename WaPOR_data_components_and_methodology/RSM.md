@@ -10,7 +10,7 @@ Evaporation reduces as vegetation cover increases. Soils fully covered by vegeta
 Relative soil moisture content and soil moisture stress is produced at both levels at a dekadal temporal resolution. Soil moisture stress is an intermediate data components that is used as input to other data components and are not published through WaPOR. Relative soil moisture content is published as a beta product.  
 Soil moisture content varies strongly in time and place.  Within the WaPOR area of interest extremes occur in northern Africa and the Middle East where relative soil moisture content is very low throughout the year (with the exception of areas close to rivers) and the equatorial region which is characterised by high relative soil moisture content throughout the year. Other areas generally show more seasonal variation in soil moisture content. Pixel values of relative soil moisture content range between 0 and 1, where 0 is equal to the soil moisture content at wilting point and 1 is equal to the soil moisture content at field capacity. Soil moisture stress values also range between 0 and 1, where 0 means no stress and 1 maximum stress. 
 
-***Table x: Overview of the (intermediate) data components related to Soil Moisture***  
+***Table 1: Overview of the (intermediate) data components related to Soil Moisture***  
 
 |Data component	| Unit |Range |	Use | Temporal resolution |  
 |--|--|--|--|--|
@@ -26,14 +26,14 @@ The triangle method is named after the shape of the scatter plot that emerges wh
 Incoming radiation increases LST. This increase depends on the vegetation cover (NDVI). The LST increase is highest when no vegetation is present and smallest when vegetation fully covers the land surface. Therefore, the difference between the cold and the warm edge is largest for bare soil and smallest for fully vegetated surfaces. In general, LST is lower when the soil moisture content and/or the vegetation cover are higher.  
 
 ![Scatter-plot-of-NDVI-versus-surface-radiant-temperature-for-an-NS001-image-over-Walnut.png](https://bitbucket.org/repo/LbaLA5k/images/4237075717-Scatter-plot-of-NDVI-versus-surface-radiant-temperature-for-an-NS001-image-over-Walnut.png)  
-***Figure x: An example of a scatter plot of NDVI versus surface radiant temperature taken from Carlson (2007). The cold edge on the left side and the warm edge on the right side of the point cloud are clearly distinguishable. ***  
+***Figure 1: An example of a scatter plot of NDVI versus surface radiant temperature taken from Carlson (2007). The cold edge on the left side and the warm edge on the right side of the point cloud are clearly distinguishable. ***  
 
 A drawback of this method is that it requires calibration by manual selection of references pixels for each thermal image. This introduces subjectivity through the selection process and makes it difficult to operationalize for a larger area. This problem was overcome by the method developed by Yang et al. (2015). The original triangle method was modified by introducing the effect of stomatal closure of vegetation under dry condition as a result of water stress (Moran et al., 1994). As a result, the temperature of the warm edge at a fully vegetated surface becomes higher than under wet conditions. This results in a trapezoid shape as depicted in Figure 4, taken from the improved trapezoid method  of Yang et al. (2015).  
 
 The trapezoid, corners numbered A, B, C, D, are defined by the linear relationship between LST and vegetation cover under the two extreme conditions of the cold edge and the warm edge. The top line segment (A – B) shows this relationship under completely dry conditions (no available soil moisture). Point A represents bare soil. Point B represents full vegetation cover. The bottom line segment (D – C) represents soil moisture at field capacity. Again, on the left side (D) for bare soil and on the right side (C) for full vegetation cover. This linear relationship between LST and vegetation cover (under equal soil moisture conditions) is not only true for the extreme conditions but for each value of the soil moisture content, as shown by the soil wetness isolines in below figure.  
 
 ![trapezoid.png](https://bitbucket.org/repo/LbaLA5k/images/1811170300-trapezoid.png)  
-***Figure x: The trapezoidal vegetation coverage (Fc) / land surface temperature (LST) space (transposed axis). Points A, B, C and D are estimated for each separate pixel using modified Penman/Monteith equations. Source: Yang et al., 2015.***  
+***Figure 2: The trapezoidal vegetation coverage (Fc) / land surface temperature (LST) space (transposed axis). Points A, B, C and D are estimated for each separate pixel using modified Penman/Monteith equations. Source: Yang et al., 2015.***  
 
 The relative soil moisture content of a specific location (e.g. point E) can be derived from its relative distance to the cold edge (a) and warm edge (b) using:  
 
