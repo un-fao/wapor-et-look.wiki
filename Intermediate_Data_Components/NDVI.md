@@ -22,7 +22,7 @@ NDVI is based on the spectral reflectance of the red and near-infrared wavelengt
 
 **Level 2 preprocessing**: NDVI is based on Sentinel-2 L2a reflectances which are resampled to 100m prior to calculating NDVI. The NDVI time series is smoothened and interpolated by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017) for every 100x100m pixel.  
 
-**Level 3 preprocessing**: NDVI at Level 3 is based on both Sentinel-2 and Landsat bottom of atmosphere reflectance data. Once the Landsat and Sentinel-2 input data is pre-processed, the NDVI is calculated using the Red and NIR bands. The missing data in the daily NDVI time series (resulting from cloud masking) is then modelled using the gap-filling approach developed by Weiss, Daniel J., et al. (2014). This approach uses both spatial and temporal information within the NDVI time-series to fill the missing pixels. The noise in the filled NDVI time series is later smoothed out by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017).   
+**Level 3 preprocessing**: NDVI at Level 3 is based on both Sentinel-2 and Landsat bottom of atmosphere reflectance data. Once the Landsat and Sentinel-2 input data is pre-processed, the NDVI is calculated using the Red and NIR bands. The missing data in the daily NDVI time series (resulting from cloud masking) is then modelled using the gap-filling approach developed by Weiss, Daniel J., et al. (2014). This approach uses both spatial and temporal information within the NDVI time-series to fill the missing pixels. The noise in the filled NDVI time series is later smoothed out by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017), a fast, flexible smoother technique.   
 
 ### Challenges  
 
