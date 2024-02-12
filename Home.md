@@ -30,8 +30,12 @@ This document provides a detailed description of the processing chain applied fo
 
 ## Release Notes 
 
+
+#### 3.0 2024/02/12
+•	Updated Pipeline description on PCP and RET spatial resolution and extent
+
 #### 3.0 2024/02/09
-•	Updated Data SourceLandsat (from primary to secondary source for most L3 areas)  
+•	Updated Data Source Landsat (from primary to secondary source for most L3 areas)  
 •	Added Data Source IMERG precipitation  
 •	Updated Data Source VIIRS (inputs used)  
 •	Added Data Source MODIS  
