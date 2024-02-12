@@ -72,7 +72,7 @@ After evaluating the features with some example datasets, a limited set of featu
 
 | Sentinel bands    | Sentinel indices: | Elevation-related   indices:  |
 |------------       |---------------    |---------------------------    |
-| B2 (green)        | MNDWI             | Aspect                        |
+| B2 (blue)         | MNDWI             | Aspect                        |
 | B8 (NIR)          | PSRI              | Slope                         |
 |                   | NMDI              | Elevation                     |
 |                   | VARI_RED_EDGE     | Cosine solar zenith angle     |
