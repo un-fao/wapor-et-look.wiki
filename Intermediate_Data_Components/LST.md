@@ -101,4 +101,4 @@ The flowchart of the whole process shows the inputs of the process (high resolut
 - Using the difference between the original LST and both modelled coarse resolution LST the regression coefficient for both the local and global approach are being weighted. These weights are then applied to the high resolution features derived in the first step and will lead to a high resolution LST.  
 
 ![ThermSharp_left_right.png](https://bitbucket.org/repo/LbaLA5k/images/2993587192-ThermSharp_left_right.png)
-***Figure x Flowchart of the thermal sharpening procedure ***
+***Figure 1 Flowchart of the thermal sharpening procedure ***
