@@ -2,7 +2,7 @@
 
 ## MSG  
 
-Atmospheric transmissivity determines the fraction of solar radiation that transverses through the atmosphere and reaches the Earth’s surface. Cloud cover information is used to quantify the transmissivity of the atmosphere for shortwave solar radiation. The [Meteosat Second Generation (MSG)](../Data_Sources/MSG) geostationary satellite measures cloud cover with time steps of 15 minutes. Derived down-welling surface fluxes provided are reliable inputs for calculating daily transmissivity. MSG is available for Africa/Europe and for the Indian Ocean (MSG-IODC) at approximately 3km.
+Atmospheric transmissivity determines the fraction of solar radiation that transverses through the atmosphere and reaches the Earth’s surface. Cloud cover information is used to quantify the transmissivity of the atmosphere for shortwave solar radiation. The [Meteosat Second Generation (MSG)](https://www.eumetsat.int/meteosat-second-generation) geostationary satellite measures cloud cover with time steps of 15 minutes. Derived down-welling surface fluxes provided are reliable inputs for calculating daily transmissivity. MSG is available for Africa/Europe and for the Indian Ocean (MSG-IODC) at approximately 3km.
 
 ### Purpose of data  
 
