@@ -126,6 +126,7 @@ The surface resistances in the Penman-Monteith equations describe the influence 
 The soil resistance r<sub>s,soil</sub> is modelled using the minimal soil resistance r<sub>soil,min</sub> and relative soil moisture content S<sub>e</sub> by means of a constant power function (Camillo and Gurney, 1986; Clapp and Hornberger, 1978; Dolman, 1993; Wallace et al., 1986):  
 
 ![AET11a.png](https://bitbucket.org/repo/LbaLA5k/images/3701319495-AET11a.png)  
+![AET11a2.png](https://bitbucket.org/repo/LbaLA5k/images/1643610760-AET11a2.png)
 
 The canopy resistance is a function of the leaf area index, minimum stomatal resistance r<sub>canopy,min</sub> and a number of reduction factors (Jarvis, 1976; Stewart, 1988).  The Jarvis-Stewart parameterization describes the joint response of soil moisture and LAI on transpiration considering meteorological conditions (solar radiation, temperature and relative humidity &phi;):  
 
