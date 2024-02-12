@@ -13,7 +13,7 @@ The main differences (besides the changes in inputs and methodology) between ver
 
 |Level    | Dataset                     | Resolution | Region of Interest                                 |
 |------   |---------                    |------------|--------------------------------------              |  
-| Level 1 |RET                          | 0.625&deg; longitude by 0.5&deg; latitude       | Global        |
+| Level 1 |RET                          | 0.3125&deg; longitude by 0.25&deg; latitude       | Global        |
 | Level 1 |PCP                          | 0.05&deg;  | Global (from 50 degrees South to 50 degrees North) |
 | Level 1 |E,T,I,AETI, NPP,RSM, TBP, WP | 300m       | Global (from 50 degrees South to 80 degrees North) |
 | Level 2 |E,T,I,AETI, NPP,RSM, TBP, WP | 100m       | Africa and Near East and Sri Lanka                 |
@@ -38,7 +38,7 @@ Table 2 lists the data components available in the WaPOR database. Most data com
 | [Soil Moisture (SMI)](./WaPOR_data_components_and_methodology/RSM)                                | D                   | D               | D              |
 | [Net Primary Production (NPP)](./WaPOR_data_components_and_methodology/NPP)                       | D - M                   | D – M           | D – M          |
 | [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP)                     | Y                   | Y               | Y              |
-| [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET) (~0.5&deg;)           | 24 – D – M – Y     |                 |                |
+| [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET) (~0.25&deg;)           | 24 – D – M – Y     |                 |                |
 | [Precipitation](./WaPOR_data_components_and_methodology/PCP) (0.05&deg;)                               | 24 – D – M - Y     |                 |                |
 | [Quality of NDVI](./WaPOR_data_components_and_methodology/QUAL)                                   | D                   | D               | D              |
 | [Quality of NDVI long term](./WaPOR_data_components_and_methodology/QUAL)                         | 1x                   | 1x              | 1x             |
