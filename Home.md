@@ -34,6 +34,7 @@ This document provides a detailed description of the processing chain applied fo
 #### 3.0 2024/02/12
 •	Updated Pipeline description on PCP and RET spatial resolution and extent  
 •	Added solar radiation and precipitation inputs to Pipeline description  
+•	Tenacity factor to 2 (RSM)  
 
 #### 3.0 2024/02/09
 •	Updated Data Source Landsat (from primary to secondary source for most L3 areas)  
