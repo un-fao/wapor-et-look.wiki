@@ -35,6 +35,9 @@ This document provides a detailed description of the processing chain applied fo
 •	Updated Pipeline description on PCP and RET spatial resolution and extent  
 •	Added solar radiation and precipitation inputs to Pipeline description  
 •	Tenacity factor to 2 (RSM)  
+•	Soil resistance to -1.5 (AETI)  
+•	Dynamic nd_max value (AETI)  
+
 
 #### 3.0 2024/02/09
 •	Updated Data Source Landsat (from primary to secondary source for most L3 areas)  
