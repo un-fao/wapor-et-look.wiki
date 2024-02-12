@@ -24,7 +24,7 @@ GEOS-5 parameters used are:
 
 ### Challenges  
 
-The coarse resolution of the data makes it impossible to obtain location-specific [meteo data](../Intermediate_Data_Components/Weather). In mountainous regions corrections are made for elevation using a [digital elevation model](./Data_Sources/CopernicusDEM).  
+The coarse resolution of the data makes it impossible to obtain location-specific [meteo data](../Intermediate_Data_Components/Weather). In mountainous regions corrections are made for elevation (lapse-rate correction of temperature) using a [digital elevation model](./Data_Sources/CopernicusDEM).  
 
 ### Alternative sources  
 
