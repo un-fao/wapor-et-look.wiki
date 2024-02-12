@@ -80,6 +80,7 @@ The leaf area index (LAI) I<sub>lai</sub> [m<sup>2</sup>m<sup>-2</sup>] describe
 
 ![AET7c.png](https://bitbucket.org/repo/LbaLA5k/images/4265354450-AET7c.png)
 
+The constant nd_{max} is set at 0.91 for L1 300m data, and at 0.85 for L2 100m and L3 20m data. 
 
 The second step is the conversion from vegetation cover to leaf area index I<sub>lai</sub> according to the following relationships:   
 
