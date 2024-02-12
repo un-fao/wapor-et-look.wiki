@@ -38,8 +38,8 @@ Table 2 lists the data components available in the WaPOR database. Most data com
 | [Soil Moisture (SMI)](./WaPOR_data_components_and_methodology/RSM)                                | D                   | D               | D              |
 | [Net Primary Production (NPP)](./WaPOR_data_components_and_methodology/NPP)                       | D - M                   | D – M           | D – M          |
 | [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP)                     | Y                   | Y               | Y              |
-| [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET) (~0.5%deg;)           | 24 – D – M – Y     |                 |                |
-| [Precipitation](./WaPOR_data_components_and_methodology/PCP) (0.05%deg;)                               | 24 – D – M - Y     |                 |                |
+| [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET) (~0.5&deg;)           | 24 – D – M – Y     |                 |                |
+| [Precipitation](./WaPOR_data_components_and_methodology/PCP) (0.05&deg;)                               | 24 – D – M - Y     |                 |                |
 | [Quality of NDVI](./WaPOR_data_components_and_methodology/QUAL)                                   | D                   | D               | D              |
 | [Quality of NDVI long term](./WaPOR_data_components_and_methodology/QUAL)                         | 1x                   | 1x              | 1x             |
 | [Quality of LST](./WaPOR_data_components_and_methodology/QUAL)                                    | D                   | D               |                |
