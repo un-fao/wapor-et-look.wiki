@@ -11,7 +11,7 @@ Achieving Food Security in the future while using water resources in a sustainab
 
 The beta release of WaPOR was launched on 20 April 2017 covering the whole of Africa and the Near East region. WaPOR Version 1 became available starting from June 2018 and WaPOR Version 2 was launched in June 2019. Version 3 was released end of 2023. Each version of the data was improved based on extensive internal and external validation and quality assessment.
  
-This document provides a detailed description of the processing chain applied for the production of the **WaPOR version 3** data components and the theory that underlies the applied methodology, used to produce version 3 of the WaPOR database at 300m (level 1), 100m (level 2) and 30m (level 3) resolution. References are included throughout the document so that additional information on specific aspects of the methodology can be found.  
+This document provides a detailed description of the processing chain applied for the production of the **WaPOR version 3** data components and the theory that underlies the applied methodology, used to produce version 3 of the WaPOR database at 300m (level 1), 100m (level 2) and 20m (level 3) resolution. References are included throughout the document so that additional information on specific aspects of the methodology can be found.  
 
 ## Wiki content
 **[Getting started](./Getting_Started)** for [Abbreviations](./Getting_Started#markdown-header-abbreviations) and [Definitions](./Getting_Started#markdown-header-definitions)    
