@@ -7,7 +7,6 @@ The Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) is t
 ### Purpose of the data  
 
 Precipitation data is used for the production of the following data components:  
- - Input to the estimation of [Interception at L2 and L3](../WaPOR_data_components_and_methodology/AETI)    
  - [L1 PCP](../WaPOR_data_components_and_methodology/PCP)    
 
 ### Approach  
@@ -16,7 +15,7 @@ The Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) is a
 
 ### Challenges  
 
-CHIRPS data is produced every 5 days and sometimes data delivery is delayed. In those cases an alternative source is used. CHIRPS does not provide data above 50°N. For this reason the Interception at L1 is calculated using [GEOS-5](./GEOS-5) precipitation.  
+CHIRPS data is produced every 5 days and sometimes data delivery is delayed. In those cases an alternative source is used. CHIRPS does not provide data above 50°N. 
 
 ### Alternative resources  
 
