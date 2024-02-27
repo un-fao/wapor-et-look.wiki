@@ -11,4 +11,4 @@ The daily precipitation data has a resolution of approximately 5km (0.05°).  It
 |--|--|--|--|--|
 |Precipitation (PCP)	|mm/day		|Provides rainfall estimates, input to calculate interception	|daily|  
 
-The data are checked for data gaps, and where these occur in areas that are important to WaPOR, e.g. agricultural areas, such gaps are filled with another suitable and comparable dataset.
+The data are checked for data gaps, and where these occur in areas that are important to WaPOR, e.g. agricultural areas, such gaps are filled with the [IMERG Precipitation](../Data_Sources/IMERG) dataset.
