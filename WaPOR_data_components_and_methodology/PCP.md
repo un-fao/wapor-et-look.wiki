@@ -12,8 +12,8 @@ The daily precipitation data has a resolution of approximately 5km (0.05°).  It
 |Precipitation (PCP)	|mm/day		|Provides rainfall estimates, input to calculate interception	|daily|  
 
 The data are checked for data gaps and these gaps are filled with the [IMERG Precipitation](../Data_Sources/IMERG) dataset. The following dates are currently filled:  
-- 2023/04/29
-- 2023/04/30
-- 2023/10/17
-- 2023/10/30
+- 2023/04/29  
+- 2023/04/30  
+- 2023/10/17  
+- 2023/10/30  
 - 2023/11/02
