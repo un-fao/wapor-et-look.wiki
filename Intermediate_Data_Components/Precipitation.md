@@ -1,7 +1,9 @@
 *[Albedo](./ALB), [fAPAR](./fAPAR), [Land Surface Temperature](./LST), [Light Use Efficiency (LUE)](./LUE), [NDVI ](./NDVI), [Precipitation](./Precipitation), [Solar radiation](./SolarRadiation), [Statics](./Statics) and [Weather data](./Weather)*  
 ## Precipitation  
 
-Rainfall estimates are delivered to WaPOR ([L1 PCP](../WaPOR_data_components_and_methodology/PCP), and is also used as input for estimating [Interception](../WaPOR_data_components_and_methodology/AETI) at all levels.  
+Rainfall estimates are used as follows:  
+- Delivery of [L1 PCP](../WaPOR_data_components_and_methodology/PCP), and  
+- Input for estimating [Interception](../WaPOR_data_components_and_methodology/AETI) at all levels.  
 
 ***Table 11:  Overview of the precipitation data component***  
 
