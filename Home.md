@@ -7,7 +7,7 @@ Welcome to the wiki of the WaPOR version 3 methodology.
 
 Achieving Food Security in the future while using water resources in a sustainable manner will be a major challenge for current and future generations. Increasing population, economic growth and climate change all add to increasing pressure on available resources. Agriculture is a key water user and careful monitoring of water productivity in agriculture and exploring opportunities to increase it is required. Improving water productivity often represents the most important avenue to cope with increased water demand in agriculture. Systematic monitoring of water productivity through the use of Remote Sensing techniques can help to identify water productivity gaps and evaluate appropriate solutions to close these gaps.  
 
-[The FAO portal to monitor Water Productivity through Open access of Remotely sensed derived data (WaPOR)](https://wapor.apps.fao.org) provides access to at least 6 years of continued observations over Africa and the Near East. The portal provides open access to various spatial data layers related to land and water use for agricultural production and allows for direct data queries, time series analyses, area statistics and data download of key variables to estimate water and land productivity gaps in irrigated and rain fed agriculture.  
+[The FAO portal to monitor Water Productivity through Open access of Remotely sensed derived data (WaPOR)](https://wapor.apps.fao.org) provides access to at least 6 years of continued observations with global coverage. The portal provides open access to various spatial data layers related to land and water use for agricultural production and allows for direct data queries, time series analyses, area statistics and data download of key variables to estimate water and land productivity gaps in irrigated and rain fed agriculture.  
 
 The beta release of WaPOR was launched on 20 April 2017 covering the whole of Africa and the Near East region. WaPOR Version 1 became available starting from June 2018 and WaPOR Version 2 was launched in June 2019. Version 3 was released end of 2023. Each version of the data was improved based on extensive internal and external validation and quality assessment.
  
@@ -29,7 +29,8 @@ This document provides a detailed description of the processing chain applied fo
   
 
 ## Release Notes 
-
+#### 3.0 2024/02/27
+•	Static layers added with link in description
 
 #### 3.0 2024/02/12
 •	Updated Pipeline description on PCP and RET spatial resolution and extent  
