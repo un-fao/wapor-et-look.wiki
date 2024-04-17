@@ -34,7 +34,7 @@ Table 2 lists the data components available in the WaPOR database. Most data com
 | [Evaporation (E)](./WaPOR_data_components_and_methodology/AETI)                                   | D - Y                   | D - Y           | D - Y          |
 | [Transpiration (T)](./WaPOR_data_components_and_methodology/AETI)                                 | D - Y                   | D – Y           | D – Y          |
 | [Interception (I)](./WaPOR_data_components_and_methodology/AETI)                                  | D - Y                   | D – Y           | D – Y          |
-| [Actual Evapotranspiration and Interception (ETIa)](./WaPOR_data_components_and_methodology/AETI) | D - M -Y                   | D - M - Y       | D - M - Y      |
+| [Actual Evapotranspiration and Interception (AETI)](./WaPOR_data_components_and_methodology/AETI) | D - M -Y                   | D - M - Y       | D - M - Y      |
 | [Soil Moisture (RSM)](./WaPOR_data_components_and_methodology/RSM)                                | D                   | D               | D              |
 | [Net Primary Production (NPP)](./WaPOR_data_components_and_methodology/NPP)                       | D - M                   | D – M           | D – M          |
 | [Total Biomass Production (TBP)](./WaPOR_data_components_and_methodology/TBP)                     | Y                   | Y               | Y              |
