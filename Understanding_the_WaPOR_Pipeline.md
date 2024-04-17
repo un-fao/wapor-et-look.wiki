@@ -41,8 +41,7 @@ Table 2 lists the data components available in the WaPOR database. Most data com
 | [Reference Evapotranspiration (RET)](./WaPOR_data_components_and_methodology/RET) (~0.25&deg;)           | 24 – D – M – Y     |                 |                |
 | [Precipitation](./WaPOR_data_components_and_methodology/PCP) (0.05&deg;)                               | 24 – D – M - Y     |                 |                |
 | [Quality of NDVI](./WaPOR_data_components_and_methodology/QUAL)                                   | D                   | D               | D              |
-| [Quality of NDVI long term](./WaPOR_data_components_and_methodology/QUAL)                         | 1x                   | 1x              | 1x             |
-| [Quality of LST](./WaPOR_data_components_and_methodology/QUAL)                                    | D                   | D               |                |
+| [Quality of LST](./WaPOR_data_components_and_methodology/QUAL)                                    | D                   |                |                |
 
 ## Technical approach  
 
