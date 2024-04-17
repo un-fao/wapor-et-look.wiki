@@ -13,8 +13,8 @@ The main differences (besides the changes in inputs and methodology) between ver
 
 |Level    | Dataset                     | Resolution | Region of Interest                                 |
 |------   |---------                    |------------|--------------------------------------              |  
-| Level 1 |RET                          | 0.3125&deg; longitude by 0.25&deg; latitude       | Global        |
-| Level 1 |PCP                          | 0.05&deg;  | Global (from 50 degrees South to 50 degrees North) |
+| Level 1 |RET                          | 0.3125&deg; longitude by 0.25&deg; latitude  (approx 28km)      | Global        |
+| Level 1 |PCP                          | 0.05&deg; (approx 5km) | Global (from 50 degrees South to 50 degrees North) |
 | Level 1 |E,T,I,AETI, NPP,RSM, TBP, WP | 300m       | Global (from 50 degrees South to 80 degrees North) |
 | Level 2 |E,T,I,AETI, NPP,RSM, TBP, WP | 100m       | Africa and Near East, Pakistan, Colombia and Sri Lanka                 |
 | Level 3 |E,T,I,AETI, NPP,RSM, TBP, WP | 20m        | Selected irrigation schemes and rainfed areas      |  
