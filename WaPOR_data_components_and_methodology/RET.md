@@ -65,11 +65,9 @@ Since RET is produced at a resolution of 20 km, it has limited information on sp
 |2 Reference evapotranspiration|longwave_radiation_fao_etref<br>net_radiation_grass|[Radiation](../../src/master/ETLook/radiation.py)|
 |2 Reference evapotranspiration|et_reference<br>et_reference_mm|[evapotranspiration](../../src/master/ETLook/evapotranspiration.py)|
 
-#### Meteorological data (NRT processing, using GEOS-5)  
+#### Meteorological data using GEOS-5
 ![meteo_NRT.png](https://bitbucket.org/repo/LbaLA5k/images/31928006-meteo_NRT.png)  
 
-#### Meteorological data (final processing, using AgERA5)  
-![meteo_final.png](https://bitbucket.org/repo/LbaLA5k/images/3566949310-meteo_final.png)  
 
 #### Reference evapotranspiration  
 ![et_reference.png](https://bitbucket.org/repo/LbaLA5k/images/952200201-et_reference.png)
