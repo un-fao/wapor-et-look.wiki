@@ -28,6 +28,10 @@ This document provides a detailed description of the processing chain applied fo
   
 
 ## Release Notes 
+
+#### 3.0 2024/08/28
+•	Updated the meteo source used in calculating RET.
+
 #### 3.0 2024/02/27
 •	Static layers added with link in description
 
