@@ -26,36 +26,20 @@ The table below gives an overview of the optimized LUE values per World Cover la
 
 ***Table 1: WaPOR land cover classes with parameterized Light Use Efficiency (LUE) values for all three levels (derived from the WaPOR NPP data manual v2 document)***
 
-|ESA WorldCover 2021 class | LUE (kgDM/GJPA) | 
-| -                        | -               |
-| Tree cover               | 2.23            |
-| Shrubland                | 2.10            |
-| Grassland                | 2.39            |
-| Cropland                 | 2.70            |
-| Built-up                 | 1.42            |
-| Bare/sparse vegetation   | 1.42            |
-| Snow and ice             | 0               |
-| Permanent water bodies   | 0               |
-| Herbaceous wetland       | 1.43            |
-| Mangrove                 | 1.43            |
-| Moss and lichen          | 1.43            |
+|ESA WorldCover 2021 class | LUE level 1 and 2 (kgDM/GJPA) |  LUE level 3 (kgDM/GJPA) | 
+| -                        | -               |-
+| Tree cover               | 2.23            |2.23
+| Shrubland                | 2.10            |2.10
+| Grassland                | 2.39            |2.39
+| Cropland                 | 2.70            |2.7
+| Built-up                 | 1.42            |1.42
+| Bare/sparse vegetation   | 1.42            |1.42
+| Snow and ice             | 0               |0
+| Permanent water bodies   | 0               |0
+| Herbaceous wetland       | 1.43            |2.39*
+| Mangrove                 | 1.43            |1.43
+| Moss and lichen          | 1.43            |1.43
 
-Crop specific Light Use Efficiency values can be found in scientific literature. However, these values should be carefully applied, as LUE values do not have a common basis due to the use of different definitions, and can greatly vary (Gitelson and Gamon, 2015). Kooman and Rabbinge (1996) found that the difference in light use efficiency of potatoes between years was larger than between cultivars within a given year, and partly attributed that to the differences in rainfall. According to Monteith (1972) the light use efficiency varies, in the absence of water shortage, only between c3 and c4 crops. This implies that the exact crop type does not need to be known (Bastiaanssen and Ali, 2003).  
+ *  The LUE of cropland is applied to herbaceous wetland in Level 3 areas to correct misclassified cropland. In these areas, some cropland has been incorrectly classified as herbaceous wetland, leading to inaccurate results. Note that this result in inconsistency between the different levels. 
 
-When the LUE cannot be determined for unknown crops, perennial crops and fallow, a default LUE value 2.7 g/(MJ PAR) is used.  
-
-Once the L3 crop maps are available, the NPP can be updated using correction factors containing maximum LUE values specific for each type of natural vegetation (e.g. woodland, shrubland and grassland) and crop type (C3 and C4). The LUE correction factor is the ratio between the actual LUE and the LUE applied for the NPP calculation in WaPOR. The user can multiply the (preliminary) NPP or TBP data with the LUE correction factor.  
- 
-The procedure to be followed is:  
-![LUE2.png](https://bitbucket.org/repo/LbaLA5k/images/2664972023-LUE2.png)  
-
-where:  
-NPP<sub>crop</sub> = crop specific Net Primary Production (gC/m<sup>2</sup>)  
-NPP<sub>WaPOR</sub> = Net Primary Production in WaPOR (gC/<m<sup>2</sup>)  
-LUE<sub>max</sub>, WaPOR L2  = maximum Light Use Efficiency based on WaPOR L2 land cover (kgDM/GJPA)  
-LUE<sub>max</sub>, crop = maximum Light Use Efficiency of the crop (kgDM/GJPA)  
-LUE<sub>cf</sub> = Light Use Efficiency correction factor (-)  
-
-The NPP for pixels classified as cropland or fallow in the L2 land cover classification has been calculated assuming a standard C3 crop with a Light Use Efficiency factor of 2.7 kgDM/GJPA. For cropland pixels the light use efficiency correction factor can be calculated as follows:  
-
-![LUE3.png](https://bitbucket.org/repo/LbaLA5k/images/4084070251-LUE3.png)
+Crop specific Light Use Efficiency values can be found in scientific literature. However, these values should be carefully applied, as LUE values do not have a common basis due to the use of different definitions, and can greatly vary (Gitelson and Gamon, 2015). Kooman and Rabbinge (1996) found that the difference in light use efficiency of potatoes between years was larger than between cultivars within a given year, and partly attributed that to the differences in rainfall. According to Monteith (1972) the light use efficiency varies, in the absence of water shortage, only between c3 and c4 crops. This implies that the exact crop type does not need to be known (Bastiaanssen and Ali, 2003).
