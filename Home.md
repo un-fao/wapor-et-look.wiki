@@ -28,7 +28,8 @@ This document provides a detailed description of the processing chain applied fo
   
 
 ## Release Notes 
-
+#### 3.0 2025/03/28
+•	Update the table of light use efficienty (LUE) values for Level 3 areas. For all level 3 areas the LUE of cropland is used for herbaceous wetland to correct for misclassified cropland areas. The correction is applied to all level 3 areas in March 2025.
 #### 3.0 2024/08/28
 •	Updated the meteo source used in calculating RET.
 
