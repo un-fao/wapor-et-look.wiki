@@ -36,7 +36,7 @@ The table below gives an overview of the optimized LUE values per World Cover la
 | Bare/sparse vegetation   | 1.42            |1.42
 | Snow and ice             | 0               |0
 | Permanent water bodies   | 0               |0
-| Herbaceous wetland       | 1.43            |2.39*
+| Herbaceous wetland       | 1.43            |2.7*
 | Mangrove                 | 1.43            |1.43
 | Moss and lichen          | 1.43            |1.43
 
