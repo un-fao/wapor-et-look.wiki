@@ -16,7 +16,7 @@ Absorbed PAR (aPAR) is the amount of PAR actually absorbed by canopy layers, tak
 
 ### WaPOR application  
 
-Light use efficiency is used as an input to convert the (potential) maximum [NPP](../WaPOR_data_components_and_methodology/NPP) value to actual NPP.   
+Light use efficiency is used as an input to convert the (potential) maximum [NPP](Net%20Primary%20Production) value to actual NPP.   
 
 ### Methodology  
 

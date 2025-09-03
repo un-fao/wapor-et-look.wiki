@@ -1,12 +1,12 @@
-The VIIRS instrument is the primary source for the [Land Surface Temperature (LST)](../Intermediate_Data_Components/LST) data at all levels and the primary source for optical data at 300m (L1).   
+The VIIRS instrument is the primary source for the [Land Surface Temperature (LST)](Land%20Surface%20Temperature) data at all levels and the primary source for optical data at 300m (L1).   
 
 ### Purpose of the data  
 
 Land Surface Temperature data is used for the production of the following data component:  
- - [Land Surface Temperature](./Intermediate_Data_Components/LST) for level 1.    
- - Input to the thermal sharpening procedure to produce [soil moisture](../WaPOR_data_components_and_methodology/RSM) stress for level 2 and 3.   
- - [NDVI](../Intermediate_Data_Components/NDVI)/[fAPAR](../Intermediate_Data_Components/fAPAR) composites for Level 1  
- - [Surface albedo](../Intermediate_Data_Components/ALB) for Level 1  
+ - [Land Surface Temperature](Land%20Surface%20Temperature) for level 1.    
+ - Input to the thermal sharpening procedure to produce [soil moisture](Relative%20Root%20Zone%20Soil%20Moisture) stress for level 2 and 3.   
+ - [NDVI](Normalized%20Difference%20Vegetation%20Index)/[fAPAR](Photosynthetically%20Active%20Radiation) composites for Level 1  
+ - [Surface albedo](Surface%20Albedo) for Level 1  
 
 ### Approach  
 

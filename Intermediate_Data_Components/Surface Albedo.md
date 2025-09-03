@@ -4,7 +4,7 @@ Albedo from the land surface is the ratio of the radiant flux over the shortwave
 
 ### WaPOR application  
 
-Albedo is produced at both levels with a dekadal temporal resolution. They are not published through WaPOR, but are used as input for the calculation of [E and T](../WaPOR_data_components_and_methodology/AETI). Surface albedo varies in space and time as a result of processes such as changes in solar position, snowfall and changes in vegetation cover. A typical range for albedo of land areas is 0.1 to 0.4  
+Albedo is produced at both levels with a dekadal temporal resolution. They are not published through WaPOR, but are used as input for the calculation of [E and T](Actual%20Evapotranspiration%20and%20Interception). Surface albedo varies in space and time as a result of processes such as changes in solar position, snowfall and changes in vegetation cover. A typical range for albedo of land areas is 0.1 to 0.4  
 
 ***Table 6:  Overview of the intermediate data component albedo***   
 
@@ -16,10 +16,10 @@ Albedo is produced at both levels with a dekadal temporal resolution. They are n
 The conversion from narrowband to broadband albedo is done using predefined weights for each sensor, similar to the approach described by Liang et al (1999). For the calculation of the albedo a specific weight wi is assigned to each available spectral band i. These weights compensate for the uneven distribution of the incoming solar radiation over the spectrum. The final albedo is thus computed as ∑w<sub>j</sub>•r<sub>i</sub> (summation over the i bands), with ri and wi the spectral reflectance and weight of the i-th band. . 
 
 The weights used are:   
-•	[Sentinel-2](../Data_Sources/Sentinel-2):  b2 * 0.171 + b3 * 0.060 + b4 * 0.334 + b8 * 0.371 + 0.018  
-•	[Landsat 5](../Data_Sources/Landsat):  b1 * 0.116 + b2 * 0.010 + b3 * 0.364 + b4 * 0.360 + 0.032  
-•	[Landsat 7](../Data_Sources/Landsat): b1 * 0.085 + b2 * 0.057 + b3 * 0.349 + b4 * 0.359 + 0.033  
-•	[Landsat 8 and 9](../Data_Sources/Landsat): b2 * 0.141 + b3 * 0.114 + b4 * 0.322 + b5 * 0.364 + 0.018  
+•	[Sentinel-2](Sentinel-2):  b2 * 0.171 + b3 * 0.060 + b4 * 0.334 + b8 * 0.371 + 0.018  
+•	[Landsat 5](Landsat):  b1 * 0.116 + b2 * 0.010 + b3 * 0.364 + b4 * 0.360 + 0.032  
+•	[Landsat 7](Landsat): b1 * 0.085 + b2 * 0.057 + b3 * 0.349 + b4 * 0.359 + 0.033  
+•	[Landsat 8 and 9](Landsat): b2 * 0.141 + b3 * 0.114 + b4 * 0.322 + b5 * 0.364 + 0.018  
 
 ### Processing approach   
 #### Level 1 processing  
@@ -28,7 +28,7 @@ Surface Albedo at Level 1 is based on VIIRS reflectances. The albedo time series
 
 #### Level 2 processing  
 
-Surface Albedo is derived from [Sentinel-2](../Data_Sources/Sentinel-2) L2A data simultaneously with the computation of NDVI. Sentinel-2 L2a reflectances are resampled to 100m prior to calculating albedo. The albedo time series is smoothened and interpolated by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017) for every 100x100m pixel.   
+Surface Albedo is derived from [Sentinel-2](Sentinel-2) L2A data simultaneously with the computation of NDVI. Sentinel-2 L2a reflectances are resampled to 100m prior to calculating albedo. The albedo time series is smoothened and interpolated by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017) for every 100x100m pixel.   
 
 #### Level 3 processing  
 

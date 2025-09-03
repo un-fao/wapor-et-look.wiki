@@ -2,7 +2,7 @@ Atmospheric transmissivity determines the fraction of solar radiation that trans
 
 ### Purpose of data  
 
-The MSG shortwave radiation product is used to calculate daily transmissivity which, in turn, is used to produce the [Solar radiation](../Intermediate_Data_Components/SolarRadiation) data component for all levels.  
+The MSG shortwave radiation product is used to calculate daily transmissivity which, in turn, is used to produce the [Solar radiation](Solar%20Radiation) data component for all levels.  
 
 ### Approach  
 
@@ -19,6 +19,6 @@ The coarse resolution of the data will have an effect on the estimation of solar
 
 ### Alternative sources  
 
-The [GEOS-5](../Data_Sources/GEOS-5) data assimilation system may deliver the same information but at a coarse resolution. In the case of historical processing, and the final run of the analysis,  the [AgERA5](../Data_Sources/ERA5) Solar radiation flux product could be used as the alternative source.  This dataset is produced on behalf of the Copernicus Climate Change Service, is based on the hourly ECMWF ERA5 data at surface level, and has a finer horizontal resolution of 0.1° x 0.1°. Due to the 8 days latency of the product, it will be used only the final run and historical processing. For L1 the GEOS-5 dataset will be used to ensure global consistency.  
+The [GEOS-5](GEOS-5) data assimilation system may deliver the same information but at a coarse resolution. In the case of historical processing, and the final run of the analysis,  the [AgERA5](ERA5) Solar radiation flux product could be used as the alternative source.  This dataset is produced on behalf of the Copernicus Climate Change Service, is based on the hourly ECMWF ERA5 data at surface level, and has a finer horizontal resolution of 0.1° x 0.1°. Due to the 8 days latency of the product, it will be used only the final run and historical processing. For L1 the GEOS-5 dataset will be used to ensure global consistency.  
 
 [Meteosat Third Generation (MTG)](https://www.eumetsat.int/meteosat-third-generation) was launched on 13 December 2022 and will scan Europe and Africa . MTG will deliver more frequent data (full disc every 10 minutes versus 15 minutes currently from MSG), improved spatial resolution (1km/3km for MSG) and a better radiometric and spectral resolution (16 channels versus 12 channels for MSG).

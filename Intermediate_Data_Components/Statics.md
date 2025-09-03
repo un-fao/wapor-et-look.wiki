@@ -9,7 +9,7 @@ Static inputs are spatially varying, temporally static (global) maps.
 
 Topography is an important land surface characteristic. Elevation, slope and aspect have a large impact on weather conditions and incoming solar radiation.  
   
-The [Copernicus DEM](../Data_Sources/CopernicusDEM) is used to generate information on surface characteristics required for the algorithms. Elevation is an input to calculate the [air temperature](../Intermediate_Data_Components/Weather) and [solar radiation](../Intermediate_Data_Components/SolarRadiation) parameters. The latter also uses slope and aspect to calculate local levels of solar radiation.  
+The [Copernicus DEM](.CopernicusDEM) is used to generate information on surface characteristics required for the algorithms. Elevation is an input to calculate the [air temperature](Meteorological%20Data) and [solar radiation](Solar%20Radiation) parameters. The latter also uses slope and aspect to calculate local levels of solar radiation.  
 
 ***Table 13:  Overview of the intermediate data components related to elevation***  
 
@@ -20,7 +20,7 @@ The [Copernicus DEM](../Data_Sources/CopernicusDEM) is used to generate informat
 |Aspect	Rad	            |0-2π	|       |Used to calculate local solar radiation	                                                                | Static            |
 |Latitude, Longitude	|rad    |	    |Used for radiation calculations	                                                                        | Static            |
 
-The previous WaPOR versions used the digital elevation model (DEM) created by the Shuttle Radar Topography Mission (SRTM) at a resolution of 90m. For version 3 the [Copernicus DEM](../Data_Sources/CopernicusDEM) GLO-30 (level 3) and GLO-90 (level 2) collections are used.  
+The previous WaPOR versions used the digital elevation model (DEM) created by the Shuttle Radar Topography Mission (SRTM) at a resolution of 90m. For version 3 the [Copernicus DEM](.CopernicusDEM) GLO-30 (level 3) and GLO-90 (level 2) collections are used.  
 
 ETLook uses the following spatially varying, temporally static global maps:  
 

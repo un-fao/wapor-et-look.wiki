@@ -6,7 +6,7 @@ The Normalized Difference Vegetation Index (NDVI) correlates well with the amoun
 
 ### WaPOR application  
 
-Dekadal NDVI composites are produced and used internally as input for the computation of various data components, such as [fAPAR](../Intermediate_Data_Components/fAPAR), [E and T](../WaPOR_data_components_and_methodology/AETI). Furthermore it is used to characterize the temporal dynamics of vegetation conditions and hence to define the [start and end of a growing season](../WaPOR_data_components_and_methodology/PHE). NDVI can be derived from any sensor/platform that provides red and near infrared reflectances. For WaPOR version 3 NDVI is primarily based on [VIIRS](../Data_Sources/VIIRS), [Sentinel-2](../Data_Sources/Sentinel-2) and [Landsat](../Data_Sources/Landsat).  
+Dekadal NDVI composites are produced and used internally as input for the computation of various data components, such as [fAPAR](Photosynthetically%20Active%20Radiation), [E and T](Actual%20Evapotranspiration%20and%20Interception). Furthermore it is used to characterize the temporal dynamics of vegetation conditions and hence to define the [start and end of a growing season](../WaPOR_data_components_and_methodology/PHE). NDVI can be derived from any sensor/platform that provides red and near infrared reflectances. For WaPOR version 3 NDVI is primarily based on [VIIRS](VIIRS), [Sentinel-2](Sentinel-2) and [Landsat](Landsat).  
 
 ***Table 10:  Overview of NDVI intermediate data component (see also the chapter on quality layers)***  
 

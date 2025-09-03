@@ -3,8 +3,8 @@ NASA’s Moderate-resolution Imaging Spectroradiometer (MODIS) sensor is the sec
 ### Purpose of the data  
 
 MODIS TERRA data is used together with VIIRS data to produce the following data components:  
- - [Surface Albedo](./Intermediate_Data_Components/ALB) for level 1.    
- - [NDVI](./Intermediate_Data_Components/NDVI) for level 1.   
+ - [Surface Albedo](Surface%20Albedo) for level 1.    
+ - [NDVI](Normalized%20Difference%20Vegetation%20Index) for level 1.   
 
 ### Approach  
 The first Moderate-resolution Imaging Spectroradiometer (MODIS) instrument was launched on board of the Terra satellite in December 1999, and the second was launched on the Aqua platform in May 2002. VIIRS was developed based on the experiences and lessons from both Terra and Aqua MODIS. 

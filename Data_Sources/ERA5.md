@@ -4,9 +4,9 @@ AgERA5 makes the ERA5 data available to users in the agricultural domain. It inc
 
 ### Purpose of data  
 
-ERA5 and AgERA5 data is used to create the [Weather data](../Intermediate_Data_Components/Weather) for the final run and historical processing:  
-- Daily AgERA5 data is used as input for the [ET model](../WaPOR_data_components_and_methodology/AETI). The temperature, dewpoint temperature and windspeed are directly acquired. The relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature.  
-- Hourly ERA5 data is used as input for the [soil moisture model](../WaPOR_data_components_and_methodology/RSM). The temperature and mean sea level pressure are directly acquired. The relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature.  Wind speed is calculated as the mean of the square root of the sum of eastward (u) and northward (v) wind speed components squared.   
+ERA5 and AgERA5 data is used to create the [Weather data](Meteorological%20Data) for the final run and historical processing:  
+- Daily AgERA5 data is used as input for the [ET model](Actual%20Evapotranspiration%20and%20Interception). The temperature, dewpoint temperature and windspeed are directly acquired. The relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature.  
+- Hourly ERA5 data is used as input for the [soil moisture model](Relative%20Root%20Zone%20Soil%20Moisture). The temperature and mean sea level pressure are directly acquired. The relative humidity is derived from actual vapor pressure and saturated vapor pressure calculated using the dewpoint temperature and air temperature.  Wind speed is calculated as the mean of the square root of the sum of eastward (u) and northward (v) wind speed components squared.   
 
 ### Approach  
 
@@ -21,4 +21,4 @@ A water mask has been applied to AgERA5 data, resulting in missing pixels in coa
 ### Alternative sources  
 
  - MERRA for the period spanning 1979 to February 2016
- - [GEOS-5](../Data_Sources/GEOS-5)   from February 2014
+ - [GEOS-5](GEOS-5)   from February 2014

@@ -1,4 +1,4 @@
-*[Evapotranspiration (AETI)](../WaPOR_data_components_and_methodology/AETI), [Land Cover Classification (LCC)](../WaPOR_data_components_and_methodology/LCC), [Net Primary Productivity (NPP)](../WaPOR_data_components_and_methodology/NPP), [Precipitation (PCP)](../WaPOR_data_components_and_methodology/PCP), [Phenology (PHE)](../WaPOR_data_components_and_methodology/PHE), [Quality layers (QUAL)](../WaPOR_data_components_and_methodology/QUAL), [Reference Evapotranspiration (RET)](../WaPOR_data_components_and_methodology/RET), [Soil moisture (RSM)](../WaPOR_data_components_and_methodology/RSM), [Total Biomass Production (TBP)](../WaPOR_data_components_and_methodology/TBP) and [Water Productivity (WP)](../WaPOR_data_components_and_methodology/WP)*  
+*[Evapotranspiration (AETI)](Actual%20Evapotranspiration%20and%20Interception), [Land Cover Classification (LCC)](../WaPOR_data_components_and_methodology/LCC), [Net Primary Productivity (NPP)](Net%20Primary%20Production), [Precipitation (PCP)](Precipitation%20(output)), [Phenology (PHE)](../WaPOR_data_components_and_methodology/PHE), [Quality layers (QUAL)](Data%20Quality%20Layers), [Reference Evapotranspiration (RET)](Reference%20Evapotranspiration), [Soil moisture (RSM)](Relative%20Root%20Zone%20Soil%20Moisture), [Total Biomass Production (TBP)](Total%20Biomass%20Production) and [Water Productivity (WP)](Water%20Productivity)*  
 
 ## Reference Evapotranspiration (RET) data component
 
@@ -43,7 +43,7 @@ r<sub>s</sub>    = bulk surface resistance [s m<sup>-1</sup>]
 
 The resistance to vapour flow from the transpiring reference crop is set to 70 sm<sup>-1</sup>. &Delta;, &gamma; and &rho;<sub>a</sub> are a function of air temperature and elevation.  
 
-[The net radiation R<sub>n</sub>](../WaPOR_data_components_and_methodology/AETI#markdown-header-net-radiation),  is solved using the radiation balance:  
+[The net radiation R<sub>n</sub>](Actual%20Evapotranspiration%20and%20Interception#markdown-header-net-radiation),  is solved using the radiation balance:  
 ![RET3.png](https://bitbucket.org/repo/LbaLA5k/images/4107721620-RET3.png)  
 where:  
 &alpha;<sub>0</sub>    = the surface albedo [-] (a fixed albedo of 0.23 is used for the reference crop)  
@@ -61,7 +61,7 @@ Since RET is produced at a resolution of 20 km, it has limited information on sp
 ### Functions and flowcharts
 |**(Intermediate) data component**|**Functions**|**Module**|
 |--|--|--|
-|[1 Meteorological data](../Intermediate_Data_Components/Weather)|Saturated_vapour_pressure_daily<br>Air_pressure_daily <br>Vapour_pressure_from_specific_humidity<br>Vapour_pressure_from_dewpoint_daily<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily <br>Moist_air_density_daily<br>Air_density_daily<br>Latent_heat_daily<br>Slope_saturated_vapour_pressure_daily<br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|[Meteo](../../src/master/ETLook/meteo.py)|  
+|[1 Meteorological data](Meteorological%20Data)|Saturated_vapour_pressure_daily<br>Air_pressure_daily <br>Vapour_pressure_from_specific_humidity<br>Vapour_pressure_from_dewpoint_daily<br>Air_temperature_kelvin_daily<br>Dry_air_density_daily <br>Moist_air_density_daily<br>Air_density_daily<br>Latent_heat_daily<br>Slope_saturated_vapour_pressure_daily<br>Vapour_pressure_deficit_daily<br>Psychrometric_constant_daily|[Meteo](../../src/master/ETLook/meteo.py)|  
 |2 Reference evapotranspiration|longwave_radiation_fao_etref<br>net_radiation_grass|[Radiation](../../src/master/ETLook/radiation.py)|
 |2 Reference evapotranspiration|et_reference<br>et_reference_mm|[evapotranspiration](../../src/master/ETLook/evapotranspiration.py)|
 

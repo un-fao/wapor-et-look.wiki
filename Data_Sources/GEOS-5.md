@@ -2,7 +2,7 @@ The Goddard Earth Observing System Model, Version 5 (GEOS-5) uses the Earth Syst
 
 ### Purpose of data  
 
-This data is used to produce [Weather data](./Weather) input to create NRT [NPP](../WaPOR_data_components_and_methodology/NPP) and [relative soil moisture content](../WaPOR_data_components_and_methodology/RSM) for Level 1, 2 and 3. For the final data processing the meteorological data is derived from [(Ag)ERA5](../Data_Sources/ERA5). Furthermore specific GEOS-5 parameters are used for atmospheric corrections, to estimate shortwave radiation at L1 (and as back up for level 2 and level 3), and to provide the precipitation data feeding into the Interception calculations for level 1 (and as backup for level 2 and level 3). 
+This data is used to produce [Weather data](./Weather) input to create NRT [NPP](Net%20Primary%20Production) and [relative soil moisture content](Relative%20Root%20Zone%20Soil%20Moisture) for Level 1, 2 and 3. For the final data processing the meteorological data is derived from [(Ag)ERA5](ERA5). Furthermore specific GEOS-5 parameters are used for atmospheric corrections, to estimate shortwave radiation at L1 (and as back up for level 2 and level 3), and to provide the precipitation data feeding into the Interception calculations for level 1 (and as backup for level 2 and level 3). 
 
 ### Approach  
 
@@ -18,9 +18,9 @@ GEOS-5 parameters used are:
 
 ### Challenges  
 
-The coarse resolution of the data makes it impossible to obtain location-specific [meteo data](../Intermediate_Data_Components/Weather). In mountainous regions corrections are made for elevation (lapse-rate correction of temperature) using a [digital elevation model](./Data_Sources/CopernicusDEM).  
+The coarse resolution of the data makes it impossible to obtain location-specific [meteo data](Meteorological%20Data). In mountainous regions corrections are made for elevation (lapse-rate correction of temperature) using a [digital elevation model](Copernicus%20DEM).  
 
 ### Alternative sources  
 
  - MERRA for the period spanning 1979 to February 2016
- - [ERA5 and AgERA5](../Data_Sources/ERA5) from 1979 to present (not yet available at the start of WaPOR version 2)
+ - [ERA5 and AgERA5](ERA5) from 1979 to present (not yet available at the start of WaPOR version 2)

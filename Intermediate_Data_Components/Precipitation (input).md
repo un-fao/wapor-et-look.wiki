@@ -2,8 +2,8 @@
 ## Precipitation  
 
 Rainfall estimates are used as follows:  
-- Delivery of [L1 PCP](../WaPOR_data_components_and_methodology/PCP), and  
-- Input for estimating [Interception](../WaPOR_data_components_and_methodology/AETI) at all levels.  
+- Delivery of [L1 PCP](Precipitation%20(output)), and  
+- Input for estimating [Interception](Actual%20Evapotranspiration%20and%20Interception) at all levels.  
 
 ***Table 11:  Overview of the precipitation data component***  
 
@@ -11,4 +11,4 @@ Rainfall estimates are used as follows:
 |--             |--     |--         |--                                                         |--                 |
 |PCP	        |mm	    |0 - 100	|WaPOR data component and input to estimate interception	|Daily              |
 
-The Climate Hazards Group InfraRed Precipitation with Station data ([CHIRPS](../Data_Sources/CHIRPS)) dataset is used to provide the [L1 Precipitation](../WaPOR_data_components_and_methodology/PCP) data. The [IMERG](../Data_Sources/IMERG) precipitation product is used to estimate [Interception](../WaPOR_data_components_and_methodology/AETI) and to fill gaps in the [CHIRPS](../Data_Sources/CHIRPS) dataset dataset.
+The Climate Hazards Group InfraRed Precipitation with Station data ([CHIRPS](CHIRPS)) dataset is used to provide the [L1 Precipitation](Precipitation%20(output)) data. The [IMERG](IMERG) precipitation product is used to estimate [Interception](Actual%20Evapotranspiration%20and%20Interception) and to fill gaps in the [CHIRPS](CHIRPS) dataset dataset.

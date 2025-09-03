@@ -2,11 +2,11 @@ The Sentinel-2 satellites are together with [Landsat](./Landsat) the primary sou
 
 ### Purpose of data  
 Sentinel 2 satellites are used for both WaPOR L2 (resampled to 100m) and L3 (resampled to 20m) to produce the following data components:  
-‐	[NDVI](../Intermediate_Data_Components/NDVI)/[fAPAR](../Intermediate_Data_Components/fAPAR) composites for Level 2  
-‐	[NDVI](../Intermediate_Data_Components/NDVI)/[fAPAR](../Intermediate_Data_Components/fAPAR) composites for Level 3  
-‐	[Surface albedo](../Intermediate_Data_Components/ALB) for Level 2  
-‐	[Surface albedo](../Intermediate_Data_Components/ALB) for Level 3  
-‐	[Thermal sharpening](../Intermediate_Data_Components/LST#markdown-header-Data-Mining-Sharpener)) at Level 2  
+‐	[NDVI](Normalized%20Difference%20Vegetation%20Index)/[fAPAR](Photosynthetically%20Active%20Radiation) composites for Level 2  
+‐	[NDVI](Normalized%20Difference%20Vegetation%20Index)/[fAPAR](Photosynthetically%20Active%20Radiation) composites for Level 3  
+‐	[Surface albedo](Surface%20Albedo) for Level 2  
+‐	[Surface albedo](Surface%20Albedo) for Level 3  
+‐	[Thermal sharpening](Land%20Surface%20Temperature#markdown-header-Data-Mining-Sharpener)) at Level 2  
 
 ### Approach  
 Both Sentinel-2A and 2B data is used.  
@@ -37,6 +37,6 @@ Both Sentinel-2A and 2B data is used.
 The operational use of Sentinel-2 at a continental scale comes with a few challenges. One is the large amount of data. A total of 4250 tiles need to be processed to cover Africa, the Near East and Sri Lanka With each tile approximately 800 MB large, and with approximately 2 images are available per dekad, a total of 6.8 TB of input data is generated per dekad. To handle these data volumes, the resampling of 10m to 100m data is done in the cloud. Several cloud-based platforms are available, such as Google Engine, Amazon AWS, and the Copernicus Data Space Ecosystem. Another challenge when producing time series is the high cloud cover that occurs over certain areas.  
 
 ### Alternative sources  
-For level 2 the Sentinel-2 satellites are the best currently available at the sub-100m resolution. No alternatives are currently foreseen. Proba-V has been discontinued. [Landsat](../Data_Sources/Landsat) is not considered as a viable high resolution alternative, due to its low revisiting time. The other alternative would be to resample a lower resolution source to a higher resolution, for example MODIS, [VIIRS](../Data_Sources/VIIRS) or Sentinel-3. However, this would result in reduced quality of the final product.  
+For level 2 the Sentinel-2 satellites are the best currently available at the sub-100m resolution. No alternatives are currently foreseen. Proba-V has been discontinued. [Landsat](Landsat) is not considered as a viable high resolution alternative, due to its low revisiting time. The other alternative would be to resample a lower resolution source to a higher resolution, for example MODIS, [VIIRS](VIIRS) or Sentinel-3. However, this would result in reduced quality of the final product.  
 
 For level 3 alternative sources are [Landsat](./Landsat), and potentially ASTER or CBERS.

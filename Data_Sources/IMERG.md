@@ -5,9 +5,9 @@ NASA’s Integrated Multi-satellitE Retrievals for GPM (IMERG) Late product is u
 ### Purpose of the data  
 
 NASA’s Integrated Multi-satellitE Retrievals for GPM (IMERG) algorithm combines data from a network of satellites to estimate precipitation over the majority of the Earth's surface. IMERG Precipitation data is used for the production of the following data components:  
- - Input to the estimation of [Interception at L1, L2 and L3](../WaPOR_data_components_and_methodology/AETI)    
+ - Input to the estimation of [Interception at L1, L2 and L3](Actual%20Evapotranspiration%20and%20Interception)    
 
-The L1 PCP product is based on the [Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS)](../Data_Sources/CHIRPS) dataset. However, CHIRPS does not provide data above 50° N/S. To be able to estimate Interception above these latitudes, the GPM dataset is used as input for the Interception model.
+The L1 PCP product is based on the [Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS)](CHIRPS) dataset. However, CHIRPS does not provide data above 50° N/S. To be able to estimate Interception above these latitudes, the GPM dataset is used as input for the Interception model.
 
 ### Approach  
 

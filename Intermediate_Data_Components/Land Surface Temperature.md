@@ -1,9 +1,9 @@
 
 ## Land Surface Temperature
-The Land Surface Temperature (LST) is the radiative skin temperature of the land surface, as measured in the direction of the remote sensor. It is an indicator of [root zone soil moisture content](../WaPOR_data_components_and_methodology/RSM), as land surface temperature will be lower when sufficient water is available for evaporation and transpiration.  
+The Land Surface Temperature (LST) is the radiative skin temperature of the land surface, as measured in the direction of the remote sensor. It is an indicator of [root zone soil moisture content](Relative%20Root%20Zone%20Soil%20Moisture), as land surface temperature will be lower when sufficient water is available for evaporation and transpiration.  
 
 ### WaPOR application  
-Land surface temperature is used in WaPOR to calculate the [relative root zone soil moisture content](../WaPOR_data_components_and_methodology/RSM).  
+Land surface temperature is used in WaPOR to calculate the [relative root zone soil moisture content](Relative%20Root%20Zone%20Soil%20Moisture).  
 
 | Term | Meaning                  | Unit | Range   | Purpose                                                    | Temporal resolution   |  
 |--    |--                        |--    |--       |--                                                          |--                     |
@@ -78,9 +78,9 @@ After evaluating the features with some example datasets, a limited set of featu
 |                   | BI                |                               |
 
   
-The Land Surface Temperature (LST) is obtained from [VIIRS](../Data_Sources/VIIRS) Brightness Temperature layer (band I5) that has a spatial resolution of 375m. For level 1 brightness temperature is resampled to 300m using bilinear resampling. For level 2 and level 3 it is resampled to respectively 100m and 20m using a thermal sharpening approach that uses [Sentinel-2](../Data_Sources/Sentinel-2) features and [digital elevation model (DEM)](../Data_Sources/CopernicusDEM) features to improve the spatial resolution. After resampling, the brightness temperature is converted into land surface temperature (see [VIIRS](../Data_Sources/VIIRS) for a description of the approach).  
+The Land Surface Temperature (LST) is obtained from [VIIRS](VIIRS) Brightness Temperature layer (band I5) that has a spatial resolution of 375m. For level 1 brightness temperature is resampled to 300m using bilinear resampling. For level 2 and level 3 it is resampled to respectively 100m and 20m using a thermal sharpening approach that uses [Sentinel-2](Sentinel-2) features and [digital elevation model (DEM)](.CopernicusDEM) features to improve the spatial resolution. After resampling, the brightness temperature is converted into land surface temperature (see [VIIRS](VIIRS) for a description of the approach).  
 
-For some L3 areas that require a longer time series, e.g. the L3 areas in Libya and Yemen, LST data is obtained from [Landsat](../Data_Sources/Landsat) which has a longer time series but fewer (less frequent) observations than VIIRS but a higher spatial resolution (100m). LST is either sourced from Landsat or VIIRS to avoid sensor related fluctuations in the soil moisture dataset. 
+For some L3 areas that require a longer time series, e.g. the L3 areas in Libya and Yemen, LST data is obtained from [Landsat](Landsat) which has a longer time series but fewer (less frequent) observations than VIIRS but a higher spatial resolution (100m). LST is either sourced from Landsat or VIIRS to avoid sensor related fluctuations in the soil moisture dataset. 
 
 ### Challenges  
 The assumed statistical relationship between LST and spectral indices is more complex in reality: for example water stress may be reflected in the thermal infrared weeks before it is visible in the spectral indices. Mitigating factor is that some of the spectral features also include shortwave infrared bands which are sensible to moisture content. Another issue lies in the topography of the terrain, which could lead to shadow effects, which are not represented well by optical data. For that purpose features based on elevation information are included.  

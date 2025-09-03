@@ -1,5 +1,5 @@
 
-[Biomass production](../WaPOR_data_components_and_methodology/NPP) and [evapotranspiration](../WaPOR_data_components_and_methodology/AETI) are driven by meteorological conditions. The transmissivity of the atmosphere affects the available solar radiation at the land surface while precipitation, temperature, wind speed and relative humidity are important factors for evapotranspiration.  
+[Biomass production](Net%20Primary%20Production) and [evapotranspiration](Actual%20Evapotranspiration%20and%20Interception) are driven by meteorological conditions. The transmissivity of the atmosphere affects the available solar radiation at the land surface while precipitation, temperature, wind speed and relative humidity are important factors for evapotranspiration.  
 
 ### WaPOR application  
 
@@ -7,7 +7,7 @@ Weather data is an important element for calculating biomass production and evap
 
 Although these parameters are routinely measured by most meteorological stations around the world the number of meteorological stations in the WaPOR area of interest is relatively small and data generally not up to date.  WaPOR therefore derives temperature, specific humidity and wind speed from global atmospheric models which use both synoptic observations and global climate models to produce hourly grids for a large number of atmospheric variables. The advantages of these models are a good coverage of the whole project area and a high consistency over time and space. Drawback is the relatively low resolution of these data sources.  
 
-Air temperature, humidity and wind speed are produced for all levels. These intermediate data components are produced as daily meteorological grids that are used as input to calculate [Evaporation, Transpiration](../WaPOR_data_components_and_methodology/AETI), [RET](../WaPOR_data_components_and_methodology/RET) and [NPP](../WaPOR_data_components_and_methodology/NPP) and as instantaneous (interpolated hourly) data components (at the moment of satellite overpass) to calculate [relative soil moisture](../WaPOR_data_components_and_methodology/RSM) and soil moisture stress.  
+Air temperature, humidity and wind speed are produced for all levels. These intermediate data components are produced as daily meteorological grids that are used as input to calculate [Evaporation, Transpiration](Actual%20Evapotranspiration%20and%20Interception), [RET](Reference%20Evapotranspiration) and [NPP](Net%20Primary%20Production) and as instantaneous (interpolated hourly) data components (at the moment of satellite overpass) to calculate [relative soil moisture](Relative%20Root%20Zone%20Soil%20Moisture) and soil moisture stress.  
 
 These intermediate data components are not published through WaPOR.  
 
@@ -21,7 +21,7 @@ These intermediate data components are not published through WaPOR.
 
 ### Methodology  
 
-For NRT processing the meteorological data is derived from [GEOS-5](../Data_Sources/GEOS-5) while for final data processing the meteorological data is derived from [ERA5 (instantaneous data) and AgERA5 (daily data)](../Data_Sources/ERA5).   
+For NRT processing the meteorological data is derived from [GEOS-5](GEOS-5) while for final data processing the meteorological data is derived from [ERA5 (instantaneous data) and AgERA5 (daily data)](ERA5).   
 
 |Models		|Data components		        |NRT processing	|Final processing   |Period         |
 |--		|--				        |--	        |--	            |--             |
@@ -54,6 +54,6 @@ The quality and resolution of the input data has a strong impact on the output d
 ### Functions and workflow  
 
 The meteorological data is further processed in the following workflows:  
- - The  [Reference Evapotranspiration (RET)](../WaPOR_data_components_and_methodology/RET) and [Evapotranspiration (E, T, I)](../WaPOR_data_components_and_methodology/AETI) workflows use daily meteorological data  
- - The [Soil Moisture](../WaPOR_data_components_and_methodology/RSM) workflow uses instantaneous meteorological data  
- - The [NPP](../WaPOR_data_components_and_methodology/NPP) workflow uses daily meteorological data (mean, max and min air temperature and solar radiation) and indirectly (through the soil moisture stress) instantaneous meteorological data
+ - The  [Reference Evapotranspiration (RET)](Reference%20Evapotranspiration) and [Evapotranspiration (E, T, I)](Actual%20Evapotranspiration%20and%20Interception) workflows use daily meteorological data  
+ - The [Soil Moisture](Relative%20Root%20Zone%20Soil%20Moisture) workflow uses instantaneous meteorological data  
+ - The [NPP](Net%20Primary%20Production) workflow uses daily meteorological data (mean, max and min air temperature and solar radiation) and indirectly (through the soil moisture stress) instantaneous meteorological data

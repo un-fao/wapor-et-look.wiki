@@ -1,4 +1,4 @@
-*[Evapotranspiration (AETI)](../WaPOR_data_components_and_methodology/AETI), [Land Cover Classification (LCC)](../WaPOR_data_components_and_methodology/LCC), [Net Primary Productivity (NPP)](../WaPOR_data_components_and_methodology/NPP), [Precipitation (PCP)](../WaPOR_data_components_and_methodology/PCP), [Phenology (PHE)](../WaPOR_data_components_and_methodology/PHE), [Quality layers (QUAL)](../WaPOR_data_components_and_methodology/QUAL), [Reference Evapotranspiration (RET)](../WaPOR_data_components_and_methodology/RET), [Soil moisture (RSM)](../WaPOR_data_components_and_methodology/RSM), [Total Biomass Production (TBP)](../WaPOR_data_components_and_methodology/TBP) and [Water Productivity (WP)](../WaPOR_data_components_and_methodology/WP)*  
+*[Evapotranspiration (AETI)](Actual%20Evapotranspiration%20and%20Interception), [Land Cover Classification (LCC)](../WaPOR_data_components_and_methodology/LCC), [Net Primary Productivity (NPP)](Net%20Primary%20Production), [Precipitation (PCP)](Precipitation%20(output)), [Phenology (PHE)](../WaPOR_data_components_and_methodology/PHE), [Quality layers (QUAL)](Data%20Quality%20Layers), [Reference Evapotranspiration (RET)](Reference%20Evapotranspiration), [Soil moisture (RSM)](Relative%20Root%20Zone%20Soil%20Moisture), [Total Biomass Production (TBP)](Total%20Biomass%20Production) and [Water Productivity (WP)](Water%20Productivity)*  
 
 ## Complementary Quality data layers  
 
@@ -6,12 +6,12 @@ Quality layers indicate the quality of external data used to produce a data laye
 
 ### WaPOR data components  
 
-WaPOR provides quality layers for the [NDVI](./Intermediate_Data_Components/NDVI) and [Land Surface Temperature (LST)](./Intermediate_Data_Components/LST) inputs:  
+WaPOR provides quality layers for the [NDVI](Normalized%20Difference%20Vegetation%20Index) and [Land Surface Temperature (LST)](Land%20Surface%20Temperature) inputs:  
   - Quality of NDVI: a decadal layer at both L2 and L3 that indicates the quality of external data used to produce the NDVI.  
   - Quality of NDVI long term: a single layer that indicates the long term quality of external data used to produce the NDVI  
   - Quality of LST: a decadal layer at L2 that indicates the quality of the Land Surface Temperature (LST) data    
  
-The NDVI quality layer not only represents the quality for the NDVI, but also for [Evapotranspiration](../WaPOR_data_components_and_methodology/AETI), [fAPAR](./Intermediate_Data_Components/fAPAR) and [NPP](../WaPOR_data_components_and_methodology/NPP) as these are calculated using the NDVI composites as input. LST is used to produce the decadal soil moisture stress data composites and thus has impact on the quality of evapotranspiration and biomass outputs.  
+The NDVI quality layer not only represents the quality for the NDVI, but also for [Evapotranspiration](Actual%20Evapotranspiration%20and%20Interception), [fAPAR](Photosynthetically%20Active%20Radiation) and [NPP](Net%20Primary%20Production) as these are calculated using the NDVI composites as input. LST is used to produce the decadal soil moisture stress data composites and thus has impact on the quality of evapotranspiration and biomass outputs.  
 
 ***Table 1:  Overview of NDVI intermediate data component and complementary quality layer***  
 
