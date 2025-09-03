@@ -1,7 +1,7 @@
 # [Intermediate Data Components](./Intermediate Data Components)  
 [Albedo](./Intermediate_Data_Components/ALB)  
 [fAPAR](./Intermediate_Data_Components/fAPAR)  
-[Land Surface Temperature (LST)](./Intermediate_Data_Components/LST)  
+[Land Surface Temperature (LST)](./Intermediate_Data_Components/LST.md)
 [Light Use Efficiency (LUE)](./Intermediate_Data_Components/LUE)  
 [NDVI](./Intermediate_Data_Components/NDVI)  
 [Precipitation](./Intermediate_Data_Components/Precipitation)  
