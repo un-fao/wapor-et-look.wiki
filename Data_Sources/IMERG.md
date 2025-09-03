@@ -1,5 +1,3 @@
-## The Global Precipitation Measurement (GPM) IMERG   
-
 NASA’s Integrated Multi-satellitE Retrievals for GPM (IMERG) Late product is used to calculate Interception.   
 
 ### Purpose of the data  

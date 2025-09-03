@@ -1,6 +1,5 @@
 Welcome to the wiki of the WaPOR version 3 methodology.  
 
-
 # WaPOR methodology 
 *Version 3.0*    
 *12 February 2024*  

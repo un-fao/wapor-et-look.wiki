@@ -1,7 +1,3 @@
-*[Albedo](./ALB), [fAPAR](./fAPAR), [Land Surface Temperature](./LST), [Light Use Efficiency (LUE)](./LUE), [NDVI ](./NDVI), [Precipitation](./Precipitation), [Solar radiation](./SolarRadiation), [Statics](./Statics) and [Weather data](./Weather)*  
-
-## NDVI   
-
 The Normalized Difference Vegetation Index (NDVI) correlates well with the amount of photosynthetically active vegetation present and is therefore a measure of the greenness of the earth’s surface.  Since it only requires a red and near infrared (NIR) band, the NDVI is a commonly used vegetation index that can easily be derived using most multispectral sensors. NDVI values range between -1 and 1. Vegetated areas have positive values closer to 1, bare soil/artificial surfaces have values of around 0, and water has negative NDVI values.  
 
 ### WaPOR application  

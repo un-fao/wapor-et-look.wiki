@@ -1,4 +1,3 @@
-
 [Biomass production](Net%20Primary%20Production) and [evapotranspiration](Actual%20Evapotranspiration%20and%20Interception) are driven by meteorological conditions. The transmissivity of the atmosphere affects the available solar radiation at the land surface while precipitation, temperature, wind speed and relative humidity are important factors for evapotranspiration.  
 
 ### WaPOR application  

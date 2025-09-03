@@ -1,7 +1,3 @@
-*[Evapotranspiration (AETI)](../WaPOR_data_components_and_methodology/AETI), [Land Cover Classification (LCC)](../WaPOR_data_components_and_methodology/LCC), [Net Primary Productivity (NPP)](Net%20Primary%20Production), [Precipitation (PCP)](Precipitation%20(output)), [Phenology (PHE)](../WaPOR_data_components_and_methodology/PHE), [Quality layers (QUAL)](Data%20Quality%20Layers), [Reference Evapotranspiration (RET)](Reference%20Evapotranspiration), [Soil moisture (RSM)](Relative%20Root%20Zone%20Soil%20Moisture), [Total Biomass Production (TBP)](Total%20Biomass%20Production) and [Water Productivity (WP)](Water%20Productivity)*  
-
-## Evapotranspiration data components: E, T and I  
-
 Evapotranspiration is the sum of the soil evaporation (E), canopy transpiration (T) and interception (I). The interception describes the rainfall intercepted by the leaves of the plants that will be directly evaporated from their surface. The Evaporation, Transpiration and Interception are limited by [climate](Meteorological%20Data) (wind speed, [radiation](Solar%20Radiation) and air temperature) and soil conditions ([soil moisture content](Relative%20Root%20Zone%20Soil%20Moisture)).  The sum of all three parameters i.e. the Actual Evapotranspiration and Interception (ETIa) can be used to quantify the agricultural water consumption. In combination with biomass production or yield it is possible to derive the agricultural water productivity.  
 
 ## WaPOR data components  

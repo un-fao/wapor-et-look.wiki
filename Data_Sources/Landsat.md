@@ -1,4 +1,3 @@
-## Landsat  
 For WaPOR version 3, Landsat is a secondary source for calculation of [Albedo]((Surface%20Albedoedo), [NDVI](Normalized%20Difference%20Vegetation%20Index) and the Land Surface Temperature ([LST](Land%20Surface%20Temperature)) at 20m (L3).
 
 ### Purpose of data  

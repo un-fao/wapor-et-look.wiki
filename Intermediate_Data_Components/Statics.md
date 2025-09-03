@@ -1,8 +1,3 @@
-*[Albedo](./ALB), [fAPAR](./fAPAR), [Land Surface Temperature](./LST), [Light Use Efficiency (LUE)](./LUE), [NDVI ](./NDVI), [Precipitation](./Precipitation), [Solar radiation](./SolarRadiation), [Statics](./Statics) and [Weather data](./Weather)*  
-
-
-## Static Inputs  
-
 Static inputs are spatially varying, temporally static (global) maps.  
 
 ### WaPOR  

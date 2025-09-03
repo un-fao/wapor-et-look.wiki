@@ -1,7 +1,3 @@
-*[Albedo](./ALB), [fAPAR](./fAPAR), [Land Surface Temperature](./LST), [Light Use Efficiency (LUE)](./LUE), [NDVI ](./NDVI), [Precipitation](./Precipitation), [Solar radiation](./SolarRadiation), [Statics](./Statics) and [Weather data](./Weather)*  
-
-## fAPAR
-
 fAPAR is defined as the fraction of photosynthetically active radiation (400-700nm) that is absorbed by the vegetation canopy when only absorption by living leaves is taken into account, which is referred to as ‘green’ fAPAR.  fAPAR values range from 0 to 1. Together with [albedo](Surface%20Albedo), fAPAR plays an important role in the radiative energy balance of ecosystems and in the estimation of the carbon balance.  
 
 ### WaPOR application

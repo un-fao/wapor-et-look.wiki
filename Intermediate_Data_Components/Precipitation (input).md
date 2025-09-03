@@ -1,6 +1,3 @@
-*[Albedo](./ALB), [fAPAR](./fAPAR), [Land Surface Temperature](./LST), [Light Use Efficiency (LUE)](./LUE), [NDVI ](./NDVI), [Precipitation](./Precipitation), [Solar radiation](./SolarRadiation), [Statics](./Statics) and [Weather data](./Weather)*  
-## Precipitation  
-
 Rainfall estimates are used as follows:  
 - Delivery of [L1 PCP](Precipitation%20(output)), and  
 - Input for estimating [Interception](Actual%20Evapotranspiration%20and%20Interception) at all levels.  

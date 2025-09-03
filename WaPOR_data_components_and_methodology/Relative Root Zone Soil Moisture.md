@@ -1,5 +1,3 @@
-## Relative Root Zone Soil Moisture (RSM) data components (beta product)  
-
 Soil moisture availability is one of the most important parameters governing [biomass production](Total%20Biomass%20Production) and [evapotranspiration](Actual%20Evapotranspiration%20and%20Interception). Lack of soil moisture (soil moisture stress) can seriously hamper biomass growth by reducing vegetation transpiration. Soil moisture is directly released to the atmosphere from the top soil through evaporation and from the vegetation cover through transpiration.  
 Evaporation reduces as vegetation cover increases. Soils fully covered by vegetation experience very little evaporation as nearly all of the available energy is captured by the vegetation cover and used for transpiration. Transpiration drives the transport of soil moisture from the sub soil through plant roots. The root zone may hold more water and enables the plant to continue with transpiration even when the top soil is dry.
 
