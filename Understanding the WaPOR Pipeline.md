@@ -1,5 +1,3 @@
-# Understanding the WaPOR Pipeline
-
 ## WaPOR database and levels
 
 Each dataset (also called ‘level’) is defined by a unique region of interest and a specific spatial resolution. Table 1 specifies the resolution and area covered by the different levels.  

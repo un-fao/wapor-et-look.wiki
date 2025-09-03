@@ -9,12 +9,12 @@
 </details>
 
 <details>
-<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding_the_WaPOR_Pipeline>WaPOR Pipeline</a></summary>
+<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding%20the%20WaPOR%20Pipeline>WaPOR Pipeline</a></summary>
 <ul>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding_the_WaPOR_Pipeline#wapor-database>WaPOR database</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding_the_WaPOR_Pipeline#technical-approach>Technical Approach</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding_the_WaPOR_Pipeline#wapor-intermediate-data-components-and-related-inputs>WaPOR intermediate Data Components and Related Inputs</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding_the_WaPOR_Pipeline#code-repository>Code Repository</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding%20the%20WaPOR%20Pipeline#wapor-database>WaPOR database</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding%20the%20WaPOR%20Pipeline#technical-approach>Technical Approach</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding%20the%20WaPOR%20Pipeline#wapor-intermediate-data-components-and-related-inputs>WaPOR intermediate Data Components and Related Inputs</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding%20the%20WaPOR%20Pipeline#code-repository>Code Repository</a></li>
 </ul>
 </details>
 

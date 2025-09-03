@@ -2,7 +2,7 @@
 
 **[Getting started](Getting_Started)** for [Abbreviations](Getting_Started#abbreviations) and [Definitions](Getting_Started#definitions)    
 
-**[Understanding the WaPOR pipeline](Understanding_the_WaPOR_Pipeline)** for a general overview of the produced [WaPOR database](Understanding_the_WaPOR_Pipeline#wapor-database) components, the [Technical Approach](Understanding_the_WaPOR_Pipeline#technical-approach) to produce these components, the [WaPOR intermediate Data Components and Related Inputs](Understanding_the_WaPOR_Pipeline#wapor-intermediate-data-components-and-related-inputs) produced and pre-processing applied, and the [Code Repository](Understanding_the_WaPOR_Pipeline#code-repository) with links to all relevant documentation. 
+**[Understanding the WaPOR pipeline](Understanding the WaPOR Pipeline)** for a general overview of the produced [WaPOR database](Understanding the WaPOR Pipeline#wapor-database) components, the [Technical Approach](Understanding the WaPOR Pipeline#technical-approach) to produce these components, the [WaPOR intermediate Data Components and Related Inputs](Understanding the WaPOR Pipeline#wapor-intermediate-data-components-and-related-inputs) produced and pre-processing applied, and the [Code Repository](Understanding the WaPOR Pipeline#code-repository) with links to all relevant documentation. 
     
 **[Intermediate data components](Intermediate_Data_Components)** for detailed documentation on [Albedo](ALB), [fAPAR](fAPAR), [Land Surface Temperature](LST), [Light Use Efficiency (LUE)](LUE), [NDVI ](NDVI ), [Precipitation](Precipitation), [Solar radiation](SolarRadiation), [Statics](Statics) and [Weather data](Weather)   
  
