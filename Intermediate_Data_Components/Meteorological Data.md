@@ -1,6 +1,3 @@
-*[Albedo](./ALB), [fAPAR](./fAPAR), [Land Surface Temperature](./LST), [Light Use Efficiency (LUE)](./LUE), [NDVI ](./NDVI), [Precipitation](./Precipitation), [Solar radiation](./SolarRadiation), [Statics](./Statics) and [Weather data](./Weather)*  
-
-## Weather data  
 
 [Biomass production](../WaPOR_data_components_and_methodology/NPP) and [evapotranspiration](../WaPOR_data_components_and_methodology/AETI) are driven by meteorological conditions. The transmissivity of the atmosphere affects the available solar radiation at the land surface while precipitation, temperature, wind speed and relative humidity are important factors for evapotranspiration.  
 

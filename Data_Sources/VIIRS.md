@@ -1,7 +1,3 @@
-*[CHIRPS Precipitation](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5 Meteorological Data](./ERA5), [GEOS-5 Meteorological Data](./GEOS-5), [IMERG Precipitation](./IMERG), [Landsat satellites](./Landsat), [MODIS sensors](./MODIS), [MSG satellites](./MSG), [Sentinel-2 satellites](./Sentinel-2), [VIIRS sensors](./VIIRS) and [WorldCover Land Cover](./WorldCover)*  
-
-## VIIRS  
- 
 The VIIRS instrument is the primary source for the [Land Surface Temperature (LST)](../Intermediate_Data_Components/LST) data at all levels and the primary source for optical data at 300m (L1).   
 
 ### Purpose of the data  

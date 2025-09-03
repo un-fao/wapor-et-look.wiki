@@ -1,7 +1,3 @@
-*[CHIRPS Precipitation](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5 Meteorological Data](./ERA5), [GEOS-5 Meteorological Data](./GEOS-5), [IMERG Precipitation](./IMERG), [Landsat satellites](./Landsat), [MODIS sensors](./MODIS), [MSG satellites](./MSG), [Sentinel-2 satellites](./Sentinel-2), [VIIRS sensors](./VIIRS) and [WorldCover Land Cover](./WorldCover)*  
-
-## ERA5 and AgERA5  
-
 ERA5 is the fifth generation of ECMWF atmospheric reanalyses of the global climate. It provides hourly estimates of a large number of atmospheric, land and oceanic climate variables. The data cover the Earth on a 30km grid and resolve the atmosphere using 137 levels from the surface up to a height of 80km. ERA5 combines vast amounts of historical observations into global estimates using advanced modelling and data assimilation systems. ERA5 is produced using 4D-Var data assimilation and model forecasts in CY41R2 of the ECMWF Integrated Forecast System (IFS), with 137 hybrid sigma/pressure (model) levels in the vertical and the top level at 0.01 hPa.  
 
 AgERA5 makes the ERA5 data available to users in the agricultural domain. It includes agro-meteorological variables such as daily mean, minimum and maximum temperature, precipitation, humidity and incoming solar radiation. All land areas are covered at a spatial resolution of 10 by 10 km from 1979 until now.  

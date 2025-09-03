@@ -1,6 +1,3 @@
-*[CHIRPS Precipitation](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5 Meteorological Data](./ERA5), [GEOS-5 Meteorological Data](./GEOS-5), [IMERG Precipitation](./IMERG), [Landsat satellites](./Landsat), [MODIS sensors](./MODIS), [MSG satellites](./MSG), [Sentinel-2 satellites](./Sentinel-2), [VIIRS sensors](./VIIRS) and [WorldCover Land Cover](./WorldCover)*  
-
-## ESA WorldCover  
 Land cover can be defined as the observed (bio)-physical cover on the earth’s surface, encompassing vegetation, bare rock and soil as well as human-made features. Land use, on the other hand, can be derived from the land cover, combined or linked with the activities or actions of people in their environment (Di Gregorio, 2005). The ESA WorldCover global land cover products build further on the GlobCover and CCI Land Cover experiences from the European Space Agency and the algorithm to generate the WorldCover products is based on the algorithm to produce the dynamic yearly Copernicus Global Land Service Land Cover (CGLS-LC) map at 100m resolution. 
 
 ### Purpose of the data  

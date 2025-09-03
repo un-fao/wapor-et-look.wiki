@@ -1,5 +1,3 @@
-*[CHIRPS Precipitation](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5 Meteorological Data](./ERA5), [GEOS-5 Meteorological Data](./GEOS-5), [IMERG Precipitation](./IMERG), [Landsat satellites](./Landsat), [MODIS sensors](./MODIS), [MSG satellites](./MSG), [Sentinel-2 satellites](./Sentinel-2), [VIIRS sensors](./VIIRS) and [WorldCover Land Cover](./WorldCover)*  
-
 ## Landsat  
 For WaPOR version 3, Landsat is a secondary source for calculation of [Albedo]((../Intermediate_Data_Components/Albedo), [NDVI](../Intermediate_Data_Components/NDVI) and the Land Surface Temperature ([LST](../Intermediate_Data_Components/LST)) at 20m (L3).
 

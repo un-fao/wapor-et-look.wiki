@@ -1,5 +1,3 @@
-*[Albedo](./ALB), [fAPAR](./fAPAR), [Land Surface Temperature](./LST), [Light Use Efficiency (LUE)](./LUE), [NDVI ](./NDVI), [Precipitation](./Precipitation), [Solar radiation](./SolarRadiation), [Statics](./Statics) and [Weather data](./Weather)*  
-
 ## Surface Albedo  
 
 Albedo from the land surface is the ratio of the radiant flux over the shortwave spectrum (approximately 200-3000nm) reflected from the earth’s surface to the incident flux. Similar to the different definitions of the “spectral reflectance” (BRDF, R-factor, hemispherical reflectance), the integrated albedo also comes in different versions, but for this project it suffices to find the hemispherical albedo. Albedo together with [fAPAR](./fAPAR) play an important role in the radiative energy balance of ecosystems and in the estimation of the carbon balance.

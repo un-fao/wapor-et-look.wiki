@@ -1,4 +1,3 @@
-# Getting Started  
 ## Abbreviations
 |Abbreviation |Description|
 |--|-- |

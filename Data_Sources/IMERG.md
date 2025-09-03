@@ -1,5 +1,3 @@
-*[CHIRPS Precipitation](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5 Meteorological Data](./ERA5), [GEOS-5 Meteorological Data](./GEOS-5), [IMERG Precipitation](./IMERG), [Landsat satellites](./Landsat), [MODIS sensors](./MODIS), [MSG satellites](./MSG), [Sentinel-2 satellites](./Sentinel-2), [VIIRS sensors](./VIIRS) and [WorldCover Land Cover](./WorldCover)*  
-
 ## The Global Precipitation Measurement (GPM) IMERG   
 
 NASA’s Integrated Multi-satellitE Retrievals for GPM (IMERG) Late product is used to calculate Interception.   

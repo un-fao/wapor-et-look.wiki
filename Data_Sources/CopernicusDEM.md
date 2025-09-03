@@ -1,8 +1,4 @@
-*[CHIRPS](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5](./ERA5), [GEOS-5](./GEOS-5), [Landsat](./Landsat), [MSG](./MSG), [Sentinel-2](./Sentinel-2), [VIIRS](./VIIRS) and [WorldCover](./WorldCover)*   
-
-## Copernicus DEM  
-
-Topography is an important land surface characteristic. Elevation, slope and aspect have a large impact on [weather](../Intermediate_Data_Components/Weather) conditions and incoming [solar radiation](../Intermediate_Data_Components/SolarRadiation).  
+Topography is an important land surface characteristic. Elevation, slope and aspect have a large impact on [weather](Meteorological%20Data) conditions and incoming [solar radiation](Solar%20Radiation).  
 
 ### Purpose of data  
 

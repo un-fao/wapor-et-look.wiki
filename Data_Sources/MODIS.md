@@ -1,7 +1,3 @@
-*[CHIRPS Precipitation](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5 Meteorological Data](./ERA5), [GEOS-5 Meteorological Data](./GEOS-5), [IMERG Precipitation](./IMERG), [Landsat satellites](./Landsat), [MODIS sensors](./MODIS), [MSG satellites](./MSG), [Sentinel-2 satellites](./Sentinel-2), [VIIRS sensors](./VIIRS) and [WorldCover Land Cover](./WorldCover)*  
-
-## MODIS  
- 
 NASA’s Moderate-resolution Imaging Spectroradiometer (MODIS) sensor is the secondary remote sensing data source for optical data at 300m resolution used at Level 1.  
 
 ### Purpose of the data  

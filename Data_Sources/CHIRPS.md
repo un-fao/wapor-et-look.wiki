@@ -1,13 +1,9 @@
-*[CHIRPS Precipitation](./CHIRPS), [Copernicus DEM](./CopernicusDEM), [(Ag)ERA5 Meteorological Data](./ERA5), [GEOS-5 Meteorological Data](./GEOS-5), [IMERG Precipitation](./IMERG), [Landsat satellites](./Landsat), [MODIS sensors](./MODIS), [MSG satellites](./MSG), [Sentinel-2 satellites](./Sentinel-2), [VIIRS sensors](./VIIRS) and [WorldCover Land Cover](./WorldCover)*  
-
-## CHIRPS  
-
-The Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) is the primary source for the [L1 PCP data component](../WaPOR_data_components_and_methodology/PCP).  
+The Climate Hazards Group InfraRed Precipitation with Station data (CHIRPS) is the primary source for the [L1 PCP data component](Precipitation).  
 
 ### Purpose of the data  
 
 Precipitation data is used for the production of the following data components:  
- - [L1 PCP](../WaPOR_data_components_and_methodology/PCP)    
+ - [L1 PCP](Precipitation)    
 
 ### Approach  
 
@@ -19,4 +15,4 @@ CHIRPS data is produced every 5 days and sometimes data delivery is delayed. In 
 
 ### Alternative resources  
 
-In case CHIRPS is not available, several other precipitation datasets exist, such as [GEOS-5](./GEOS-5) and GSMAP.
+In case CHIRPS is not available, several other precipitation datasets exist, such as [GEOS-5](GEOS-5) and GSMAP.
