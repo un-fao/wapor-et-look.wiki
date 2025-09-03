@@ -18,7 +18,7 @@ Within the current literature a large body of work exists on the use of high-res
 
 An implementation of [this algorithm in Python has been made available on GitHub](https://github.com/radosuav/pyDMS) and is described by Guzinski et al. (2019). First, the high resolution features are resampled to the same resolution as the original LST data. Any high resolution dataset can be taken as input for the high resolution features. For WaPOR high resolution feastures are derived from the raw reflectance’s in the optical and shortwave infrared, but also indices derived from these reflectance (vegetation indices, drought indices etcetera) and information derived from high resolution elevation maps. For every resampled pixel the coefficient of variance is calculated.  
 
-![LST1.png](https://bitbucket.org/repo/LbaLA5k/images/2588483665-LST1.png)
+$$ cv = \frac{1}{n} \cdot \sum_{i=1}^{n} \frac{\sigma_i}{\mu_i} $$
 
 Where cv is the coefficient of variance and n is the number of features used for the regression and σi is the standard deviation of the feature and μi is the mean of the feature.  
 
@@ -26,13 +26,13 @@ A threshold is used to determine the most homogeneous pixels that can be used fo
 
 The results of the global and local regression are combined based on residuals. The residuals are based on a comparison between the original coarse resolution LST and the modelled LST at the same resolution by using the regression. This analysis provides weighing coefficient which are used in the final regression result.  
 
-![LST2.png](https://bitbucket.org/repo/LbaLA5k/images/1846062882-LST2.png)
+$$ p = \sum p_i \cdot w_{i,c} $$
 
 Where p is the result of the overall regression and pi is the result of the local/global regression and w<s>i,c</s> is the weights attributed to the local and global regression. The use of the global and local regression makes it suitable for processing by choosing custom global and local windows. This opens up the possibility of processing larger areas than just single images. That makes it suitable for use in the WaPOR context where the area under consideration is usually larger than a single scene.    
 
 The weights are calculated as:  
 
-![LST3.png](https://bitbucket.org/repo/LbaLA5k/images/941374827-LST3.png)
+$$ w_{i,c} = \frac{(\frac{1}{r_{i,c}})^2}{\sum (\frac{1}{r_{i,c}})^2} $$
 
 The prediction (local or global) with the smaller residual r at a given coarse resolution pixel represents a better prediction and thus is weighted higher using the reversed squared residual.  
 
