@@ -1,3 +1,5 @@
+### Table of Contents
+
 <details>
 <summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Getting_Started>Getting Started</a></summary>
 <ul>
