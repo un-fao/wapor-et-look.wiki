@@ -11,3 +11,5 @@
 **[WaPOR data components and methodology](WaPOR_data_components_and_methodology)** described in more detail and also includes the underlying methodology as well as the scripts used: [Evapotranspiration (AETI)](AETI)),  [Net Primary Productivity (NPP)](NPP), [Precipitation (PCP)](PCP), [Quality layers (QUAL)](QUAL), [Reference Evapotranspiration (RET)](RET), [Soil moisture (RSM)](RSM), [Total Biomass Production (TBP)](TBP) and [Water Productivity (WP)](WP)  
 
 **[References](References)** provides all literature references    
+
+**[Release Notes](Release_Notes)** shows any changes made to this wiki and to the WaPOR methodology.
