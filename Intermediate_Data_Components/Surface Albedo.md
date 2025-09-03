@@ -14,14 +14,22 @@ Albedo is produced at both levels with a dekadal temporal resolution. They are n
 The conversion from narrowband to broadband albedo is done using predefined weights for each sensor, similar to the approach described by Liang et al (1999). For the calculation of the albedo a specific weight wi is assigned to each available spectral band i. These weights compensate for the uneven distribution of the incoming solar radiation over the spectrum. The final albedo is thus computed as ∑w<sub>j</sub>•r<sub>i</sub> (summation over the i bands), with ri and wi the spectral reflectance and weight of the i-th band. . 
 
 The weights used are:   
-[Sentinel-2](Sentinel-2):  
+[Sentinel-2](Sentinel-2):   
+
 $$ b2 \cdot 0.171 + b3 \cdot 0.060 + b4 \cdot 0.334 + b8 \cdot 0.371 + 0.018  $$ 
-[Landsat 5](Landsat):  
+
+[Landsat 5](Landsat):   
+
 $$ b1 \cdot 0.116 + b2 \cdot 0.010 + b3 \cdot 0.364 + b4 \cdot 0.360 + 0.032  $$ 
+
 [Landsat 7](Landsat): 
+
 $$ b1 \cdot 0.085 + b2 \cdot 0.057 + b3 \cdot 0.349 + b4 \cdot 0.359 + 0.033  $$ 
+
 [Landsat 8 and 9](Landsat): 
+
 $$ b2 \cdot 0.141 + b3 \cdot 0.114 + b4 \cdot 0.322 + b5 \cdot 0.364 + 0.018  $$ 
+
 
 ### Processing approach   
 #### Level 1 processing  
