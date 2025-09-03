@@ -1,4 +1,3 @@
-*[Albedo](./ALB), [fAPAR](./fAPAR), [Land Surface Temperature](./LST), [Light Use Efficiency (LUE)](./LUE), [NDVI ](./NDVI), [Precipitation](./Precipitation), [Solar radiation](./SolarRadiation), [Statics](./Statics) and [Weather data](./Weather)*  
 
 ## Land Surface Temperature
 The Land Surface Temperature (LST) is the radiative skin temperature of the land surface, as measured in the direction of the remote sensor. It is an indicator of [root zone soil moisture content](../WaPOR_data_components_and_methodology/RSM), as land surface temperature will be lower when sufficient water is available for evaporation and transpiration.  
