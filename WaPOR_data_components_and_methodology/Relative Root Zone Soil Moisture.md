@@ -35,11 +35,17 @@ The relative soil moisture content of a specific location (e.g. point E) can be 
 
 ![SMC1.png](https://bitbucket.org/repo/LbaLA5k/images/3329678415-SMC1.png)  
 
+$$ S_{e} = \frac{b}{a+b} $$
+
 Where: 
 
 ![SMC2.png](https://bitbucket.org/repo/LbaLA5k/images/1434170919-SMC2.png)  
 
+$$ a = LST - T_{min} $$
+
 ![SMC3.png](https://bitbucket.org/repo/LbaLA5k/images/1323970091-SMC3.png)  
+
+$$ b = (1-F_{c}) \cdot (T_{s,max} - T_{c,max}) + T_{c,max} - LST $$
 
 Solving these equations in order to derive the relative soil moisture content first requires calculation of the four corner points of the trapezoid (A – D) as well as information on vegetation cover and LST of point E. The NDVI intermediate data component is used to derive vegetation cover whilst LST is derived from thermal satellite imagery.  
 
@@ -55,6 +61,8 @@ For these situations with free convection, an alternative method to calculate th
 
 ![SMC4.png](https://bitbucket.org/repo/LbaLA5k/images/3414049428-SMC4.png)  
 
+$$ \Delta\theta = 2.15 (\frac{H}{\rho \cdot c_{p}})^{2/3} \cdot (\frac{g \cdot z_{t}}{\theta})^{-1/3}$$
+
 with:  
 k = von Karman constant  
 g = gravitational constant  
@@ -67,13 +75,19 @@ The heat flux can be written as:
 
 ![SMC5.png](https://bitbucket.org/repo/LbaLA5k/images/1941760637-SMC5.png)  
 
+$$H = p \cdot c_{p} \cdot \frac{\Delta T}{r_{a,h}}$$
+
 When rearranged to solve for r<sub>a,h</sub>:  
 
 ![SMC6.png](https://bitbucket.org/repo/LbaLA5k/images/195072543-SMC6.png)  
 
+$$r_{a,h} = \frac{p \cdot c_{p} \cdot \Delta T}{H}$$
+
 Assuming &Delta;T &approx; &Delta;&theta; and by inserting equation 15 from Garrat (1992), the r<sub>a,h</sub> for the case of free convection can be calculated (independently of wind or friction velocity):  
   
 ![SMC7.png](https://bitbucket.org/repo/LbaLA5k/images/2477136169-SMC7.png)  
+
+$$r_{a,h} = \frac{1.00434}{\sqrt[3]{\frac{z_{t}}{\theta}} \cdot \sqrt[3]{\frac{H}{\rho \cdot c_{p}}}}$$
 
 Finally, the aerodynamic resistance is computed for dry, bare soil and a full canopy; we adopt the lowest out of the two values computed for forced and free convection.  
 
@@ -87,6 +101,8 @@ By using the relative soil moisture content the model is able to separate betwee
 The relative soil moisture content determines the availability of water for evaporation and transpiration. Whether this is reduced due to a shortage can be calculated with a stress factor. This stress factor for transpiration (S<sub>m</sub>) can be derived using the following relationship as defined in American Society of Civil Engineers (ASCE, 1996):  
 
 ![SMC8.png](https://bitbucket.org/repo/LbaLA5k/images/97413789-SMC8.png)  
+
+$$S_{m} = K_{sf} \cdot S_{e} - \frac{sin(2\pi S_{e})}{2\pi}$$
 
 The tenacity factor K<sub>sf</sub> ranges from 1 for drought-sensitive plants to 3 for drought-insensitive (tenacious) plants. In version 2 a default value of 1.5 was chosen when no crop information is available but for version 3 a value of 2.0 is being tested. This will lead to an increase in transpiration at similar soil moisture content values.  
 

@@ -24,6 +24,8 @@ The method to compute Net Primary Production is based on Monteith (1972), which 
 
 ![NPP1.png](https://bitbucket.org/repo/LbaLA5k/images/1553960584-NPP1.png)  
 
+$$ NPP = S_{c} \cdot R_{S} \cdot \epsilon_{p} fAPAR \cdot SM \cdot \epsilon_{LUE} \cdot \epsilon_{T} \cdot \epsilon_{CO2} \cdot \epsilon_{AR} [\cdot \epsilon_{RES}]$$
+
 Where:  
 NPP	=	Net Primary Production [gC/m²/day]  
 Sc	=	Scaling factor from DMP to NPP	(=0.045) [-]  
@@ -47,7 +49,8 @@ The factor &epsilon;<sub>RES</sub> (residual) is added in the equation x to emph
 
 Given the simple elaboration of the epsilons, equation x can be rewritten as follows:  
  
-![NPP2a.png](https://bitbucket.org/repo/LbaLA5k/images/40116532-NPP2a.png)  
+![NPP2a.png](https://bitbucket.org/repo/LbaLA5k/images/40116532-NPP2a.png) 
+
 
 ![NPP2b.png](https://bitbucket.org/repo/LbaLA5k/images/2478088145-NPP2b.png)  
 

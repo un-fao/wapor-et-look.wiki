@@ -23,6 +23,8 @@ The equation to compute the seasonal TBP for a given pixel thus becomes:
 
 ![TBP1.png](https://bitbucket.org/repo/LbaLA5k/images/1829155656-TBP1.png)  
 
+$$ TBP_{s} = \sum_{i=SOS}^{EOS} N_{d, i} \cdot DMP_{i} $$
+
 where:  
 - DMP(i) is the Dry Matter Production at dekad i, expressed in kgDM/ha/day.  
 - Nd(i) is the number of days within each dekad, varying between 8 (end February) and 11.  

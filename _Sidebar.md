@@ -1,6 +1,6 @@
 ### Table of Contents
 
-<details>
+<details open>
 <summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Getting%20Started>Getting Started</a></summary>
 <ul>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Getting%20Started#abbreviations>Abbreviations</a></li>
@@ -8,7 +8,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding%20the%20WaPOR%20Pipeline>WaPOR Pipeline</a></summary>
 <ul>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Understanding%20the%20WaPOR%20Pipeline#wapor-database>WaPOR database</a></li>
@@ -18,7 +18,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Intermediate%20Data%20Components>Intermediate Data Components</a></summary>
 <ul>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Surface%20Albedo>Albedo</a></li>
@@ -33,7 +33,7 @@
 </ul>
 </details>
 
-<details>
+<details open>
 <summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Data%20Sources>Data Sources</a></summary>
 <ul>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/CHIRPS>CHIRPS</a></li>
@@ -50,7 +50,7 @@
 </details>
 
 
-<details>
+<details open>
 <summary><a href=https://github.com/un-fao/wapor-et-look/wiki/WaPOR%20data%20components%20and%20methodology>WaPOR data components and methodology</a></summary>
 <ul>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Actual%20Evapotranspiration%20and%20Interception>Evapotranspiration (AETI)</a></li>

@@ -14,6 +14,8 @@ Dekadal NDVI composites are produced and used internally as input for the comput
 NDVI is based on the spectral reflectance of the red and near-infrared wavelengths. It is calculated as follows:  
 ![NDVI1.png](https://bitbucket.org/repo/LbaLA5k/images/1570836358-NDVI1.png)  
 
+$$ NDVI = \frac{NIR - Red}{NIR + Red} $$
+
 **Level 1 preprocessing**: NDVI is based on VIIRS reflectances. The NDVI time series is smoothened and interpolated by applying a pixel based temporal fill algorithm: the Whittaker smoother (Eilers, 2003, Eilers et al., 2017).   
 
 **Level 2 preprocessing**: NDVI is based on Sentinel-2 L2a reflectances which are resampled to 100m prior to calculating NDVI. The NDVI time series is smoothened and interpolated by applying the Whittaker smoother (Eilers, 2003, Eilers et al., 2017) for every 100x100m pixel.  

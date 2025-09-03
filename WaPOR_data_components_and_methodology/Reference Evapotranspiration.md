@@ -15,6 +15,8 @@ Reference evapotranspiration is calculated in a similar way as evaporation and t
 
 ![RET1.png](https://bitbucket.org/repo/LbaLA5k/images/3451846447-RET1.png)  
 
+$$ \lambda ET = \frac{\Delta \cdot (R_{n} - G) + \rho_{a} \cdot c_{p} \cdot \frac{e_{s} - e_{a}}{r_{a}}}{\Delta + \gamma \cdot (1 + \frac{r_{s}}{r_{a}})} $$
+
 where:  
 &lambda;    = latent heat of evaporation [J kg<sup>-1</sup>]  
 E	    = evaporation [kg m<sup>-2</sup> s<sup>-1</sup>]  
@@ -33,6 +35,9 @@ The soil heat flux G is considered to be net 0 for the whole day.
 The aerodynamic equation for the reference crop is parametrized taking into account the crop height of 0.12m,   
 
 ![RET2.png](https://bitbucket.org/repo/LbaLA5k/images/2336882715-RET2.png)  
+
+$$r_{a} = \frac{208}{u_{obs}}$$
+
 where  
 &mu;<sub>obs</sub>    = the wind speed [m<sup>-1</sup>] at observation height of 10m  
 r<sub>s</sub>    = bulk surface resistance [s m<sup>-1</sup>]  
@@ -41,6 +46,9 @@ The resistance to vapour flow from the transpiring reference crop is set to 70 s
 
 [The net radiation R<sub>n</sub>](Actual%20Evapotranspiration%20and%20Interception#markdown-header-net-radiation),  is solved using the radiation balance:  
 ![RET3.png](https://bitbucket.org/repo/LbaLA5k/images/4107721620-RET3.png)  
+
+$$R_{n} = (1-\alpha_{0}) \cdot R_{s} - L^{*} - I$$
+
 where:  
 &alpha;<sub>0</sub>    = the surface albedo [-] (a fixed albedo of 0.23 is used for the reference crop)  
 R<sub>s</sub>     = incoming solar radiation [W m<sup>-2</sup>]  
