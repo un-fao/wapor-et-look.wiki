@@ -1,10 +1,10 @@
 ### Table of Contents
 
 <details>
-<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Getting_Started>Getting Started</a></summary>
+<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Getting%20Started>Getting Started</a></summary>
 <ul>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Getting_Started#abbreviations>Abbreviations</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Getting_Started#definitions>Definitions</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Getting%20Started#abbreviations>Abbreviations</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Getting%20Started#definitions>Definitions</a></li>
 </ul>
 </details>
 
@@ -19,25 +19,25 @@
 </details>
 
 <details>
-<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Intermediate_Data_Components>Intermediate Data Components</a></summary>
+<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Intermediate%20Data%20Components>Intermediate Data Components</a></summary>
 <ul>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/ALB>Albedo</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/fAPAR>fAPAR</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/LST>Land Surface Temperature (LST)</a></li> 
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/LUE>Light Use Efficiency (LUE)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/NDVI>NDVI</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Precipitation>Precipitation</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/SolarRadiation>Solar Radiation</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Surface%20Albedo>Albedo</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Photosynthetically%20Active%20Radiation>fAPAR</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Land%20Surface%20Temperature>Land Surface Temperature (LST)</a></li> 
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Light%20Use%20Efficiency>Light Use Efficiency (LUE)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Normalized%20Difference%20Vegetation%20Index>NDVI</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Precipitation%20(input)>Precipitation</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Solar%20Radiation>Solar Radiation</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Statics>Static data</a></li>  
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Weather>Weather data</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Meteorological%20Data>Weather data</a></li>
 </ul>
 </details>
 
 <details>
-<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Data_Sources>Data Sources</a></summary>
+<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/Data%20Sources>Data Sources</a></summary>
 <ul>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/CHIRPS>CHIRPS</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/CopernicusDEM>Copernicus DEM</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Copernicus%20DEM>Copernicus DEM</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/ERA5>ERA5</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/GEOS-5>GEOS-5</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Landsat>Landsat</a></li> 
@@ -45,22 +45,22 @@
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Sentinel-2>Sentinel-2</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/VIIRS>VIIRS</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/WorldCover>WorldCover</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/MODIS>MODIS</a></li>
 </ul>
 </details>
 
 
 <details>
-<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/WaPOR_data_components_and_methodology>WaPOR data components and methodology</a></summary>
+<summary><a href=https://github.com/un-fao/wapor-et-look/wiki/WaPOR%20data%20components%20and%20methodology>WaPOR data components and methodology</a></summary>
 <ul>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/AETI>Evapotranspiration (AETI)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/LCC>Land Cover Classification (LCC)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/NPP>Net Primary Productivity (NPP)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/PCP>Precipitation (PCP)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/QUAL>Quality layers (QUAL)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/RET>Relative Evapotranspiration (RET)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/RSM>Soil moisture (RSM)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/TBP>Total Biomass Production (TBP)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/WP>Water Productivity (WP)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Actual%20Evapotranspiration%20and%20Interception>Evapotranspiration (AETI)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Net%20Primary%20Production>Net Primary Productivity (NPP)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Precipitation%20(output)>Precipitation (PCP)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Data%20Quality%20Layers>Quality layers (QUAL)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Reference%20Evapotranspiration>Relative Evapotranspiration (RET)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Relative%20Root%20Zone%20Soil%20Moisture>Soil moisture (RSM)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Total%20Biomass%20Production>Total Biomass Production (TBP)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Water%20Productivity>Water Productivity (WP)</a></li>
 </ul>
 </details>
 
