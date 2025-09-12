@@ -56,7 +56,7 @@ The Net Radiation and the Aerodynamic and Surface Resistance are discussed in mo
 
 The main concepts of the ETLook model are illustrated in the schematic representation below.  
 
-![alt text](ETlookScheme_new.png)
+<img width="903" height="854" alt="ETlookScheme_new" src="https://github.com/user-attachments/assets/cf12c860-557c-4aea-ac7a-4257f166fa76" />
 
 ***Figure 1: Schematic diagram illustrating the main concepts of the ETLook model, where two parallel Penman-Monteith equations are solved. For transpiration the coupling with the soil is made via the subsoil or root zone soil moisture content whereas for evaporation the coupling is made via the soil moisture content of the topsoil. Interception is the process where rainfall is intercepted by the leaves and evaporates directly from the leaves using energy that is not available for transpiration.***  
 
