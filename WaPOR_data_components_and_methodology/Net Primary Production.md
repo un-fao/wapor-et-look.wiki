@@ -2,13 +2,13 @@ Net Primary Production (NPP) is a fundamental characteristic of an ecosystem, ex
 
 ![NPP_fluxes.jpg](https://bitbucket.org/repo/LbaLA5k/images/2754965515-NPP_fluxes.jpg)  
 
-***Figure x: The component fluxes and processes in ecosystem productivity. GPP: Gross Primary Production, NPP: Net Primary Production, NEP: Net Ecosystem Production, NBP: Net Biome Production (Valentini, 2003)***  
+***Figure 1: The component fluxes and processes in ecosystem productivity. GPP: Gross Primary Production, NPP: Net Primary Production, NEP: Net Ecosystem Production, NBP: Net Biome Production (Valentini, 2003)***  
 
 ### WaPOR data component  
 
 The Net Primary Production component (NPP) is produced using the same processing chain at all resolution levels. The data are delivered on a dekadal basis at all levels, where pixel values represent the average daily net primary production for that specific dekad in gC/m<sup>2</sup>/day. In some cases, such as for agricultural purposes, it is more appropriate to measure Dry Matter Production (DMP, in kgDM/ha/day). NPP can be converted to DMP using a constant scaling factor of 0.45 gC/gDM (Ajtay et al., 1979). Therefore 1 gC/m<sup>2</sup>/day (NPP) = 22.222 kgDM/ha/day (DMP). Typical values for NPP within the region vary between 0 and 5.4 gC/m<sup>2</sup>/day (NPP), or 0 to 120 kgDM/ha/day (DMP), although higher values can occur (theoretically up to 320 kgDM/ha/day).  
 
-***Table x:  Overview of NPP data component  
+
 
 |Data component	| Unit | Range | Use | Temporal resolution|
 |--|--|--|--|--|
@@ -22,7 +22,7 @@ NPP is derived from satellite imagery, land cover information and meteorological
 
 The method to compute Net Primary Production is based on Monteith (1972), which describes ecosystem productivity in response to solar radiation. The full equation as adopted in WaPOR is expressed in below equation. In the following sections, several factors of this equation are further elaborated upon.  
 
-![NPP1.png](https://bitbucket.org/repo/LbaLA5k/images/1553960584-NPP1.png)  
+
 
 $$ NPP = S_{c} \cdot R_{S} \cdot \epsilon_{p} fAPAR \cdot SM \cdot \epsilon_{LUE} \cdot \epsilon_{T} \cdot \epsilon_{CO2} \cdot \epsilon_{AR} [\cdot \epsilon_{RES}]$$
 
@@ -49,16 +49,14 @@ The factor &epsilon;<sub>RES</sub> (residual) is added in the equation x to emph
 
 Given the simple elaboration of the epsilons, equation x can be rewritten as follows:  
  
-![NPP2a.png](https://bitbucket.org/repo/LbaLA5k/images/40116532-NPP2a.png) 
 
+ $$ NPP = Sc.Rs.\ \varepsilon_p.fAPAR.SM.\ \varepsilon_{LUE}.\ \varepsilon_T.\ \varepsilon_{CO2}.\ \varepsilon_{AR} = fAPAR.SM.\ \varepsilon_{LUE}\ .Sc.Rs.(T,CO2) $$
 
-![NPP2b.png](https://bitbucket.org/repo/LbaLA5k/images/2478088145-NPP2b.png)  
-
+$$= fAPAR.SM.\ \varepsilon_{LUE}\ .NPPmax $$
 Where:  
-![NPP3.png](https://bitbucket.org/repo/LbaLA5k/images/2120318586-NPP3.png)  
 
-![NPP4.png](https://bitbucket.org/repo/LbaLA5k/images/1236750290-NPP4.png)  
-
+$$ \varepsilon(T,{\rm CO}_2)=\varepsilon_p\varepsilon_T\varepsilon_{CO2}\varepsilon_{AR}$$
+$${\rm NPP}_{max}=ScR_s\varepsilon(T,{\rm CO}_2)$$
 
 This formulation better highlights the fact that, within the limits of the described model, NPP is only determined by six basic factors: fAPAR, soil moisture stress, radiation, temperature, land cover specific light use efficiency and CO<sub>2</sub>. Note that NPP<sub>max</sub> (Equation x4) represents the maximum obtainable NPP, for the (virtual) cases where fAPAR would be equal to one. At the same time, the above equations provide a practical method to bypass the differences in temporal (and spatial) resolution between the inputs. The meteorological inputs (R<sub>s</sub>, T<sub>min</sub>, T<sub>max</sub>) are provided on a daily basis, fAPAR and SM are derived from the dekadal data components and the final NPP product has a dekadal frequency. More details on the radiation data component, fAPAR and soil moisture stress can be found in the relevant sections of the WaPOR documentation.  
 
@@ -66,7 +64,7 @@ This formulation better highlights the fact that, within the limits of the descr
 NPP is computed using a combination of daily [weather data (Tmin/Tmax)](Meteorological%20Data) and [Solar radiation](../Intermediate_Data_Components/SolarRadiati, dekadal [fAPAR](Photosynthetically%20Active%20Radiation) and [soil moisture](../WaPOR_data_components_and_methodology/ stress data and land cover information. The procedure according to Eerens et al. (2004) has been adopted, which is also visually illustrated in Figure x. First, using Equation * and based on the daily meteo data R<sub>s</sub>, T<sub>min</sub>, T<sub>max</sub>, and the yearly fixed value of the CO<sub>2</sub> level, NPP<sub>max</sub> is calculated on a daily basis (NPP<sub>max,1</sub>. At the end of every dekad, a new data layer (NPP<sub>max,10</sub> is computed with the mean of the daily NPP<sub>max,1</sub> scenes. Next, NPP<sub>max,10</sub>, fAPAR, the land use efficiency and SM are simply multiplied to retrieve the final dekadal NPP output (Equation *).  
 
 ![NPP_flowchart.png](https://bitbucket.org/repo/LbaLA5k/images/4099041716-NPP_flowchart.png)  
-***Figure x: Detailed process flow of NPP. Daily NPPmax is estimated based on meteorological data.  At the end of each dekad, a mean value composite of these NPPmax images is calculated. The final NPP10 product is retrieved by the simple multiplication of the mean value composite NPPmax  with the fAPAR, soil moisture stress and the land cover dependent light use efficiency.***  
+***Figure 2: Detailed process flow of NPP. Daily NPPmax is estimated based on meteorological data.  At the end of each dekad, a mean value composite of these NPPmax images is calculated. The final NPP10 product is retrieved by the simple multiplication of the mean value composite NPPmax  with the fAPAR, soil moisture stress and the land cover dependent light use efficiency.***  
 
 #### Challenges  
 

@@ -4,7 +4,7 @@ fAPAR is defined as the fraction of photosynthetically active radiation (400-700
 
 fAPAR is produced at both levels with a dekadal temporal resolution. It is not published through WaPOR, but is input to various data components, e.g. [NPP](Net%20Primary%20Production), [E, T](Actual%20Evapotranspiration%20and%20Interception) and [soil moisture](Relative%20Root%20Zone%20Soil%20Moisture).   
 
-***Table 7:  Overview of the intermediate data component fAPAR***  
+
 
 | Data component | Unit | Range | Use                                          | Temporal resolution |
 |----------------|------|-------|----------------------------------------------|---------------------|

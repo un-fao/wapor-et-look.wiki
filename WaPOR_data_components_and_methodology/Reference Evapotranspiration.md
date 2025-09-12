@@ -4,7 +4,7 @@ Reference evapotranspiration (RET) is defined as the evapotranspiration from a h
 
 The reference evapotranspiration data component (RET) is produced at a spatial resolution of 20 km. The data are produced on a daily basis and pixel values represent the daily Reference ET<sub>24</sub> in mm/day. The highest reference evapotranspiration values can be found in the Sahara desert and on the southern part of the Arabian Peninsula where RET values can reach 16 mm/day. Here, temperature and incoming solar radiation are high as it is close to the equator and the relative humidity is low. This creates potential for high evapotranspiration, though little water is actually available to fill this potential. The equatorial rain forests have a lower reference evapotranspiration compared to the desert area as the relative humidity is high, suppressing the potential for evapotranspiration. In this area, the RET ranges from 1 to 5 mm/day.
 
-***Table X: Overview of RET data component***
+
 
 |Data component|Unit|Range|Use|Temporal resolution|
 |--|--|--|--|--|
@@ -13,9 +13,8 @@ The reference evapotranspiration data component (RET) is produced at a spatial r
 ### Methodology
 Reference evapotranspiration is calculated in a similar way as evaporation and transpiration, applying the Penman-Monteith equation. The main differences are that for calculating RET some of the variables are predefined (i.e. crop height, bulk surface resistance and albedo) and E and T are not calculated separately. The theoretical background behind the Penman-Monteith equation is given in the evapotranspiration methodology description.  
 
-![RET1.png](https://bitbucket.org/repo/LbaLA5k/images/3451846447-RET1.png)  
 
-$$ \lambda ET = \frac{\Delta \cdot (R_{n} - G) + \rho_{a} \cdot c_{p} \cdot \frac{e_{s} - e_{a}}{r_{a}}}{\Delta + \gamma \cdot (1 + \frac{r_{s}}{r_{a}})} $$
+$$ \lambda ET=\frac{\mathrm{\Delta}(R_n-G)+\rho_ac_p\frac{{(e}_s-e_a)}{r_a}}{\mathrm{\Delta}+\gamma(1+\frac{r_s}{r_a})} $$
 
 where:  
 &lambda;    = latent heat of evaporation [J kg<sup>-1</sup>]  
@@ -34,7 +33,7 @@ The soil heat flux G is considered to be net 0 for the whole day.
 
 The aerodynamic equation for the reference crop is parametrized taking into account the crop height of 0.12m,   
 
-![RET2.png](https://bitbucket.org/repo/LbaLA5k/images/2336882715-RET2.png)  
+
 
 $$r_{a} = \frac{208}{u_{obs}}$$
 
@@ -45,7 +44,6 @@ r<sub>s</sub>    = bulk surface resistance [s m<sup>-1</sup>]
 The resistance to vapour flow from the transpiring reference crop is set to 70 sm<sup>-1</sup>. &Delta;, &gamma; and &rho;<sub>a</sub> are a function of air temperature and elevation.  
 
 [The net radiation R<sub>n</sub>](Actual%20Evapotranspiration%20and%20Interception#markdown-header-net-radiation),  is solved using the radiation balance:  
-![RET3.png](https://bitbucket.org/repo/LbaLA5k/images/4107721620-RET3.png)  
 
 $$R_{n} = (1-\alpha_{0}) \cdot R_{s} - L^{*} - I$$
 

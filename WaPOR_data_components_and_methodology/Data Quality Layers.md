@@ -9,8 +9,6 @@ WaPOR provides quality layers for the [NDVI](Normalized%20Difference%20Vegetatio
  
 The NDVI quality layer not only represents the quality for the NDVI, but also for [Evapotranspiration](Actual%20Evapotranspiration%20and%20Interception), [fAPAR](Photosynthetically%20Active%20Radiation) and [NPP](Net%20Primary%20Production) as these are calculated using the NDVI composites as input. LST is used to produce the decadal soil moisture stress data composites and thus has impact on the quality of evapotranspiration and biomass outputs.  
 
-***Table 1:  Overview of NDVI intermediate data component and complementary quality layer***  
-
 |Data component	|Unit	|Range	|Use	|Temporal resolution|
 |--|--|--|--|--|
 |NDVI Quality layer|Dekads ||Indicates quality of NDVI composite for a specific dekad|dekadal|

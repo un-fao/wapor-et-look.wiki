@@ -2,8 +2,6 @@ Rainfall estimates are used as follows:
 - Delivery of [L1 PCP](Precipitation%20(output)), and  
 - Input for estimating [Interception](Actual%20Evapotranspiration%20and%20Interception) at all levels.  
 
-***Table 11:  Overview of the precipitation data component***  
-
 |Data component	|Unit	|Range	    |Use	                                                    |Temporal resolution|
 |--             |--     |--         |--                                                         |--                 |
 |PCP	        |mm	    |0 - 100	|WaPOR data component and input to estimate interception	|Daily              |

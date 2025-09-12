@@ -4,7 +4,6 @@ Albedo from the land surface is the ratio of the radiant flux over the shortwave
 
 Albedo is produced at both levels with a dekadal temporal resolution. They are not published through WaPOR, but are used as input for the calculation of [E and T](Actual%20Evapotranspiration%20and%20Interception). Surface albedo varies in space and time as a result of processes such as changes in solar position, snowfall and changes in vegetation cover. A typical range for albedo of land areas is 0.1 to 0.4  
 
-***Table 6:  Overview of the intermediate data component albedo***   
 
  | Data component | Unit | Range | Use                              | Temporal resolution |
 |---------------- |------|-------|----------------------------------|---------------------|

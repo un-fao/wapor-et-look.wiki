@@ -10,7 +10,7 @@ Air temperature, humidity and wind speed are produced for all levels. These inte
 
 These intermediate data components are not published through WaPOR.  
 
-***Table 14:  Overview of intermediate data components related to weather***  
+
 
 |Data component	                                |Unit	        |Range	    |Use	                                                                                                    |Temporal resolution|
 |--                                             |--             |--         |--                                                                                                         |--                 |

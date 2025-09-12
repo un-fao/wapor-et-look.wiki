@@ -13,7 +13,6 @@ Transmissivity is derived from MSG shortwave radiation (or GEOS-5) by also compu
 
 The transmissivity is used as a proxy to distinguish between direct and diffuse radiation. At high transmissivity values most of the solar radiation is attributed to direct radiation and the effects of the aspect and slope of the terrain are much more visible. At lower transmissivity values a larger percentage of the solar radiation is considered diffuse. Diffuse solar radiation is estimated by ignoring the aspect and slope of the underlying terrain. 
 
-***Table 12:  Overview of Solar Radiation data component***
 
 |Data component	    |Unit	                        |Range	|Use	    |Temporal resolution|
 |--                 |--                             |--     |--         |--                 |

@@ -16,9 +16,11 @@ The [ESA WorldCover 2021 product](https://worldcover2021.esa.int/) (Zanaga et al
 | Bare/sparse vegetation   | 100                                | 0.1                         | 3         | 1.42            |
 | Snow and ice             | 100                                | 0.1                         | 1         | 0               |
 | Permanent water bodies   | 100                                | 0.1                         | 2         | 0               |
-| Herbaceous wetland       | 150                                | 2                           | 1         | 1.43            |
+| Herbaceous wetland       | 150                                | 2                           | 1         | 1.43/2.70 *            |
 | Mangrove                 | 150                                | 2                           | 1         | 1.43            |
 | Moss and lichen          | 180                                | 0.3                         | 1         | 1.43            |
+
+\* The LUE of cropland is applied to herbaceous wetland in Level 3 areas to correct misclassified cropland. In these areas, some cropland has been incorrectly classified as herbaceous wetland, leading to inaccurate results. Note that this result in inconsistency between the different levels.
 
 ### Challenges  
 ESA WorldCover is not (yet) operational (no updates). 

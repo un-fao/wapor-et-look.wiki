@@ -105,7 +105,7 @@ Table 3 provides an overview of the intermediate data components, the source and
 
 
 
-***Table 4 [Static layers](Statics) required to calculate the WaPOR data components***  
+***Table 4: S[Static layers](Statics) required to calculate the WaPOR data components***  
 
 | Term     | Static layer                     |
 |----------|----------------------------------|
@@ -120,7 +120,7 @@ Table 3 provides an overview of the intermediate data components, the source and
 ## Code repository  
 The code repository contains the core physical functions used to calculate evapotranspiration (ETLook) and NPP related outputs. This repository was written by Henk Pelgrum (eLEAF) and Rutger Kassies (eLEAF). The NPP related methodology was developed by VITO  
 
-Table 5 Overview of the modules in the repository and their functionality 
+***Table 5: Overview of the modules in the repository and their functionality***
  
 | Module              | Content  | Required input modules |  
 |---------------------|--------- | ---------------------- |  

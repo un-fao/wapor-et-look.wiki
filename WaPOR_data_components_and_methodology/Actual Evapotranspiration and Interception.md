@@ -3,7 +3,7 @@ Evapotranspiration is the sum of the soil evaporation (E), canopy transpiration 
 ## WaPOR data components  
 The [evapotranspiration](../WaPOR_data_components_and_methodology/AETI)   data components (E, T, I) are produced using the same processing chain at all resolution levels. The data are delivered at a dekadal basis at all levels where pixel values represent the average daily E, T, I and ETIa values  for that specific dekad in mm/day. The WaPOR database also provides monthly and annual sums.  
 
-***Table x: Overview of E, T, I and ETIa data components***  
+
 
 |Data component|Unit|Range|Use|Temporal resolution|
 |--|--|--|--|--|
@@ -21,9 +21,8 @@ The Penman-Monteith equation (Monteith, 1965) predicts the rate of total evapora
 
 The Penman-Monteith equation is also known as the combination-equation because it combines two fundamental approaches to estimate evaporation (Allen et al., 2005). These are the surface energy balance equation and the aerodynamic equation. The Penman-Monteith equation is expressed as:  
 
-![AET1.png](https://bitbucket.org/repo/LbaLA5k/images/3088941003-AET1.png)  
 
-$$ \lambda ET = \frac{\Delta \cdot (R_{n} - G) + \rho_{a} \cdot c_{p} \cdot \frac{e_{s} - e_{a}}{r_{a}}}{\Delta + \gamma \cdot (1 + \frac{r_{s}}{r_{a}})} $$
+$$ \lambda ET=\frac{\mathrm{\Delta}(R_n-G)+\rho_ac_p\frac{{(e}_s-e_a)}{r_a}}{\mathrm{\Delta}+\gamma(1+\frac{r_s}{r_a})} $$
 
 
 where:  
@@ -43,15 +42,13 @@ r<sub>s</sub>    = bulk surface resistance [s m<sup>-1</sup>]
 
 The ETLook model solves two versions of the P-M equation: one for the soil evaporation (E) and one for the canopy transpiration (T):  
 
-![AET2.png](https://bitbucket.org/repo/LbaLA5k/images/1086718260-AET2.png)  
 
-$$ \lambda E = \frac{\Delta \cdot (R_{n, soil} - G) + \rho_{a} \cdot c_{p} \cdot \frac{e_{s} - e_{a}}{r_{a, soil}}}{\Delta + \gamma \cdot (1 + \frac{r_{s, soil}}{r_{a, soil}})} $$
+$$ \lambda E=\frac{\mathrm{\Delta}(R_{n,\ soil}-G)+\rho_ac_p\frac{{(e}_s-e_a)}{r_{a,soil}}}{\mathrm{\Delta}+\gamma(1+\frac{r_{s,\ soil}}{r_{a,soil}})} $$
 
 and  
 
-![AET3.png](https://bitbucket.org/repo/LbaLA5k/images/2965100079-AET3.png)  
 
-$$ \lambda T = \frac{\Delta \cdot (R_{n, canopy} - G) + \rho_{a} \cdot c_{p} \cdot \frac{e_{s} - e_{a}}{r_{a, canopy}}}{\Delta + \gamma \cdot (1 + \frac{r_{s, canopy}}{r_{a, canopy}})} $$
+$$ \lambda T=\frac{\mathrm{\Delta}(R_{n,canopy})+\rho_ac_p\frac{{(e}_s-e_a)}{r_{a,canopy}}}{\mathrm{\Delta}+\gamma(1+\frac{r_{s,\ canopy}}{r_{a,canopy}})} $$
 
 The two equations differ with respect to the net available radiation (R<sub>n,soil</sub> and R<sub>n,canopy</sub>) as well as the aerodynamic and surface resistance (r<sub>a,soil</sub>, r<sub>s,soil</sub> and  r<sub>a,canopy</sub>,r<sub>s, canopy</sub>). Furthermore, the soil heat flux (G) is not taken into account for transpiration.  
 
@@ -59,14 +56,13 @@ The Net Radiation and the Aerodynamic and Surface Resistance are discussed in mo
 
 The main concepts of the ETLook model are illustrated in the schematic representation below.  
 
-![ETlookScheme_new.png](https://bitbucket.org/repo/Lbe5nML/images/3626906129-ETlookScheme_new.png)  
+![alt text](ETlookScheme_new.png)
 
-***Figure x: Schematic diagram illustrating the main concepts of the ETLook model, where two parallel Penman-Monteith equations are solved. For transpiration the coupling with the soil is made via the subsoil or root zone soil moisture content whereas for evaporation the coupling is made via the soil moisture content of the topsoil. Interception is the process where rainfall is intercepted by the leaves and evaporates directly from the leaves using energy that is not available for transpiration.***  
+***Figure 1: Schematic diagram illustrating the main concepts of the ETLook model, where two parallel Penman-Monteith equations are solved. For transpiration the coupling with the soil is made via the subsoil or root zone soil moisture content whereas for evaporation the coupling is made via the soil moisture content of the topsoil. Interception is the process where rainfall is intercepted by the leaves and evaporates directly from the leaves using energy that is not available for transpiration.***  
 
 #### Net radiation   
 The [net radiation R<sub>n</sub>](Solar%20Radiation) represents the available energy at the earth’s surface, which can be described by the radiation balance:  
 
-![AET4.png](https://bitbucket.org/repo/LbaLA5k/images/2537088976-AET4.png)
 
 $$ R_{n} = (1 - \alpha_{0}) \cdot R_{S} - L^{*} - I $$
 
@@ -74,11 +70,11 @@ where &alpha;<sub>0</sub> is the surface albedo [-], R<sub>s</sub> is incoming [
 
 The net radiation is derived differently for the soil and canopy. Leaf area index I<sub>lai</sub>, a measure of canopy density, is used to separate the net radiation into soil net radiation and canopy net radiation. An increase in leaf area index results in an exponential decrease in the fraction of the radiation available for the soil as more is captured by the canopy. The division is calculated using Beer’s law (which describes the attenuation of light through a material), leading to the following descriptions of soil and canopy net radiation:  
 
-![AET5.png](https://bitbucket.org/repo/LbaLA5k/images/3043168425-AET5.png) 
+
 
 $$ R_{n, soil} = R_{n} \cdot {\rm e}^{-a \cdot I_{LAI}} $$
 
-![AET6.png](https://bitbucket.org/repo/LbaLA5k/images/1869230022-AET6.png)  
+
 
 $$ R_{n, canopy} = R_{n} \cdot (1 - {\rm e}^{-a \cdot I_{LAI}}) $$
 
@@ -86,32 +82,23 @@ where a is the light extinction factor for net radiation [-].
 
 The leaf area index (LAI) I<sub>lai</sub> [m<sup>2</sup>m<sup>-2</sup>] describes the amount of green leaf area per unit of soil area. A leaf area index equal to zero indicates that there is no vegetation present, a leaf area index larger than zero indicates the presence of green leaves. The [NDVI](Normalized%20Difference%20Vegetation%20Index) I<sub>ndvi</sub> [-] is used to derive\ I<sub>lai</sub>.  This is done in two steps. First, NDVI is used to calculate vegetation cover c<sub>veg</sub>, which is subsequently converted into leaf area index. The two equations below describe this conversion for a specific range of the NDVI value.  
 
-![AET7c.png](https://bitbucket.org/repo/LbaLA5k/images/4265354450-AET7c.png)
 
 $$
-c_{veg} = 
-\left\{ 
-  \begin{array}{ c l }
-    0 & \quad I_{NDVI} \le 0.125 \\
-    1 - (\frac{nd_{max} - I_{NDVI}}{nd_{max} - 0.125})^{0.7} & \quad 0.125 < I_{NDVI} < nd_{max} \\ 
-    1 & \quad I_{NDVI} \ge nd_{max} \\ 
-  \end{array}
-\right.
+\begin{matrix}c_{veg}=0&I_{ndvi}\le0.125\\c_{veg}=1-\ \left(\frac{nd_{max}-I_{ndvi}}{ nd_{max}-0.125}\right)^{0.7}&0.125{<I}_{ndvi}< nd_{max}\\c_{veg}=1&I_{ndvi}\geq nd_{max}\\\end{matrix}
 $$
 
 The constant $nd_{max}$ is set at 0.91 for L1 300m data, and at 0.85 for L2 100m and L3 20m data. 
 
 The second step is the conversion from vegetation cover to leaf area index I<sub>lai</sub> according to the following relationships:   
 
-![AET7b.png](https://bitbucket.org/repo/LbaLA5k/images/3488486496-AET7b.png)
 
 $$
 I_{LAI} = 
 \left\{ 
   \begin{array}{ c l }
-    0 & \quad I_{NDVI} \le 0.125 \\
+    I_{LAI} = 0 & \quad I_{NDVI} \le 0.125 \\
     \frac{ln(-(c_{veg} - 1))}{-0.45} & \quad 0.125 < I_{NDVI} \le 0.795 \\ 
-    7.63 & \quad I_{NDVI} > 0.795 \\ 
+    I_{LAI} =7.63 & \quad I_{NDVI} > 0.795 \\ 
   \end{array}
 \right.
 $$
@@ -120,13 +107,10 @@ This relationship has been derived using a large number of LAI functions compile
 
 Interception is the process where rainfall is intercepted by the leaves. This evaporates directly from the leaves and requires energy that is not available for transpiration. Interception I  [mm day<sup>-1</sup>] is a function of the vegetation cover, LAI and precipitation (P), expressed as (Hoyningen-Hüne, 1983, Braden, 1985):  
 
-![AET8.png](https://bitbucket.org/repo/LbaLA5k/images/3944270747-AET8.png)  
 
 $$ I_{mm} = 0.2 \cdot I_{LAI} \cdot (1 - \frac{1}{1 + \frac{c_{veg} \cdot P}{0.2 \cdot I_{LAI}}}) $$
 
 Interception is relatively high with a small amount of precipitation, with the fraction intercepted decreasing quickly as precipitation increases. The maximum interception is determined by the LAI. The energy I needed to evaporate I_{mm} is calculated as follows:  
-
-![AET9.png](https://bitbucket.org/repo/LbaLA5k/images/2738986216-AET9.png)  
 
 $$ I = I_{mm} \cdot \frac{\lambda}{86400} $$
 
@@ -141,7 +125,7 @@ As indicated above, the total evapotranspiration is obtained by summing the soil
 
 The soil heat flux G is required to calculate evaporation from the soil surface. It is calculated according to FAO report no 56 (Allen et al., 1998). For northern latitudes, the maximum value for G is recorded in May. For southern latitudes this occurs in November. For northern latitudes it is calculated with the equation below. -&pi;/4 is replaced by 3&pi;/4 for southern latitudes.  
 
-![AET10.png](https://bitbucket.org/repo/LbaLA5k/images/1959131331-AET10.png)  
+
 
 $$ G = \frac{\sqrt{2} \cdot A_{t, year} \cdot k \cdot sin(\frac{2 \cdot \pi \cdot J}{p} - \frac{\pi}{4})}{z_{d}} \cdot {\rm e}^{-a \cdot I_{LAI}} $$
 
@@ -161,13 +145,13 @@ The surface resistances in the Penman-Monteith equations describe the influence 
 
 The soil resistance r<sub>s,soil</sub> is modelled using the minimal soil resistance r<sub>soil,min</sub> and relative soil moisture content S<sub>e</sub> by means of a constant power function (Camillo and Gurney, 1986; Clapp and Hornberger, 1978; Dolman, 1993; Wallace et al., 1986):  
 
-![AET11a2.png](https://bitbucket.org/repo/LbaLA5k/images/2921439741-AET11a2.png)
+
 
 $$ r_{s, soil} = r_{soil, min} \cdot S_{e}^{-1.5} $$
 
 The canopy resistance is a function of the leaf area index, minimum stomatal resistance r<sub>canopy,min</sub> and a number of reduction factors (Jarvis, 1976; Stewart, 1988).  The Jarvis-Stewart parameterization describes the joint response of soil moisture and LAI on transpiration considering meteorological conditions (solar radiation, temperature and relative humidity &phi;):  
 
-![AET11.png](https://bitbucket.org/repo/LbaLA5k/images/2852979083-AET11.png)  
+
 
 $$ r_{s, canopy} = \frac{r_{canopy, min}}{I_{LAI, eff}} \cdot \frac{1}{S{t} \cdot S{v} \cdot S{r} \cdot S{m}} $$
 
@@ -181,18 +165,16 @@ S<sub>m</sub>		    = soil moisture stress originating from a lack of soil moistu
 
 The minimum stomatal resistance r<sub>canopy,min</sub> can have different values for different types of vegetation. This is derived from land cover information. The canopy resistance equation is based on a single leaf layer, therefore effective leaf area index has to be calculated as follows (Mehrez et al.,  1992; Allen et al., 2006a):  
 
-![AET12.png](https://bitbucket.org/repo/LbaLA5k/images/2007807276-AET12.png) 
+
 
 $$ I_{LAI, eff} = \frac{I_{LAI}}{0.3 \cdot I_{LAI} + 1.2} $$
 
 #### Aerodynamic resistance (r<sub>a</sub>)  
 The aerodynamic resistance determines the transfer of heat and water vapour from the evaporating surface into the air above the canopy. The aerodynamic resistance has to be calculated for both neutral and non-neutral conditions. Neutral conditions exist when turbulence is created by shear stress (wind) only. Buoyancy (thermal rise of air) causes unstable non-neutral conditions. Under neutral conditions the aerodynamic resistance for soil (r<sub>a,soil</sub>) and canopy (r<sub>a,canopy</sub>) can be computed (Allen et al., 1998; Choudhury et al., 1986; Holtslag, 1984) with:  
 
-![AET13.png](https://bitbucket.org/repo/LbaLA5k/images/687506603-AET13.png) 
 
 $$ r_{a, soil} = \frac{ln(\frac{z_{obs}}{z_{0, soil}}) \cdot ln(\frac{z_{obs}}{0.1 \cdot z_{0,soil}})}{k^{2} \cdot u_{obs}} $$
 
-![AET14.png](https://bitbucket.org/repo/LbaLA5k/images/6016830-AET14.png)  
 
 $$ r_{a, soil} = \frac{ln(\frac{z_{obs}-d}{z_{0, canopy}}) \cdot ln(\frac{z_{obs}-d}{0.1 \cdot z_{0,canopy}})}{k^{2} \cdot u_{obs}} $$
 
@@ -208,24 +190,24 @@ The soil and canopy surface roughness are derived from land cover and NDVI. Land
 
 Under non-neutral conditions also the turbulence generated by buoyancy should be included. The Monin-Obukhov similarity theory (Monin and Obukhov, 1954) is used to describe the effect of buoyancy on the turbulence by means of stability corrections:  
 
-![AET15.png](https://bitbucket.org/repo/LbaLA5k/images/4113376989-AET15.png)  
+
 
 $$ r_{a,soil} = \frac{ln(\frac{z_{obs}-d}{0.1 \cdot z_{0,soil}}) - \psi_{h,obs}}{k \cdot u_{*}} $$
 
-![AET16.png](https://bitbucket.org/repo/LbaLA5k/images/2831424852-AET16.png)  
+
 
 $$ r_{a,canopy} = \frac{ln(\frac{z_{obs}-d}{0.1 \cdot z_{0,m}}) - \psi_{h,obs}}{k \cdot u_{*}} $$
 
 
 Where &psi;<sub>h,obs</sub> is the stability correction for heat which is a function of z<sub>obs</sub>, d and L, the Monin-Obukhov length defined as:  
 
-![AET17.png](https://bitbucket.org/repo/LbaLA5k/images/3255021724-AET17.png)  
 
-$$ L = \frac{\rho \cdot c_{p} \cdot u_{*}^{3} \cdot T_{a}}{k \cdot g \cdot H} $$
 
-Where:  
+$$ L = \frac{-\rho \cdot c_{p} \cdot u_{*}^{3} \cdot T_{a}}{k \cdot g \cdot H} $$
+
+Where:   
 T<sub>a</sub> = air temperature [K]  
-u<&star;>*</sub> = friction velocity [m s<sup>-1</sup>]  
+u<sub>*</sub> = friction velocity [m s<sup>-1</sup>]  
 H  = sensible heat flux (see text below)  
 
 The Monin-Obukhov length can be thought of as the height in the boundary layer at which the contribution of shear stress to turbulence is equal to the contribution of buoyancy to turbulence.   
@@ -235,7 +217,6 @@ Both the aerodynamic resistance under non-neutral conditions and the sensible he
 #### ET conversion to mm  
 When the aerodynamic resistances are solved, evaporation and transpiration can be calculated. At this stage of the calculations they are still expressed as the available energy for evaporation and transpiration [W m<sup>-2</sup>], hence the notation: &lambda;ET, &lambda;E, &lambda;T in the P-M equation. These are then converted to mm:  
 
-![AET18.png](https://bitbucket.org/repo/LbaLA5k/images/3168967511-AET18.png)  
 
 $$ E = \lambda E \cdot \frac{t_{day}}{\lambda} = \lambda E \cdot \frac{864000}{2453780} \approx 0.035 \cdot \lambda E $$
 
@@ -244,7 +225,6 @@ Where t<sub>day</sub> is the number of seconds in a day (86,400) and &lambda; is
 
 A similar equation can be used for &lambda;ET, &lambda;T. The equation for &lambda; is as follows:  
 
-![AET19.png](https://bitbucket.org/repo/LbaLA5k/images/1683735405-AET19.png)  
 
 $$ \lambda = \lambda_{0} + c \cdot T $$
 

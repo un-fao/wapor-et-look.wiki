@@ -2,7 +2,6 @@ Daily total [precipitation](Precipitation%20(input)) (in mm) is provided using [
 
 The daily precipitation data has a resolution of approximately 5km (0.05°).  It is delivered as a L1 data component but is also used as input to the E, T and I data components at level 2 and 3.  
 
-***Table x: Overview of Precipitation data component***  
 
 |Data component	|Unit	|Range	|Use	|Temporal resolution|
 |--|--|--|--|--|

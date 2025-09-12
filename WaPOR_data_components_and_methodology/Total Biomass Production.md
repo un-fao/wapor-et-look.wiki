@@ -6,7 +6,6 @@ The Total Biomass Production (TBP) represents the total biomass production in a 
 
 TBP is a good indicator for crop yield forecasting/estimation because it integrates three important aspects: the current vegetation status (via [fAPAR](Photosynthetically%20Active%20Radiation), which is included in NPP computation), the meteorological influences (also via NPP) and the ‘history’. TBP, expressed in kgDM/ha, typically ranges between 0 and 45 on a daily basis, although higher values are possible. As the TBP is an integration of the biomass production over time, its accuracy is closely related to the accuracy of the NPP.  
 
-***Table x: Overview of TBP data component***  
 
 |Data component	|Unit	|Range	    |Use	|Temporal resolution|
 |--|--|--|--|--|
@@ -21,7 +20,6 @@ TBP is then calculated as the sum of NPP, converted  into DMP units (kgDM/ha).
 
 The equation to compute the seasonal TBP for a given pixel thus becomes:  
 
-![TBP1.png](https://bitbucket.org/repo/LbaLA5k/images/1829155656-TBP1.png)  
 
 $$ TBP_{s} = \sum_{i=SOS}^{EOS} N_{d, i} \cdot DMP_{i} $$
 

@@ -5,7 +5,6 @@ The net biomass water productivity (NBWP) expresses the quantity of output ([abo
 ### WaPOR data component  
 Gross biomass water productivity is calculated and made available through WaPOR on seasonal basis at level 2 and level 3.  
 
-***Table x: Overview of Biomass Water productivity data components***  
 
 |Data component	|Unit	|Range	|Use	|Temporal resolution|
 |--|--|--|--|--|
@@ -16,7 +15,6 @@ Gross biomass water productivity is calculated and made available through WaPOR 
 
 The calculation of gross biomass water productivity is as follows:  
 
-![WP1.png](https://bitbucket.org/repo/LbaLA5k/images/3879207766-WP1.png)  
 
 $$ GBWP = \frac{TBP}{E+T+I} $$ 
 
@@ -26,7 +24,6 @@ Calculating GBWP requires input from above ground biomass production, evaporatio
 
 The calculation of net biomass water productivity is as follows:  
 
-![WP2.png](https://bitbucket.org/repo/LbaLA5k/images/1333616109-WP2.png)  
 
 $$ NBWP = \frac{TBP}{T} $$
 

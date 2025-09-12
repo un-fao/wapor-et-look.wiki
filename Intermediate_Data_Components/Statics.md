@@ -6,7 +6,7 @@ Topography is an important land surface characteristic. Elevation, slope and asp
   
 The [Copernicus DEM](.CopernicusDEM) is used to generate information on surface characteristics required for the algorithms. Elevation is an input to calculate the [air temperature](Meteorological%20Data) and [solar radiation](Solar%20Radiation) parameters. The latter also uses slope and aspect to calculate local levels of solar radiation.  
 
-***Table 13:  Overview of the intermediate data components related to elevation***  
+
 
 |Data component	        |Unit	|Range	|Use	                                                                                                    |Temporal resolution|
 |--                     |--     |--     |--                                                                                                         |--                 |

@@ -6,7 +6,6 @@ Evaporation reduces as vegetation cover increases. Soils fully covered by vegeta
 Relative soil moisture content and soil moisture stress is produced at both levels at a dekadal temporal resolution. Soil moisture stress is an intermediate data components that is used as input to other data components and are not published through WaPOR. Relative soil moisture content is published as a beta product.  
 Soil moisture content varies strongly in time and place.  Within the WaPOR area of interest extremes occur in northern Africa and the Middle East where relative soil moisture content is very low throughout the year (with the exception of areas close to rivers) and the equatorial region which is characterised by high relative soil moisture content throughout the year. Other areas generally show more seasonal variation in soil moisture content. Pixel values of relative soil moisture content range between 0 and 1, where 0 is equal to the soil moisture content at wilting point and 1 is equal to the soil moisture content at field capacity. Soil moisture stress values also range between 0 and 1, where 0 means no stress and 1 maximum stress. 
 
-***Table 1: Overview of the (intermediate) data components related to Soil Moisture***  
 
 |Data component	| Unit |Range |	Use | Temporal resolution |  
 |--|--|--|--|--|
@@ -22,7 +21,7 @@ The triangle method is named after the shape of the scatter plot that emerges wh
 Incoming radiation increases LST. This increase depends on the vegetation cover (NDVI). The LST increase is highest when no vegetation is present and smallest when vegetation fully covers the land surface. Therefore, the difference between the cold and the warm edge is largest for bare soil and smallest for fully vegetated surfaces. In general, LST is lower when the soil moisture content and/or the vegetation cover are higher.  
 
 ![Scatter-plot-of-NDVI-versus-surface-radiant-temperature-for-an-NS001-image-over-Walnut.png](https://bitbucket.org/repo/LbaLA5k/images/4237075717-Scatter-plot-of-NDVI-versus-surface-radiant-temperature-for-an-NS001-image-over-Walnut.png)  
-***Figure 1: An example of a scatter plot of NDVI versus surface radiant temperature taken from Carlson (2007). The cold edge on the left side and the warm edge on the right side of the point cloud are clearly distinguishable. ***  
+***Figure 1: An example of a scatter plot of NDVI versus surface radiant temperature taken from Carlson (2007). The cold edge on the left side and the warm edge on the right side of the point cloud are clearly distinguishable.***  
 
 A drawback of this method is that it requires calibration by manual selection of references pixels for each thermal image. This introduces subjectivity through the selection process and makes it difficult to operationalize for a larger area. This problem was overcome by the method developed by Yang et al. (2015). The original triangle method was modified by introducing the effect of stomatal closure of vegetation under dry condition as a result of water stress (Moran et al., 1994). As a result, the temperature of the warm edge at a fully vegetated surface becomes higher than under wet conditions. This results in a trapezoid shape as depicted in Figure 2, taken from the improved trapezoid method  of Yang et al. (2015).  
 
@@ -33,17 +32,14 @@ The trapezoid, corners numbered A, B, C, D, are defined by the linear relationsh
 
 The relative soil moisture content of a specific location (e.g. point E) can be derived from its relative distance to the cold edge (a) and warm edge (b) using:  
 
-![SMC1.png](https://bitbucket.org/repo/LbaLA5k/images/3329678415-SMC1.png)  
 
 $$ S_{e} = \frac{b}{a+b} $$
 
 Where: 
 
-![SMC2.png](https://bitbucket.org/repo/LbaLA5k/images/1434170919-SMC2.png)  
 
 $$ a = LST - T_{min} $$
 
-![SMC3.png](https://bitbucket.org/repo/LbaLA5k/images/1323970091-SMC3.png)  
 
 $$ b = (1-F_{c}) \cdot (T_{s,max} - T_{c,max}) + T_{c,max} - LST $$
 
@@ -59,7 +55,6 @@ The method to calculate the aerodynamic resistance to heat transfer is based on 
 
 For these situations with free convection, an alternative method to calculate the aerodynamic resistance is used. Garrat (1992) explored the theoretical upper limit of the land surface temperature and proposes to calculate the air-surface temperature difference with an alternative relation when wind speeds are low and the friction velocity is no longer a physically meaningful quantity:  
 
-![SMC4.png](https://bitbucket.org/repo/LbaLA5k/images/3414049428-SMC4.png)  
 
 $$ \Delta\theta = 2.15 (\frac{H}{\rho \cdot c_{p}})^{2/3} \cdot (\frac{g \cdot z_{t}}{\theta})^{-1/3}$$
 
@@ -73,19 +68,16 @@ z<sub>t</sub> = temperature scaling surface length &theta; = potential temperatu
 
 The heat flux can be written as:  
 
-![SMC5.png](https://bitbucket.org/repo/LbaLA5k/images/1941760637-SMC5.png)  
 
 $$H = p \cdot c_{p} \cdot \frac{\Delta T}{r_{a,h}}$$
 
 When rearranged to solve for r<sub>a,h</sub>:  
 
-![SMC6.png](https://bitbucket.org/repo/LbaLA5k/images/195072543-SMC6.png)  
 
 $$r_{a,h} = \frac{p \cdot c_{p} \cdot \Delta T}{H}$$
 
 Assuming &Delta;T &approx; &Delta;&theta; and by inserting equation 15 from Garrat (1992), the r<sub>a,h</sub> for the case of free convection can be calculated (independently of wind or friction velocity):  
   
-![SMC7.png](https://bitbucket.org/repo/LbaLA5k/images/2477136169-SMC7.png)  
 
 $$r_{a,h} = \frac{1.00434}{\sqrt[3]{\frac{z_{t}}{\theta}} \cdot \sqrt[3]{\frac{H}{\rho \cdot c_{p}}}}$$
 
@@ -100,7 +92,6 @@ The relative soil moisture content is determined for both the top soil and the r
 By using the relative soil moisture content the model is able to separate between evaporation and transpiration. Some studies use the triangle/trapezoid method to calculate the evaporative fraction directly, but then it is not possible to make the distinction between transpiration and evaporation. Hence the need for the ETLook model.
 The relative soil moisture content determines the availability of water for evaporation and transpiration. Whether this is reduced due to a shortage can be calculated with a stress factor. This stress factor for transpiration (S<sub>m</sub>) can be derived using the following relationship as defined in American Society of Civil Engineers (ASCE, 1996):  
 
-![SMC8.png](https://bitbucket.org/repo/LbaLA5k/images/97413789-SMC8.png)  
 
 $$S_{m} = K_{sf} \cdot S_{e} - \frac{sin(2\pi S_{e})}{2\pi}$$
 
