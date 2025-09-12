@@ -12,7 +12,7 @@ Dekadal NDVI composites are produced and used internally as input for the comput
 
 ### Methodology  
 NDVI is based on the spectral reflectance of the red and near-infrared wavelengths. It is calculated as follows:  
-![NDVI1.png](https://bitbucket.org/repo/LbaLA5k/images/1570836358-NDVI1.png)  
+
 
 $$ NDVI = \frac{NIR - Red}{NIR + Red} $$
 
