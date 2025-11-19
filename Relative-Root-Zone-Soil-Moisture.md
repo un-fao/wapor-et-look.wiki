@@ -95,7 +95,7 @@ The relative soil moisture content determines the availability of water for evap
 
 $$S_{m} = K_{sf} \cdot S_{e} - \frac{sin(2\pi S_{e})}{2\pi}$$
 
-The tenacity factor K<sub>sf</sub> ranges from 1 for drought-sensitive plants to 3 for drought-insensitive (tenacious) plants. In version 2 a default value of 1.5 was chosen when no crop information is available but for version 3 a value of 2.0 is being tested. This will lead to an increase in transpiration at similar soil moisture content values.  
+The tenacity factor K<sub>sf</sub> ranges from 1 for drought-sensitive plants to 3 for drought-insensitive (tenacious) plants. In version 2 a default value of 1.5 was chosen when no crop information is available. In version 3 a tenacity factor of 2.0 was used, which will lead to an increase in transpiration at similar soil moisture content values.  
 
 This soil moisture stress factor, ranging between 1 and 0, is used as input for the E and T to reduce evapotranspiration.  
 
