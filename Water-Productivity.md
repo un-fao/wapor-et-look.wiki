@@ -16,7 +16,9 @@ Gross biomass water productivity is calculated and made available through WaPOR 
 The calculation of gross biomass water productivity is as follows:  
 
 
-$$ GBWP = \frac{TBP}{E+T+I} $$ 
+$$
+\mathrm{GBWP} = \frac{\mathrm{TBP}}{10 \cdot (E + T + I)}
+$$
 
 where TBP is Total Biomass Production in kgDM/ha. E is evaporation, T is transpiration and I is interception, all in mm.   
 
@@ -24,8 +26,7 @@ Calculating GBWP requires input from above ground biomass production, evaporatio
 
 The calculation of net biomass water productivity is as follows:  
 
-
-$$ NBWP = \frac{TBP}{T} $$
+$$\mathrm{GBWP} = \frac{\mathrm{TBP}}{10 \cdot T}$$
 
 where TBP is Total Biomass Production in kgDM/ha and T is transpiration in mm.  
 
