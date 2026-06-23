@@ -2,7 +2,7 @@ Reference evapotranspiration (RET) is defined as the evapotranspiration from a h
 
 ### WaPOR data component
 
-The reference evapotranspiration data component (RET) is produced at a spatial resolution of 20 km. The data are produced on a daily basis and pixel values represent the daily Reference ET<sub>24</sub> in mm/day. The highest reference evapotranspiration values can be found in the Sahara desert and on the southern part of the Arabian Peninsula where RET values can reach 16 mm/day. Here, temperature and incoming solar radiation are high as it is close to the equator and the relative humidity is low. This creates potential for high evapotranspiration, though little water is actually available to fill this potential. The equatorial rain forests have a lower reference evapotranspiration compared to the desert area as the relative humidity is high, suppressing the potential for evapotranspiration. In this area, the RET ranges from 1 to 5 mm/day.
+The reference evapotranspiration data component (RET) is produced at a spatial resolution of approximately 30 km. The data are produced on a daily basis and pixel values represent the daily Reference ET<sub>24</sub> in mm/day. The highest reference evapotranspiration values can be found in the Sahara desert and on the southern part of the Arabian Peninsula where RET values can reach 16 mm/day. Here, temperature and incoming solar radiation are high as it is close to the equator and the relative humidity is low. This creates potential for high evapotranspiration, though little water is actually available to fill this potential. The equatorial rain forests have a lower reference evapotranspiration compared to the desert area as the relative humidity is high, suppressing the potential for evapotranspiration. In this area, the RET ranges from 1 to 5 mm/day.
 
 
 
@@ -58,7 +58,7 @@ For more information on the parameterization, see FAO report 56, page 21 (Allen,
 The input data components for the production of reference evapotranspiration (RET) are daily meteorological and solar radiation data. The FAO-56 procedure for the calculation of reference evapotranspiration has been split into two steps; one for obtaining the meteorological data, the other for calculating the reference evapotranspiration. The evapotranspiration of a well-watered field of grass is calculated under the current atmospheric conditions with the albedo for grass set to 0.23.  
 
 ### Challenges
-Since RET is produced at a resolution of 20 km, it has limited information on spatial variation compared to the other data components at level 2 (100m) and level 3 (30m).
+Since RET is produced at a resolution of approximately 30 km, it has limited information on spatial variation compared to the other data components at level 2 (100m) and level 3 (30m).
 
 ### Functions and flowcharts
 |**(Intermediate) data component**|**Functions**|**Module**|
