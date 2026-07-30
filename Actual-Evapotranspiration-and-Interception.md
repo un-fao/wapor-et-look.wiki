@@ -81,27 +81,24 @@ $$ R_{n, canopy} = R_{n} \cdot (1 - {\rm e}^{-a \cdot I_{LAI}}) $$
 where a is the light extinction factor for net radiation [-].  
 
 The leaf area index (LAI) I<sub>lai</sub> [m<sup>2</sup>m<sup>-2</sup>] describes the amount of green leaf area per unit of soil area. A leaf area index equal to zero indicates that there is no vegetation present, a leaf area index larger than zero indicates the presence of green leaves. The [NDVI](Normalized%20Difference%20Vegetation%20Index) I<sub>ndvi</sub> [-] is used to derive\ I<sub>lai</sub>.  This is done in two steps. First, NDVI is used to calculate vegetation cover c<sub>veg</sub>, which is subsequently converted into leaf area index. The two equations below describe this conversion for a specific range of the NDVI value.  
+$c_{\mathrm{veg}} = 0$ if $I_{\mathrm{ndvi}} \le 0.125$
+
+$c_{\mathrm{veg}} = 1-\left(\frac{nd_{\max}-I_{\mathrm{ndvi}}}{nd_{\max}-0.125}\right)^{0.7}$ if $0.125<I_{\mathrm{ndvi}}<nd_{\max}$
+
+$c_{\mathrm{veg}} = 1$ if $I_{\mathrm{ndvi}}\ge nd_{\max}$
 
 
-$$
-\begin{matrix}c_{veg}=0&I_{ndvi}\le0.125\\c_{veg}=1-\ \left(\frac{nd_{max}-I_{ndvi}}{ nd_{max}-0.125}\right)^{0.7}&0.125{<I}_{ndvi}< nd_{max}\\c_{veg}=1&I_{ndvi}\geq nd_{max}\\\end{matrix}
-$$
 
 The constant $nd_{max}$ is set at 0.91 for L1 300m data, and at 0.85 for L2 100m and L3 20m data. 
 
 The second step is the conversion from vegetation cover to leaf area index I<sub>lai</sub> according to the following relationships:   
 
 
-$$
-I_{LAI} = 
-\left\{ 
-  \begin{array}{ c l }
-    I_{LAI} = 0 & \quad I_{NDVI} \le 0.125 \\
-    \frac{ln(-(c_{veg} - 1))}{-0.45} & \quad 0.125 < I_{NDVI} \le 0.795 \\ 
-    I_{LAI} =7.63 & \quad I_{NDVI} > 0.795 \\ 
-  \end{array}
-\right.
-$$
+$I_{\mathrm{lai}} = 0$ if $I_{\mathrm{ndvi}} \le 0.125$
+
+$I_{\mathrm{lai}} = \dfrac{\ln\!\left(-(c_{\mathrm{veg}}-1)\right)}{-0.45}$ if $0.125 < I_{\mathrm{ndvi}} \le 0.795$
+
+$I_{\mathrm{lai}} = 7.63$ if $I_{\mathrm{ndvi}} > 0.795$
 
 This relationship has been derived using a large number of LAI functions compiled from literature (e.g. Carlson and Ripley, 1997; Duchemin, et al., 2006). The above relationship represents the average from these compiled relationships.  
 
@@ -127,7 +124,7 @@ The soil heat flux G is required to calculate evaporation from the soil surface.
 
 
 
-$$ G = \frac{\sqrt{2} \cdot A_{t, year} \cdot k \cdot sin(\frac{2 \cdot \pi \cdot J}{p} - \frac{\pi}{4})}{z_{d}} \cdot {\rm e}^{-a \cdot I_{LAI}} $$
+$$ G = \frac{\sqrt{2} \cdot A_{t, year} \cdot k \cdot sin(\frac{2 \cdot \pi \cdot J}{p} - \frac{\pi}{4})}{z_{d}} \ $$
 
 where:  
 A<sub>t,year</sub>     = yearly air temperature amplitude [K]  
@@ -135,8 +132,7 @@ k 		    = soil thermal conductivity [W m<sup>-1</sup> K<sup>-1</sup>]
 J		    = day of year [-]  
 p		    = number of days in year [-]  
 z<sub>d</sub> 		    = damping depth [m]  
-I<sub>lai</sub>		    = leaf area index [-]  
-&alpha;		    = light extinction factor for net radiation [-]   
+
 
 The damping depth (z<sub>d</sub>) and the soil thermal conductivity (k) depend on soil characteristics. Usually these are taken as constants. The yearly air temperature amplitude is derived from climatic data.  
 
@@ -176,7 +172,7 @@ The aerodynamic resistance determines the transfer of heat and water vapour from
 $$ r_{a, soil} = \frac{ln(\frac{z_{obs}}{z_{0, soil}}) \cdot ln(\frac{z_{obs}}{0.1 \cdot z_{0,soil}})}{k^{2} \cdot u_{obs}} $$
 
 
-$$ r_{a, soil} = \frac{ln(\frac{z_{obs}-d}{z_{0, canopy}}) \cdot ln(\frac{z_{obs}-d}{0.1 \cdot z_{0,canopy}})}{k^{2} \cdot u_{obs}} $$
+$$ r_{a, canopy} = \frac{ln(\frac{z_{obs}-d}{z_{0, canopy}}) \cdot ln(\frac{z_{obs}-d}{0.1 \cdot z_{0,canopy}})}{k^{2} \cdot u_{obs}} $$
 
 Where: 
 k 		    = von Karman constant [-]  
