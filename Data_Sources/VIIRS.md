@@ -23,18 +23,17 @@ Furthermore the L1 terrain corrected geolocation product (VNP03IMG and VJ103IMG)
 Top of atmosphere measurements must be corrected for atmospheric and emissivity effects to convert brightness temperature into land surface temperature. The VIIRS 750m LST product is based on the split window technique which eliminates atmospheric effect and applies surface emissivity by using the brightness temperature at the top of atmosphere in two adjacent thermal infrared channels (M15 and M16). The split window technique cannot be applied on the single 375m brightness temperature layer (band I5). JPL has recently developed a NRT LST algorithm for the 375m VIIRS I5 band but does not yet provide a historical archive.  
 
 To calculate 375m land surface temperature from VIIRS, we calculate surface emissivity (see below) and simulate the atmospheric effects by estimating the atmospheric water vapour and air temperature profiles using a single channel technique. Jimenez-Munoz et al (2009) revised, updated and extended a single-channel algorithm for theraml infrared band 6 of Landsat 5 TM and added atmospheric transfer functions to allow land surface temperature retrieval from several Landsat thermal infrared sensors. The authors developed a solution where the atmospheric water vapour content is used to estimate the atmospheric parameters using a 2nd degree polynomial fit based on simulations with the radiative transfer model MODTRAN:   
+```math
+T_s = \gamma \left[ \tfrac{1}{\varepsilon} \left( \psi_1 L_{sen} + \psi_2 \right) + \psi_3 \right] + \delta
+```
 
-
-
-\[ T_s = \gamma \left[ \tfrac{1}{\varepsilon} \left( \psi_1 L_{sen} + \psi_2 \right) + \psi_3 \right] + \delta \]
-
-
-\[
+```math
 \begin{bmatrix}
 \psi_1 \\
 \psi_2 \\
 \psi_3
-\end{bmatrix}=
+\end{bmatrix}
+=
 \begin{bmatrix}
 c_{11} & c_{12} & c_{13} \\
 c_{21} & c_{22} & c_{23} \\
@@ -45,25 +44,26 @@ c_{31} & c_{32} & c_{33}
 \omega \\
 1
 \end{bmatrix}
-\] 
+```
 
-The surface emissivity accounts for the fact that the land surface is not a perfect black body (where the surface emissivity would be equal to 1). Surface emissivity may range from 0.9 for bare soils to close to 1 for vegetation. Emissivity is estimated using the simplified Normalised Difference Vegetation Index (NDVI) thresholds method  (SNDVI<sup>THM</sup>) developed by Sobrino et al (2008).  
- 
-First the fractional vegetation cover (FVC) is  calculated from the NDVI:  
+The surface emissivity accounts for the fact that the land surface is not a perfect black body (where the surface emissivity would be equal to 1). Surface emissivity may range from 0.9 for bare soils to close to 1 for vegetation. Emissivity is estimated using the simplified Normalised Difference Vegetation Index (NDVI) thresholds method (SNDVI<sup>THM</sup>) developed by Sobrino et al (2008).
 
-\[
+First the fractional vegetation cover (FVC) is calculated from the NDVI:
+
+```math
 FVC = \left( \frac{NDVI - NDVI_s}{NDVI_v - NDVI_s} \right)^{2}
-\]
-The SNDVI<sup>THM</sup> method uses NDVI thresholds to distinguish between soil pixels (NDVI < 0.2) and pixels of full vegetation (NDVI > 0.5). For soil pixels it is assumed that the emissivity is equal to soil emissivity, estimated at 0.97. For full vegetation pixels the emissivity is equal to vegetation emissivity, estimated at 0.985.  For those pixels composed of soil and vegetation (mixed pixels) the emissivity is calculated using the soil and vegetation emissivity and the fractional vegetation cover FVC:   
+```
 
+The SNDVI<sup>THM</sup> method uses NDVI thresholds to distinguish between soil pixels (NDVI < 0.2) and pixels of full vegetation (NDVI > 0.5). For soil pixels it is assumed that the emissivity is equal to soil emissivity, estimated at 0.97. For full vegetation pixels the emissivity is equal to vegetation emissivity, estimated at 0.985. For those pixels composed of soil and vegetation (mixed pixels) the emissivity is calculated using the soil and vegetation emissivity and the fractional vegetation cover FVC:
 
-\[\epsilon_\lambda = \begin{Bmatrix}
- \epsilon_{s\lambda}  & NDVI < NDVI_s \\ 
- \epsilon_{s\lambda}\ +\ (\epsilon_{v\lambda}-{\ \epsilon}_{s\lambda})\cdot  FVC & NDVI_s \le\ NDVI \le\ NDVI_v \\ 
- \epsilon_{v\lambda} & NDVI > NDVI_v  
-\end{Bmatrix}
-\]
-
+```math
+\epsilon_\lambda =
+\begin{cases}
+\epsilon_{s\lambda} & NDVI < NDVI_s \\
+\epsilon_{s\lambda} + (\epsilon_{v\lambda} - \epsilon_{s\lambda}) \cdot FVC & NDVI_s \le NDVI \le NDVI_v \\
+\epsilon_{v\lambda} & NDVI > NDVI_v
+\end{cases}
+```
 
 The VIIRS sensor was designed to extend and improve upon the series of measurements initiated by its predecessors, among which the Moderate Resolution Imaging Spectroradiometer (MODIS) used in version 1 and 2. Active since 2011, VIIRS offers a relatively large archive with historical remote sensing data, and since future missions are already planned, data continuation is also ensured. This makes it a stable and consistent data source for WaPOR data components.   
 
