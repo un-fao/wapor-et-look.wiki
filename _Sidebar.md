@@ -57,7 +57,7 @@
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Net%20Primary%20Production>Net Primary Productivity (NPP)</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Precipitation%20(output)>Precipitation (PCP)</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Data%20Quality%20Layers>Quality layers (QUAL)</a></li>
-    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Reference%20Evapotranspiration>Relative Evapotranspiration (RET)</a></li>
+    <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Reference%20Evapotranspiration>Reference Evapotranspiration (RET)</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Relative%20Root%20Zone%20Soil%20Moisture>Soil moisture (RSM)</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Total%20Biomass%20Production>Total Biomass Production (TBP)</a></li>
     <li><a href=https://github.com/un-fao/wapor-et-look/wiki/Water%20Productivity>Water Productivity (WP)</a></li>
